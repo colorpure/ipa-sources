@@ -5376,6 +5376,31 @@
       ]
     },
     {
+      "name": "NineAnimator",
+      "bundleIdentifier": "com.marcuszhou.NineAnimator",
+      "developerName": "SuperMarcus",
+      "subtitle": "An elegant way of discovering anime on iOS.",
+      "localizedDescription": "An elegant way of discovering anime on iOS.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.marcuszhou.NineAnimator.png",
+      "version": "1.2.7",
+      "versionDate": "2021-04-26T02:21:41Z",
+      "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa",
+      "size": 9132049,
+      "versions": [
+        {
+          "version": "1.2.7",
+          "buildVersion": "6",
+          "buildNumber": "6",
+          "date": "2021-04-26T02:21:41Z",
+          "size": 9132049,
+          "sha256": "2f00d1566ee68ca4e016c56762a55b0ea8ddcd87ae9b3323706a9f6bbb7032d4",
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/SuperMarcus/NineAnimator/releases/download/1.2.7-6/NineAnimator_1.2.7_Build_6.ipa",
+          "localizedDescription": "Copyright © 2018-2021 Marcus Zhou. All rights reserved.\n    \n    NineAnimator is free software: you can redistribute it and/or modify\n    it under the terms of the GNU General Public License as published by\n    the Free Software Foundation, either version 3 of the License, or\n    (at your option) any later version.\n    \n    NineAnimator is distributed in the hope that it will be useful,\n    but WITHOUT ANY WARRANTY; without even the implied warranty of\n    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n    GNU General Public License for more details.\n    \n    You should have received a copy of the GNU General Public License\n    along with NineAnimator.  If not, see .\n    \n\nAdditional Features\n\n* The iOS app is now about 9X smaller\n* Fixed an issue with subscriptions loading forever\n* Title tracking between Anime Sources and Anime Listing Services is now case insensitive\n* Fixed tracking on MyAnimeList if the anime title is longer than 60 characters\n* Added support for downloading while the app is in the background\n* Fixed an issue where downloaded videos would get removed at random\n* Notifications should appear more quickly and more often\n* Local video playback will no longer interrupt AirPlay\n* Fixed UI for Recently Watched anime on larger devices\n* Fixed issue where Recently Watched anime would not update its artwork or other metadata\n* Fixed issue where the app may crash during heavy use\n* The mouse cursor on macOS will automatically hide during video playba…\n\n完整更新说明：https://github.com/SuperMarcus/NineAnimator/releases/tag/1.2.7-6"
+        }
+      ]
+    },
+    {
       "name": "CapCut",
       "bundleIdentifier": "com.lemon.lvoverseas",
       "developerName": "ipa.cypwn.xyz",
@@ -5956,6 +5981,31 @@
       ]
     },
     {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "subtitle": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
+      "localizedDescription": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.xenios.jp.png",
+      "version": "2.4.12",
+      "versionDate": "2026-12-30T15:29:38Z",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.12-build-12763/xenios_ios_iphone_ipad.ipa",
+      "size": 54221174,
+      "versions": [
+        {
+          "version": "2.4.12",
+          "buildVersion": "12763",
+          "buildNumber": "12763",
+          "date": "2026-12-30T15:29:38Z",
+          "size": 54221174,
+          "sha256": "5d40d72c3e9dbd9e53b03e07dea981dbc3b2dfcff31f974b782f0c897fd1f744",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.12-build-12763/xenios_ios_iphone_ipad.ipa",
+          "localizedDescription": "Speed\n\n- Ninja Gaiden II and some other games need less processor power.\n\nMinecraft\n\n- The Performance patch now makes water, lighting, players and menus faster to draw. How much you gain depends on your version of the game.\n\nStability\n\n- When you play without JIT, some errors in a game no longer close the whole app. It stays open and shows what went wrong.\n\nKnown issues\n\n- Linked network folders may appear empty on some devices.\n\nBuild details\n\n- Channel: release\n- Stage: stable\n- Version: 2.4.12\n- Build number: 12763\n- Commit: d2bf2ab13\n- Published at: 2026-12-30T14:10:52Z\n- Source ref: refs/heads/xenios"
+        }
+      ]
+    },
+    {
       "name": "Minecraft",
       "bundleIdentifier": "com.mojang.minecraftpe",
       "developerName": "pub-25644d4114404c50baab5bb1fb002079.r2.dev",
@@ -5975,6 +6025,31 @@
           "sha256": "885d038c419b9e9cfdf7a165fbac2fbb9d0d651cfa986e82f7a8da91e0267417",
           "minOSVersion": "14.0",
           "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa"
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "An iOS port of iLoader, but fully on-device on iOS 27",
+      "localizedDescription": "An iOS port of iLoader, but fully on-device on iOS 27",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.frizzlem.sideinstaller.png",
+      "version": "2.7.4",
+      "versionDate": "2026-12-29T17:56:23Z",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+      "size": 14075619,
+      "versions": [
+        {
+          "version": "2.7.4",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-29T17:56:23Z",
+          "size": 14075619,
+          "sha256": "27d1360461cbf82eaf48c993b5a9d64e0399c73b4730e856cd207c9f26acc5ed",
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "localizedDescription": "v2.7.4: Very large sources no longer hang Sources\n\nFixed\n- A very large source no longer hangs Sources (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw."
         }
       ]
     },
@@ -6050,6 +6125,56 @@
           "minOSVersion": "16.4",
           "downloadURL": "https://github.com/jailbreakdotparty/PancakeStore/releases/download/1.3.1/PancakeStore_v1.3.1.ipa",
           "localizedDescription": "EoL Notice\n\n  \nPancakeStore is officially EoL (End-of-Life) as of 8/22/2026.\n\n  \nApple has implemented server-side changes to the iTunes API that's used in PancakeStore, as well as other popular tools such as ipatool, which primarily include SEP-based device attestation. What this means, in short, is that PancakeStore will not work ever again unless someone figures out an alternative route for downgrading apps, or successfully re-implements the attestation logic (both of which are very difficult).\n\n  \nIn the event that this occurs, or a new method for downgrading apps is discovered and made, we will update PancakeStore.\nUntil then, consider the project EoL.\n\n  \nThank you all for all of your support of this tool, and we apologize that things have to halt like this.\n\n  \n❤️\n\nOriginal release notes\n\nThis update mainly focuses on localizations, but we recommend updating nonetheless.\n\nLocalizations\nWe've added full localization for the following languages:\n- Spanish (@isacucho)\n- Arabic (@neonmodder123)\n- Dutch (@jurre111)\n- Vietnamese (@MineTurtlee)\n- Italian (@tiziodied)\n- Swedish (@nxtcoreee3)\n- Romanian (@nxtcoreee3)\n- Norwegian (@nxtcoreee3)\n\nAs you can see, lots more languages compared to just over a day ago. We are very thankful for all of our volunteer translators for their contributions and assistance.\n\nChanges\n- Added new Translators section to the Credits list.\n- Very minor backend adjustments.\n\nThank you everybody for your patience and support!\nHappy downgrading!"
+        }
+      ]
+    },
+    {
+      "name": "ARMSX2 iOS",
+      "bundleIdentifier": "com.armsx2.ios",
+      "developerName": "Sami-Wali",
+      "subtitle": "ryP0 Apps Source",
+      "localizedDescription": "ryP0 Apps Source",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.armsx2.ios.png",
+      "version": "2.5.2",
+      "versionDate": "2026-09-14T01:59:16Z",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/armsx2-stable-iOSv2.5.2-0ee580a18156.ipa",
+      "size": 26425138,
+      "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "252",
+          "buildNumber": "252",
+          "date": "2026-09-14T01:59:16Z",
+          "size": 26425138,
+          "sha256": "0ee580a181560a4e266e19ad0c3eb9cac3ea5da79601f6cf727b1be1c33c63f4",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/armsx2-stable-iOSv2.5.2-0ee580a18156.ipa",
+          "localizedDescription": "Staged migration of the existing public IPA assets. Source code and automation are intentionally kept in private repositories."
+        }
+      ]
+    },
+    {
+      "name": "JESSI",
+      "bundleIdentifier": "com.baconmania.jessi",
+      "developerName": "Sami-Wali",
+      "subtitle": "ryP0 Apps Source",
+      "localizedDescription": "ryP0 Apps Source",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.baconmania.jessi.png",
+      "version": "1.0",
+      "versionDate": "2026-09-14T01:59:16Z",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/jessi-1.0.1-001fdadc71b7.ipa",
+      "size": 9284359,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-09-14T01:59:16Z",
+          "size": 9284359,
+          "sha256": "001fdadc71b7d1f717edff006de30c03afaf7c589a484be3f8551abe3450fd09",
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/jessi-1.0.1-001fdadc71b7.ipa",
+          "localizedDescription": "Staged migration of the existing public IPA assets. Source code and automation are intentionally kept in private repositories."
         }
       ]
     },
