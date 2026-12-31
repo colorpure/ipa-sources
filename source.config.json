@@ -504,6 +504,167 @@
     },
     {
       "repo": "mikevillarroel/decryptonite"
+    },
+    {
+      "repo": "mikevillarroel/tendiemaker"
+    },
+    {
+      "repo": "LeoManrique/sm64coopdx-ios"
+    },
+    {
+      "repo": "DevZer0D4Y/UnleashedRecompilediOS"
+    },
+    {
+      "repo": "MuffinEMU/Muffin-EMU",
+      "assetPattern": "^MuffinEMU\\-fakesigned\\.ipa$"
+    },
+    {
+      "repo": "WiseManChris/MHGURecomp-iOS"
+    },
+    {
+      "repo": "DevZer0D4Y/TheSimpsonsGame-iOS"
+    },
+    {
+      "repo": "creeper4004/The-Simpsons-Hit-and-Run-iOS"
+    },
+    {
+      "repo": "shplash/ModShelf"
+    },
+    {
+      "repo": "77emul/77U-BETA",
+      "prerelease": true
+    },
+    {
+      "repo": "CesarGarza55/NXHorizon"
+    },
+    {
+      "repo": "MaxFRdev/MaxPS4",
+      "prerelease": true
+    },
+    {
+      "repo": "SubhanHabib/OpenRAC-iOS"
+    },
+    {
+      "repo": "DevZer0D4Y/MegaMan64Recompiled-Mobile"
+    },
+    {
+      "repo": "chrissotraidis/OpenTTDPad"
+    },
+    {
+      "repo": "yashjain8824/better-xcloud"
+    },
+    {
+      "repo": "DevZer0D4Y/SonicGenerations-iOS"
+    },
+    {
+      "repo": "b4ttycre4se/DRIV3R-for-iOS"
+    },
+    {
+      "repo": "sytsu/Caterpillar"
+    },
+    {
+      "repo": "grayankit/Dartotsu-Downloader"
+    },
+    {
+      "repo": "Amar-D3V/Ounce"
+    },
+    {
+      "repo": "ITZproVenom/Gamestream",
+      "prerelease": true
+    },
+    {
+      "repo": "mcpebd/ipa-wo-hynis-jutsu"
+    },
+    {
+      "repo": "mikevillarroel/layers"
+    },
+    {
+      "repo": "lolikawai210/votolloli-release"
+    },
+    {
+      "repo": "b4ttycre4se/Guitar-Hero-III-for-iOS"
+    },
+    {
+      "repo": "chrissotraidis/etpad"
+    },
+    {
+      "repo": "DevZer0D4Y/MarathonRecompilediOS"
+    },
+    {
+      "repo": "DevZer0D4Y/UT3-iOS"
+    },
+    {
+      "repo": "DevZer0D4Y/NativePorts",
+      "assetPattern": "^UMK.*\\.ipa$"
+    },
+    {
+      "repo": "DevZer0D4Y/NativePorts",
+      "assetPattern": "^THPS.*\\.ipa$"
+    },
+    {
+      "repo": "DevZer0D4Y/NativePorts",
+      "assetPattern": "^SlamJam.*\\.ipa$"
+    },
+    {
+      "repo": "DevZer0D4Y/NativePorts",
+      "assetPattern": "^SSF.*\\.ipa$"
+    },
+    {
+      "repo": "erdogan-k/Postal-2-iOS"
+    },
+    {
+      "repo": "grechucia/gwent-reimagined"
+    },
+    {
+      "repo": "ometavr/dioshonored",
+      "prerelease": true
+    },
+    {
+      "repo": "JMillz269/Ymir-iOS"
+    },
+    {
+      "repo": "nayefss16/TrollSign"
+    },
+    {
+      "repo": "ahalotaibi/KeyReach-Releases"
+    },
+    {
+      "repo": "infifunk/SAVEFORGE"
+    },
+    {
+      "repo": "asac123/BrogueCE-1.15.1-zh-ios"
+    },
+    {
+      "repo": "DevZer0D4Y/BeatSaber-iOS"
+    },
+    {
+      "repo": "DevZer0D4Y/SonicFreeRiders-iOS"
+    },
+    {
+      "repo": "nayefss16/LegoMarveliOS"
+    },
+    {
+      "repo": "DevZer0D4Y/UT2004-iOS"
+    },
+    {
+      "repo": "Nodman/OpenJK-iOS",
+      "assetPattern": "^OpenJK-SP-.*\\.ipa$"
+    },
+    {
+      "repo": "DevZer0D4Y/Skate2-iOS"
+    },
+    {
+      "repo": "DevZer0D4Y/ProjectReignition-iOS"
+    },
+    {
+      "repo": "DevZer0D4Y/NBAHangtime-iOS"
+    },
+    {
+      "repo": "b4ttycre4se/Driver-Parallel-Lines-for-iOS"
+    },
+    {
+      "repo": "JoeMatt/iFly-releases",
+      "prerelease": true
     }
   ]
 }
