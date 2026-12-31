@@ -342,6 +342,168 @@
     },
     {
       "repo": "chrissotraidis/padmint"
+    },
+    {
+      "repo": "MchinaMd57764/WQToolkit"
+    },
+    {
+      "repo": "NaiveTomcat/HotCards"
+    },
+    {
+      "repo": "andrewnakas/skate3-ios-setup"
+    },
+    {
+      "repo": "shplash/IPAID"
+    },
+    {
+      "repo": "tikipro7/TikiDownload"
+    },
+    {
+      "repo": "DevZer0D4Y/COD4iOS-COD4NS",
+      "assetPattern": "^COD4iOS-.*-clean-unsigned\\.ipa$",
+      "prerelease": true
+    },
+    {
+      "repo": "clabeuhtegrite/Cartouche",
+      "assetPattern": "^Cartouche-[0-9][0-9.]*\\.ipa$",
+      "prerelease": true
+    },
+    {
+      "repo": "Absenti/iBuilder"
+    },
+    {
+      "repo": "heyskylo/horizon-ios"
+    },
+    {
+      "repo": "leviidev/Utsuro"
+    },
+    {
+      "repo": "YiHoooong/AirliftSilence-iOS"
+    },
+    {
+      "repo": "Leviidev/Podium"
+    },
+    {
+      "repo": "tylerkaska112/Porthole"
+    },
+    {
+      "repo": "intraducine/iridium"
+    },
+    {
+      "repo": "mikevillarroel/buildbox-ios"
+    },
+    {
+      "repo": "bep1s69/nfsmw-ios"
+    },
+    {
+      "repo": "leonardob8777-bit/Eagle"
+    },
+    {
+      "repo": "lpfoj/lsx4",
+      "prerelease": true
+    },
+    {
+      "repo": "ibuhs/Xenith",
+      "assetPattern": "^Xenith\\-Emulators\\-Only\\.ipa$"
+    },
+    {
+      "repo": "DjangoCustard225/Vesper"
+    },
+    {
+      "repo": "xmiguel911x/PSX3IOS",
+      "prerelease": true
+    },
+    {
+      "repo": "hubzzzgr/SideStore-tvOS"
+    },
+    {
+      "repo": "Provenance-Emu/iCube",
+      "prerelease": true
+    },
+    {
+      "repo": "MakrSas/Monolith"
+    },
+    {
+      "repo": "chrissotraidis/meleepad"
+    },
+    {
+      "repo": "oledz-i/Hinoki"
+    },
+    {
+      "repo": "stremio-origin/ios"
+    },
+    {
+      "repo": "shopifygav222/horizon-pocket-edition-ios"
+    },
+    {
+      "repo": "ePhone-ios/ePhone"
+    },
+    {
+      "repo": "Taylen-chud/Amethyst-iOS"
+    },
+    {
+      "repo": "ahalotaibi/IPA-Watch"
+    },
+    {
+      "repo": "hubzzzgr/TVContainer"
+    },
+    {
+      "repo": "EspressU/EspressU-Emu"
+    },
+    {
+      "repo": "ibuhs/Lintra",
+      "assetPattern": "^Lintra\\-v.*\\.ipa$"
+    },
+    {
+      "repo": "MikeMikerson/sts2-ios-launcher-public"
+    },
+    {
+      "repo": "MyNameIsArko/FactorioPad"
+    },
+    {
+      "repo": "onlyknt/pziOS",
+      "assetPattern": "^pziOS\\-.*\\.ipa$"
+    },
+    {
+      "repo": "Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher"
+    },
+    {
+      "repo": "amiamii1983/iosdm",
+      "assetPattern": "^iosdm\\.ipa$"
+    },
+    {
+      "repo": "JMillz269/Neroli"
+    },
+    {
+      "repo": "Ayan4k/Ram-Checker"
+    },
+    {
+      "repo": "DevZer0D4Y/MCX360-EDITION"
+    },
+    {
+      "repo": "arjunyerevan95-dot/FNV-iOS-Shim",
+      "prerelease": true
+    },
+    {
+      "repo": "huzaifahshahid71-ops/hollow-games-ios-builder"
+    },
+    {
+      "repo": "fslalhaitham-crypto/harbor-on-ios-"
+    },
+    {
+      "repo": "125hz/Tsubomi"
+    },
+    {
+      "repo": "mineek/linuxios-Public"
+    },
+    {
+      "repo": "Niimahz/Anker_build"
+    },
+    {
+      "repo": "MohinShaikh5689/god-of-war-3-IOS"
+    },
+    {
+      "repo": "mikevillarroel/decryptonite"
     }
   ]
 }
