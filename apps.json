@@ -687,21 +687,21 @@
       "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4…",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.huami.facet.png",
-      "version": "0.4.8",
-      "versionDate": "2026-12-30T20:09:16Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-      "size": 4244344,
+      "version": "0.4.9",
+      "versionDate": "2026-12-31T03:08:20Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "size": 4244297,
       "versions": [
         {
-          "version": "0.4.8",
-          "buildVersion": "9",
-          "buildNumber": "9",
-          "date": "2026-12-30T20:09:16Z",
-          "size": 4244344,
-          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6",
+          "version": "0.4.9",
+          "buildVersion": "10",
+          "buildNumber": "10",
+          "date": "2026-12-31T03:08:20Z",
+          "size": 4244297,
+          "sha256": "21efd5f5faff677c9e3d1ba31b1dda2123b5348b7e2d891ce482cde9b1b77dcd",
           "minOSVersion": "16.0",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n修复\n\n- 修复应用字体后部分符号显示为空白的问题。"
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。"
         }
       ]
     },
@@ -1783,23 +1783,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "- Atria: no more errors from the floating dock on iOS 27, which filled the log and could make the phone slow (#59)\n\nTested: injection, and locking the phone with Atria on, on iPhone Duo (27.1).\nNot tested: the slowdown itself, it did not happen on the test device.",
+      "localizedDescription": "- SpringBoard no longer freezes and restarts when jinsb is closed or killed while a tweak is running\n- the injection holds a kernel lock for a shorter time: a phone could freeze and reboot in that moment. This makes it less likely, it does not rule it out\n\nTested on iPhone Duo (27.1): injection, and killing jinsb inside a running hook (SpringBoard went on, the next injection worked).\nNot tested: other devices and iOS versions.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.34306.jinsb.png",
-      "version": "1.0.13",
-      "versionDate": "2026-12-31T02:29:30Z",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.13/jinsb.ipa",
-      "size": 2936117,
+      "version": "1.0.14",
+      "versionDate": "2026-12-31T03:10:45Z",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
+      "size": 2936892,
       "versions": [
         {
-          "version": "1.0.13",
+          "version": "1.0.14",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2026-12-31T02:29:30Z",
-          "size": 2936117,
-          "sha256": "f3b7a516d8deb72d7d8cdd31b09b05b45bb688aa021d97f1410fa971da0e76c0",
+          "date": "2026-12-31T03:10:45Z",
+          "size": 2936892,
+          "sha256": "627118116672b6e4f80bde21e882b469266c4fbcba0e3d6d62977e99c7bd6288",
           "minOSVersion": "26.5",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.13/jinsb.ipa",
-          "localizedDescription": "- Atria: no more errors from the floating dock on iOS 27, which filled the log and could make the phone slow (#59)\n\nTested: injection, and locking the phone with Atria on, on iPhone Duo (27.1).\nNot tested: the slowdown itself, it did not happen on the test device."
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
+          "localizedDescription": "- SpringBoard no longer freezes and restarts when jinsb is closed or killed while a tweak is running\n- the injection holds a kernel lock for a shorter time: a phone could freeze and reboot in that moment. This makes it less likely, it does not rule it out\n\nTested on iPhone Duo (27.1): injection, and killing jinsb inside a running hook (SpringBoard went on, the next injection worked).\nNot tested: other devices and iOS versions."
         }
       ]
     },
@@ -4978,6 +4978,1103 @@
           "minOSVersion": "17.4",
           "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
           "localizedDescription": "iFly EMU 1.0.0 (build 1798628220)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798628220 (63cf7a4f5, changes since 66f044363)\n\n- fix: retry paused bezel previews after Metal surface layout\n- Route directional focus explicitly between Reset, Cancel and Save\n- Give standalone shader borders a Metal surface without a vector document\n- Exercise the catalog callback with a preset bundled on Apple TV\n- Show Apple TV pause picker names beside their current values\n- Focus Zoom on panel entry and include the entire stepper row in vertical navigation\n- Register bundled uBorder presets with the shared TV catalog\n- Synchronize focus ownership across remote callbacks and Menu delivery\n- release: update altstore.json\n- Refresh Apple TV processing rows on the first frame and shader changes\n- Honor Screen Effects on standalone uBorder TVs and keep the frame\n- Return fractional step values directly\n- Keep the adjustment binding valid during dismissal and move focus between rows\n- Step by whole ticks with a single Apple TV adjustment target\n- Separate Apple TV adjustment drafts from automatic bezel placement\n- Share focusable TV bezel options between Video settin…\n\n完整更新说明：https://github.com/JoeMatt/iFly-releases/releases/tag/v1.0.0%2B1798628220"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Music",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "repo.ballermc.com",
+      "localizedDescription": "YouTube Music（com.google.ios.youtubemusic）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.google.ios.youtubemusic.png",
+      "version": "9.51.1",
+      "versionDate": "2026-12-27T22:04:25Z",
+      "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.5_9.51.1.ipa",
+      "size": 111706432,
+      "versions": [
+        {
+          "version": "9.51.1",
+          "buildVersion": "9.51.1",
+          "buildNumber": "9.51.1",
+          "date": "2026-12-27T22:04:25Z",
+          "size": 111706432,
+          "sha256": "701fc8861c9c9aedb76b32eb6a0c3d03f9397002fe97b053d1e406b2087a8884",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.5_9.51.1.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Video Star",
+      "bundleIdentifier": "com.frontierdesign.videostar",
+      "developerName": "pub-25644d4114404c50baab5bb1fb002079.r2.dev",
+      "localizedDescription": "Video Star（com.frontierdesign.videostar）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.frontierdesign.videostar.png",
+      "version": "15.2.6",
+      "versionDate": "2026-10-24T08:14:58Z",
+      "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-frontierdesign-videostar-e776c460/current.ipa",
+      "size": 267419278,
+      "versions": [
+        {
+          "version": "15.2.6",
+          "buildVersion": "1905",
+          "buildNumber": "1905",
+          "date": "2026-10-24T08:14:58Z",
+          "size": 267419278,
+          "sha256": "22553cb988c35a01bfd2577b92d671b5396f6799a9d15d4eb97853e3dcdec25e",
+          "minOSVersion": "10.0",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-frontierdesign-videostar-e776c460/current.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man 3",
+      "bundleIdentifier": "dev.sm3.probe",
+      "developerName": "b4ttycre4se",
+      "subtitle": "Unofficial native iPhone port of Spider-Man 3 (Xbox 360), statically recompiled…",
+      "localizedDescription": "Unofficial native iPhone port of Spider-Man 3 (Xbox 360), statically recompiled with ReXGlue, with a custom Vulkan renderer, touch controls, haptics, controller support and a launcher. Plays from your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.sm3.probe.png",
+      "version": "1.0.0",
+      "versionDate": "2026-12-24T02:38:01Z",
+      "downloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+      "size": 25936757,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "219",
+          "buildNumber": "219",
+          "date": "2026-12-24T02:38:01Z",
+          "size": 25936757,
+          "sha256": "00314d830affa90ad780d3a85d60e0e2eb7bc014abe05409cd72c10398aaba8e",
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+          "localizedDescription": "The first public release of the unofficial native iPhone port of Spider-Man 3 (Xbox 360). No game files are included.\n\nThis is not an emulator. ReXGlue statically recompiles the game's code to run natively on ARM64, and a custom Vulkan renderer draws it on Metal through MoltenVK. Second Coat did the majority of the work on this port.\n\nIt runs at 60 FPS on an iPhone 14 Pro Max.\n\nWhat's in 1.0.0\n\n- Touch controls made for the game: push the stick past its edge to sprint, slide from swing to boost, and drag any free space to move the camera.\n- Haptics and optional swing boost help.\n- Controller support.\n- Launcher: frame rate, fill screen, button style, size and opacity, camera speed and more.\n- Characters: play the story, or free roam as other characters.\n\nBefore you install\n\n- Needs iOS 16.4 or later.\n- Needs the extracted files of your own Xbox 360 copy of the game, including default.xex.\n\nNotes\n\n- Tested on an iPhone 14 Pro Max only.\n- Characters other than Story have no missions, apart from the New Goblin races.\n\nFull instructions and credits"
+        }
+      ]
+    },
+    {
+      "name": "Hacki",
+      "bundleIdentifier": "com.jiaqi.hacki",
+      "developerName": "asac123",
+      "subtitle": "A highly customizable, open-source Hacker News client.",
+      "localizedDescription": "A highly customizable, open-source Hacker News client.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.jiaqi.hacki.png",
+      "version": "4.0.0",
+      "versionDate": "2026-12-09T04:13:06Z",
+      "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+      "size": 19244300,
+      "versions": [
+        {
+          "version": "4.0.0",
+          "buildVersion": "400",
+          "buildNumber": "400",
+          "date": "2026-12-09T04:13:06Z",
+          "size": 19244300,
+          "sha256": "5d0c81f8ec63c9d92e822f51c209d8724b15df16335cb9c2103926ae98579c5e",
+          "minOSVersion": "18.6",
+          "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+          "localizedDescription": "Hacki 中文翻译版 v4.0.0-zh1：内置中文翻译（帖子标题与评论），未签名 IPA，适用于 LiveContainer / SideStore / AltStore 等侧载安装。"
+        }
+      ]
+    },
+    {
+      "name": "JoJo ASBR",
+      "bundleIdentifier": "com.devz.jojoasbr",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone…",
+      "localizedDescription": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad at 60 fps. Bring your own game; no game files included.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.jojoasbr.png",
+      "version": "2.3.3",
+      "versionDate": "2026-12-07T17:56:09Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/download/v1.0/JoJoASBR-iOS.ipa",
+      "size": 65859652,
+      "versions": [
+        {
+          "version": "2.3.3",
+          "buildVersion": "2.3.3",
+          "buildNumber": "2.3.3",
+          "date": "2026-12-07T17:56:09Z",
+          "size": 65859652,
+          "sha256": "5f358b9eb749b5a49dbbcc8a8e52479c0d639aa2fc67994f2e992188649df7f5",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/download/v1.0/JoJoASBR-iOS.ipa",
+          "localizedDescription": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad.\n\nFeatures\n\n- 60 fps (the Switch runs at 30)\n- Resolution slider, 50 % to 100 % of 1080p\n- Fewer stutters: effects are prepared before you play\n- JoJo touch controls with a fighting-game layout, plus controller support\n- Controls editor: move any button, set the opacity; every change saves by itself\n- Themed launcher\n- Your files, when you want: import the game, the 2.3.3 update and DLC on the phone\n\nNot tested on an iPhone yet. On an M1 Mac it held a steady 60 fps at 1080p.\n\nHow to play\n\nYou need\n- An iPhone with an A17 Pro chip or newer, or an iPad with M1 or newer, on iOS 26 or later\n- Your own dump of the game (.nsp, .nsz, .xci or .xcz) and your console's prod.keys\n- The 2.3.3 update, recommended. The app also accepts the game at 1.0.0, but that is untested\n- About 5 GB free, besides the dumps\n\n1. Install the app. Download JoJoASBR-iOS.ipa below and sideload it with ESign, AltStore, SideStore, Sideloadly or similar. Keep Increased Memory Limit on.\n\n2. Copy your files to the phone. Put the game, the update and prod.keys in the Files app.\n\n3. Import them. Open the app and, under Game files, pick the game, the update and prod.keys together. Keep the app open until it is ready.\n\n4. Tap Play. You can add the update or DLC later the same way.\n\nTouch controls: tap the gear in-game, then Edit touch controls to move buttons and set the opacity. Pause the match first.\n\nInstalling a newer versio…\n\n完整更新说明：https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/tag/v1.0"
+        }
+      ]
+    },
+    {
+      "name": "Halo 3",
+      "bundleIdentifier": "com.devz.halo3",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Halo 3 on iPhone/iPad: iOS port of halo-3-recomp (bring your own game files)",
+      "localizedDescription": "Halo 3 on iPhone/iPad: iOS port of halo-3-recomp (bring your own game files)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.halo3.png",
+      "version": "0.1.0",
+      "versionDate": "2026-11-29T06:58:21Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/download/ios-v0.1.0/Halo3.ipa",
+      "size": 15250976,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "21",
+          "buildNumber": "21",
+          "date": "2026-11-29T06:58:21Z",
+          "size": 15250976,
+          "sha256": "e0bce37f5c155feb815b3bf258608065769b3c78cb5a20cd17f0383d2b7b3b0b",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/download/ios-v0.1.0/Halo3.ipa",
+          "localizedDescription": "Halo 3 on iPhone and iPad, built on halo-3-recomp (static recompilation of the Xbox 360 game).\n\nNo game files are included. You need your own copy of Halo 3 for Xbox 360, dumped from your own disc. See docs/DUMPING.md.\n\nRequirements\n- iPhone or iPad on iOS 17 or later, with plenty of free space (the game files are about 5 GB). Tested on an iPhone 16 Pro Max.\n- A sideloading app: ESign, AltStore, SideStore or Sideloadly.\n- Your own dump of Halo 3, Europe/Canada disc, with no title update. This IPA was built from that disc's default.xex, SHA-1 4b2413dc59781982469292c9a08cf13f0528a341. Other discs and versions are untested and may not start.\n\nInstall tutorial\n\n1. Install the IPA\nDownload Halo3.ipa below and sign it with your sideloading app. The signature must keep the app's two entitlements, extended virtual addressing and increased memory limit: the game needs a 4 GB address space and won't start without them.\n\n2. Open the app once\nLaunch Halo 3. With no game files it shows *\"Copy your own Halo 3 files into this app's folder\"*. That's expected: the app has now created its folder. Close it.\n\n3. Get the files from your disc\nYou need the disc's contents as plain files. From an ISO of your disc, on a Mac or PC with Python 3:\n\nsh\ngit clone https://github.com/DevZer0D4Y/Halo3-iOS\npython3 Halo3-iOS/tools/xdvdfs_extract.py \"Halo 3.iso\" Halo3-files\n\nextract-xiso and xdvdfs work too. If you copied the disc with a modded console (Aurora/FSD, XeXMenu), you already have the files.\n\n4. Arra…\n\n完整更新说明：https://github.com/DevZer0D4Y/Halo3-iOS/releases/tag/ios-v0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "MCXONE",
+      "bundleIdentifier": "com.devz.mcxone",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Static recompiler and iOS runtime for your own copy of Minecraft: Xbox One…",
+      "localizedDescription": "Static recompiler and iOS runtime for your own copy of Minecraft: Xbox One Edition. Bring your own game files; none included.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.mcxone.png",
+      "version": "0.1",
+      "versionDate": "2026-11-30T10:32:16Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+      "size": 34867894,
+      "versions": [
+        {
+          "version": "0.1",
+          "buildVersion": "3",
+          "buildNumber": "3",
+          "date": "2026-11-30T10:32:16Z",
+          "size": 34867894,
+          "sha256": "ac71990b12700fb090716cf3e33766b58fd8ffa1f6af806372bd473d37f38fa0",
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+          "localizedDescription": "First public source release. No game files, and no prebuilt IPA: an IPA contains the translated game executable, so you build it from your own copy.\n\nBuild with your own game files\n1. On a Mac with Xcode: pip install capstone==5.0.7\n2. Copy ucrtbase, msvcp140, vcruntime140, vcruntime140_1, concrt140 and vccorlib140 (.dll) from your Windows System32 into recomp/sysdlls/\n3. MOUNT=\"/absolute/path/to/Mount\" sh recomp/build_ios.sh\n4. The app is build-xr/ios/MCXONE.ipa. It is for your own devices; don't share it.\n\nTutorial: you have your IPA, now what?\nThis release has no IPA to download. These steps start from the MCXONE.ipa you built above.\n\n1. Install it\n- Sign and install the IPA with your usual sideloading tool, such as AltStore, SideStore or Sideloadly.\n- Keep the *Increased Memory Limit* and *Extended Virtual Addressing* entitlements if your certificate allows them.\n- If iOS asks, trust your certificate in Settings > General > VPN & Device Management, and turn on Settings > Privacy & Security > Developer Mode.\n\n2. Open it once\n- \"Game files not found\" is expected. The app creates its Mount folder. Close the app.\n\n3. Copy your game files\n- Put your own Mount folder on the device (USB drive, cloud storage or file sharing from a computer).\n- In Files, copy everything inside it to On My iPhone (or iPad) > MCXONE > Mount:\n\nMCXONE/\n  Mount/\n    Minecraft.Client.exe    <- here, not in Mount/Mount\n    mssdurango.dll\n    Miles/  Common/  Durango/  Sound/  Tutorial/  DLC/  ...\n  userd…\n\n完整更新说明：https://github.com/DevZer0D4Y/MCXONE-iOS/releases/tag/v0.1"
+        }
+      ]
+    },
+    {
+      "name": "Persona 4 Golden",
+      "bundleIdentifier": "com.devz.persona4golden",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Persona 4 Golden (Switch) statically recompiled to a native iOS app. Bring your…",
+      "localizedDescription": "Persona 4 Golden (Switch) statically recompiled to a native iOS app. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.persona4golden.png",
+      "version": "0.1.0",
+      "versionDate": "2026-10-29T06:14:01Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/P4G-iOS/releases/download/build2_1/Persona4Golden-iOS-0.1.1.ipa",
+      "size": 17250693,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "12",
+          "buildNumber": "12",
+          "date": "2026-10-29T06:14:01Z",
+          "size": 17250693,
+          "sha256": "482310577e3a80c78222cbab3cf72264531394e01bb82605309daffef77f40e4",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/P4G-iOS/releases/download/build2_1/Persona4Golden-iOS-0.1.1.ipa",
+          "localizedDescription": "Bug fixes and performance fixes, solved several crashes and visual/graphical glitches."
+        }
+      ]
+    },
+    {
+      "name": "The Choicer Voicer",
+      "bundleIdentifier": "com.devz.thechoicervoicer",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unofficial iPhone and iPad port of The Choicer Voicer that runs the game from…",
+      "localizedDescription": "Unofficial iPhone and iPad port of The Choicer Voicer that runs the game from your own copy, built on a patched Godot 4.4.1",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.thechoicervoicer.png",
+      "version": "1.0.0",
+      "versionDate": "2026-10-23T16:41:25Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/TheChoicerVoicer-iOS/releases/download/1.0.0/TheChoicerVoicer-iOS.ipa",
+      "size": 28257735,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-10-23T16:41:25Z",
+          "size": 28257735,
+          "sha256": "fb2b100dc4089e25e8cadc771b4bd1b271ee7fbb79dda135454a45a46c757e4e",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/TheChoicerVoicer-iOS/releases/download/1.0.0/TheChoicerVoicer-iOS.ipa",
+          "localizedDescription": "1.0.0\n\nFirst iOS release, for The Choicer Voicer versions made with Godot 4.0 to 4.4 (tested with 0.5.1).\n\nThe game is not included. Buy it from YeahMaybe on itch.io, then copy the Windows version's .exe into Files → On My iPhone → The Choicer Voicer and reopen the app.\n\n- Runs the game from your own .exe or .pck, read straight from the file.\n- Microphone input works on iOS, with the permission requested at launch.\n- Full screen on every iPhone and iPad, in either landscape orientation; dub mode's TV and remote keep their PC layout and pack videos keep their proportions.\n- Two-finger tap as right click.\n- The game's \"open folder\" buttons open the folder in the Files app.\n- Packs, recordings and saves in the app's folder in the Files app.\n\nKnown issues: the 3D studio's lighting is flatter than on PC (no VoxelGI on Godot's Mobile renderer), and versions of the game made with Godot 4.5 or later don't load yet.\n\nInstall: sign and install the IPA with ESign, AltStore, SideStore or Sideloadly. Needs iOS 15+.\n\nUnofficial fan project, not affiliated with or endorsed by YeahMaybe. Apart from the game's logo as its icon, it contains no part of the game; it must not be sold."
+        }
+      ]
+    },
+    {
+      "name": "Superstars Tennis",
+      "bundleIdentifier": "com.devz.sstrematch",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "SEGA Superstars Tennis (Xbox 360) for iPhone and iPad, recompiled with ReXGlue",
+      "localizedDescription": "SEGA Superstars Tennis (Xbox 360) for iPhone and iPad, recompiled with ReXGlue",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.sstrematch.png",
+      "version": "1.0.0",
+      "versionDate": "2026-10-11T18:28:33Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/SegaSuperstarsTennis-iOS/releases/download/1.0.0/SEGA-Superstars-Tennis-iOS.ipa",
+      "size": 18208145,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "3",
+          "buildNumber": "3",
+          "date": "2026-10-11T18:28:33Z",
+          "size": 18208145,
+          "sha256": "f32c5abe5925edc6878ddc5522d9c6d38b6bf7b4959b724621d844d1628615f1",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/SegaSuperstarsTennis-iOS/releases/download/1.0.0/SEGA-Superstars-Tennis-iOS.ipa",
+          "localizedDescription": "Changelog\n\n1.0.0 (build 3)\n\nFirst release.\n\n- SEGA Superstars Tennis (Xbox 360) on iPhone and iPad, recompiled with the iOS port of ReXGlue and drawn through Vulkan on Metal (MoltenVK). iOS 15 or later.\n- Direct Xbox 360 ISO/XISO loading with Choose ISO, or extracted disc files in the app's game folder.\n- Matches at up to 60 FPS, capped at 60. CPU readback of the shaders' memory exports is off by default: it made the GPU thread wait for the GPU 30-50 times a frame (12-14 FPS in a match on an iPhone 14 Pro Max).\n- The game's busy waits (Direct3D's wait for the GPU, the audio threads' barrier) sleep briefly instead of spinning a core, which keeps the phone cooler during long sessions.\n- The picture stays landscape and sharp after Notification Center, Control Center, screenshots and app switches. iOS lays the window out in portrait for its background snapshot, and the swap chain used to stay portrait afterwards.\n- On-screen touch controls when no controller is connected; MFi, Xbox and PlayStation controllers.\n- Pause and resume on app switches and locking; game language from the device; shader and pipeline caches kept across launches; Apple Game Mode."
+        }
+      ]
+    },
+    {
+      "name": "JoJo Eyes of Heaven",
+      "bundleIdentifier": "com.devz.jojoeoh",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static…",
+      "localizedDescription": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.jojoeoh.png",
+      "version": "0.1.0",
+      "versionDate": "2026-12-27T15:39:27Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+      "size": 141070354,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "14",
+          "buildNumber": "14",
+          "date": "2026-12-27T15:39:27Z",
+          "size": 141070354,
+          "sha256": "183315788f085ffb03b93e9f50b536740a894eda02c7172e4b8efed9e0d042ab",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+          "localizedDescription": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\nNo game files are included. You need your own copy of the game (see below).\n\nWhat you need\n\n- The Japanese disc BLJS10318, version 1.00, as a PS3_GAME folder or an ISO. This IPA only runs that disc's program.\n- The disc's EBOOT.BIN decrypted to EBOOT.elf with RPCS3 on a computer: Utilities › Decrypt PS3 Binaries. The app has no PS3 keys, so it cannot do this step itself.\n- An iPhone 16 or newer, iOS 17 or later. Older phones may not start it.\n- About 9 GB free.\n\nInstall\n\n1. Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, ...).\n2. Open the app once, then copy the game in with the Files app (On My iPhone → JoJo Eyes of Heaven):\n   - jojo/vfs/PS3_GAME/... (the disc's PS3_GAME folder), or tap Choose ISO… in the app\n   - jojo/EBOOT.elf (the decrypted program)\n3. Tap Check again. The first start installs the game's data, as on a PS3, and takes a few minutes.\n\nIn this build\n\n- 30 fps, as on the PS3\n- Resolution 50–100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering\n- JoJo touch controls: move and resize every button, set the opacity\n- Bluetooth controllers\n- ISO import on the phone, including encrypted ISOs with their .dkey file\n\nKnown issues\n\n- Tested on one iPhone model so far.\n- Short frame drops can happen the first time a new effect or stage appears, while i…\n\n完整更新说明：https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/tag/v0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "Berserk",
+      "bundleIdentifier": "com.devz.berserk",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Native iPhone and iPad port of Berserk: Millennium Falcon Hen (PS2), built with…",
+      "localizedDescription": "Native iPhone and iPad port of Berserk: Millennium Falcon Hen (PS2), built with PS2Apple's static recompiler. Bring your own disc.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.berserk.png",
+      "version": "1.0.0",
+      "versionDate": "2026-11-19T19:19:40Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa",
+      "size": 22557049,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "10",
+          "buildNumber": "10",
+          "date": "2026-11-19T19:19:40Z",
+          "size": 22557049,
+          "sha256": "f7d19385ce833b7e5bcd60aebfbc5f85e248b7477420d21cb176d599776a4a00",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa",
+          "localizedDescription": "Native iPhone and iPad port of *Berserk: Millennium Falcon Hen Seima Senki no Shou* (PS2, SLPM-65688). The game's code runs as compiled ARM64: no emulator, no interpreter, no JIT.\n\n- Widescreen 16:9 without stretching, with menus and HUD optionally kept at 4:3\n- Internal resolution 1×, 2× or 3×, fixed 30 FPS\n- On-screen controls you can move, resize and hide; Bluetooth controllers\n- Cheats: infinite health, infinite EXP\n\nYou need your own ISO of the Japanese release. For English or Italian, apply Wesker90's v1.1 patch to your ISO and select the patched ISO.\n\nThe IPA is unsigned: sign and install it with AltStore, SideStore, Sideloadly, ESign or similar. Requires iOS or iPadOS 18 or later.\n\nApp name: Berserk · Bundle ID: com.devz.berserk\nSHA-256 of Berserk-iOS-1.0.0.ipa: f7d19385ce833b7e5bcd60aebfbc5f85e248b7477420d21cb176d599776a4a00"
+        }
+      ]
+    },
+    {
+      "name": "inFAMOUS 2",
+      "bundleIdentifier": "com.devz.infamous2",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "inFAMOUS 2 (PS3) as a native iPhone app: static recompilation to ARM64, Metal.…",
+      "localizedDescription": "inFAMOUS 2 (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.infamous2.png",
+      "version": "0.1.0",
+      "versionDate": "2026-12-05T12:34:06Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+      "size": 32796293,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "202612041432",
+          "buildNumber": "202612041432",
+          "date": "2026-12-05T12:34:06Z",
+          "size": 32796293,
+          "sha256": "60b55d5eb54ed28f744c14d8029f64e1d6940ecefefbe26e8775c00bb9b122f9",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+          "localizedDescription": "First public build of inFAMOUS 2 for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\nNo game files are included. You need your own copy of the game (see below).\n\nWhat you need\n\n- inFAMOUS 2, European disc BCES01143, version 01.00, as a folder dump. This IPA only runs that executable.\n- The disc's EBOOT.BIN decrypted to EBOOT.elf with RPCS3 (rpcs3 --decrypt PS3_GAME/USRDIR/EBOOT.BIN, after installing the PS3 firmware in RPCS3).\n- iOS 17 or later, A12 or newer. Tested on an iPhone 16 Pro Max.\n- About 10 GB free with the English dub.\n\nInstall\n\n1. Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, ...).\n2. Copy the game into the app's Documents (Files → On My iPhone → inFAMOUS 2):\n   - infamous2/vfs/PS3_GAME/... (the disc's PS3_GAME folder)\n   - infamous2/vfs/PS3_GAME/USRDIR/EBOOT.elf (the decrypted executable)\n3. Open the app. The first start installs the game's HDD data, as on a PS3.\n\nIn this build\n\n- Widescreen that fills the screen (HUD kept at 16:9), switchable\n- Resolution 50–100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering\n- Frame rate: Up to 30 or Steady 20 (touch panel)\n- On-screen DualShock with a layout editor and haptic rumble; Bluetooth controllers work\n- Game language follows the device language\n- Shader warm-up and a Metal pipeline archive to cut hitches after the first run\n\nKnown issues\n\n- Gameplay renders about 17–25 fps on an iPhone 16 Pro Max; 30 is reac…\n\n完整更新说明：https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/tag/v0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "MCSM",
+      "bundleIdentifier": "com.devz.mcsm",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Minecraft: Story Mode (Switch) recompiled for iPhone and iPad. Bring your own…",
+      "localizedDescription": "Minecraft: Story Mode (Switch) recompiled for iPhone and iPad. Bring your own game.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.mcsm.png",
+      "version": "0.1.0",
+      "versionDate": "2026-11-13T18:03:00Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/MinecraftStoryMode-iOS/releases/download/v0.1.0/MCSM-iOS.ipa",
+      "size": 17903749,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "7",
+          "buildNumber": "7",
+          "date": "2026-11-13T18:03:00Z",
+          "size": 17903749,
+          "sha256": "74c324d6101ed6f640f97480a27ff63a61f1ccd816ed5310dbae4a16a6660216",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/MinecraftStoryMode-iOS/releases/download/v0.1.0/MCSM-iOS.ipa",
+          "localizedDescription": "Minecraft: Story Mode recompiled for iPhone and iPad. No game files included: bring your own game and prod.keys. Bundle ID com.devz.mcsm."
+        }
+      ]
+    },
+    {
+      "name": "Atlas Launcher",
+      "bundleIdentifier": "net.atlasclient.ios.atlaspe",
+      "developerName": "cdn.atlasclient.net",
+      "localizedDescription": "Atlas Launcher（net.atlasclient.ios.atlaspe）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/net.atlasclient.ios.atlaspe.png",
+      "version": "3.1.0",
+      "versionDate": "2026-12-17T20:35:33Z",
+      "downloadURL": "https://cdn.atlasclient.net/ios/launcher/latest",
+      "size": 23238614,
+      "versions": [
+        {
+          "version": "3.1.0",
+          "buildVersion": "18",
+          "buildNumber": "18",
+          "date": "2026-12-17T20:35:33Z",
+          "size": 23238614,
+          "sha256": "34ceba085d110816c3aaca806e517503f8e503dc2381de75eebc0584e90050cb",
+          "minOSVersion": "16.1",
+          "downloadURL": "https://cdn.atlasclient.net/ios/launcher/latest"
+        }
+      ]
+    },
+    {
+      "name": "Beans Music",
+      "bundleIdentifier": "com.beans.app",
+      "developerName": "XIaodou0416",
+      "subtitle": "Beans Music - iOS 26 液态玻璃风格第三方音乐播放器（仅供学习）",
+      "localizedDescription": "Beans Music - iOS 26 液态玻璃风格第三方音乐播放器（仅供学习）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.beans.app.png",
+      "version": "1.6.6",
+      "versionDate": "2026-09-06T12:41:32Z",
+      "downloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+      "size": 8761833,
+      "versions": [
+        {
+          "version": "1.6.6",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-09-06T12:41:32Z",
+          "size": 8761833,
+          "sha256": "8b8dda2a2c1fd337f14cc5b73e35cd130b8168be4e2523559d96de09456bb10c",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+          "localizedDescription": "本次更新：\n\n- 增加网易云音乐和 QQ 音乐歌单广场搜索功能\n- 优化歌曲封面缓存\n- 优化歌词划动后自动回到当前播放歌词的问题\n- 优化整体流畅性，低系统版本请实测反馈\n- 优化网易云私人漫游；如遇问题可尝试心动模式\n- 简化搜索界面，移除均衡器注释\n- 更换酷狗音乐歌单广场接口\n- 修复 QQ 音乐本身有会员但无法播放的问题\n- 修复 iOS 26 以下系统无法返回的问题"
+        }
+      ]
+    },
+    {
+      "name": "CapCut",
+      "bundleIdentifier": "com.lemon.lvoverseas",
+      "developerName": "ipa.cypwn.xyz",
+      "localizedDescription": "CapCut（com.lemon.lvoverseas）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.lemon.lvoverseas.png",
+      "version": "12.0",
+      "versionDate": "2024-08-07T06:33:33Z",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/CapCut_12.0_Cracked.ipa",
+      "size": 136873801,
+      "versions": [
+        {
+          "version": "12.0",
+          "buildVersion": "9.0.0.20",
+          "buildNumber": "9.0.0.20",
+          "date": "2024-08-07T06:33:33Z",
+          "size": 136873801,
+          "sha256": "3f54890e077093ecf2321a4a9a70886959afd61d1bd9eff098cd1e4b58a519c2",
+          "minOSVersion": "10.0",
+          "downloadURL": "https://ipa.cypwn.xyz/ipas/CapCut_12.0_Cracked.ipa"
+        }
+      ]
+    },
+    {
+      "name": "AnimeFlow",
+      "bundleIdentifier": "com.ligg.animeflow",
+      "developerName": "openAnimeFlow",
+      "subtitle": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
+      "localizedDescription": "跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.ligg.animeflow.png",
+      "version": "2.8.2",
+      "versionDate": "2026-12-27T14:50:43Z",
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+      "size": 40144782,
+      "versions": [
+        {
+          "version": "2.8.2",
+          "buildVersion": "2.8.2",
+          "buildNumber": "2.8.2",
+          "date": "2026-12-27T14:50:43Z",
+          "size": 40144782,
+          "sha256": "575dcde7c2ac9fe36aca65e302025fd803c97dd48f1eba32b457aaa528d2fbbb",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+          "localizedDescription": "更新内容\n\n2.8.2 更新\n\n优化\n\n- 使用WebSocket管理在线状态，播放器相关事件和心跳不在发送大量请求\n- 社区在线数据在登录状态变化时重建数据订阅\n\n修复\n\n- 修复观看下载的缓存视频资源时剧集观看状态更新异常问题 #135\n\n优化\n\n- 优化部分ui细节\n\n通知\n\n- 无法获取弹幕是因为本月(12.25)起弹幕api额度耗尽，下个月恢复。后端已新增缓存服务减缓额度消耗避免再次出现无法获取弹幕的情况。\n- 现在不在允许同一平台同时登录一个账号，例如一台android设备登陆了账号a另一台android设备再登录账号a原来设备的账号就会下线但ios设备登录的账号a不受影响\n\n---\n\n下载\n- 每个设备的安装包后缀: 苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)\n- android分多个包: v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) \n- windows分多个包: .zip(解压直接使用)、.exe(安装后使用，推荐用这个)"
+        }
+      ]
+    },
+    {
+      "name": "Baka",
+      "bundleIdentifier": "ani.baka",
+      "developerName": "AniBakaBaka",
+      "subtitle": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "localizedDescription": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/ani.baka.png",
+      "version": "5.3.1",
+      "versionDate": "2026-12-26T12:26:21Z",
+      "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+      "size": 22595812,
+      "versions": [
+        {
+          "version": "5.3.1",
+          "buildVersion": "261226",
+          "buildNumber": "261226",
+          "date": "2026-12-26T12:26:21Z",
+          "size": 22595812,
+          "sha256": "f01b1060b3d84c20c439cf329b3e06b419afa5302593b3227226e7e22aa5a2a5",
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa",
+          "localizedDescription": "- 新增最高 200% 软件音量增益，音量条高亮区分增益区间；移动端、桌面端和 TV 端播放器设置同步提供实时音量调节，按下系统音量减键时自动退出增益。\n- 修复 iOS 首次使用 DLNA 投屏或扫码登录 TV 端时因本地网络权限弹窗导致连接失败的问题。\n- 统一手机、桌面与 TV 端番剧详情页。新增「制作人员」列表、详情页内选集（支持剧照网格/列表切换、正倒序排序与单集进度）、随封面/剧照变化的动态氛围主题色，以及桌面宽屏三栏布局。\n- 详情页播放按钮同步显示当前集观看进度与时间；桌面宽屏和 TV 端的追番弹窗改为居中对话框；角色、制作人员、评价和相关动画加载失败时均可直接重试。\n- 优化宽屏和横屏下的首页轮播尺寸，避免遮挡下方内容。修复排行榜卡片在部分中文字体下标题溢出的问题。\n- 移动端应用设置新增「显示里世界按钮」开关，默认关闭。\n- 首页改为全屏剧照背景与顶部信息展台，移动焦点时实时切换当前番剧的背景与简介。\n- 详情页补齐首屏以下的分集横排、角色、制作人员、评价与相关推荐分区，支持在弹窗中查看完整资料，并适配系统「减少动画」设置。\n- 重做详情页与播放页共用的换源面板。移动端改为按结果数量自适应收起的底部抽屉，桌面与 TV 端采用宽屏分栏布局；展示当前集标题、来源筛选、搜索别名与合并线路，并延续详情页动态主题色。\n- 优化多源并发请求调度\n- 优化冷启动与界面性能\n- 优化移动端详情页转场，改为轻量裁剪展开过渡，移除全屏截图缩放以减少掉帧。\nFull Changelog: https://github.com/AniBakaBaka/AniBaka/compare/5.3.0+261211...5.3.1+261226"
+        }
+      ]
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "subtitle": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose…",
+      "localizedDescription": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.animeko.animeko.png",
+      "version": "6.6.0",
+      "versionDate": "2026-12-30T23:24:33Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
+      "size": 50146247,
+      "versions": [
+        {
+          "version": "6.6.0",
+          "buildVersion": "6.6.31",
+          "buildNumber": "6.6.31",
+          "date": "2026-12-30T23:24:33Z",
+          "size": 50146247,
+          "sha256": "3deff7085e676ac2b6417683ec1386f4afd666bb668954420e9e80307e699163",
+          "minOSVersion": "15.1",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
+          "localizedDescription": "- 新增从哔哩哔哩导入追番和观看进度，扫码登录后自动对应 Bangumi 条目，预览修改并确认后写入收藏 (#3824, #3825 by @leng-yue)\n- 桌面端画质增强新增「均衡」档，效果和性能开销介于「性能优先」与「最高质量」之间\n- 播放器的图标按钮在鼠标悬停或长按时显示功能提示\n- macOS 支持选择和播放带内封字幕的资源，不再将其标记为不支持播放\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n- 画质增强和画面比例菜单的标题与选项更易区分，当前选中项以主题色和对勾标出\n- 降低资源标题匹配时的内存开销 (#3787 by @zolicat)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复宽屏下点击海报样式的搜索结果可能闪退的问题 (#3792 by @Claniel)\n- 修复宽屏搜索页已是列表布局时，选择被截断的搜索结果可能闪退的问题\n- 修复条目首次加载被中断后缺少剧集、无法选集播放的问题 (#3807 by @vaz1306011)\n- 修复收藏页和「继续观看」刷新中途被打断后，条目缺少剧集、无法选集播放的问题\n- 修复数据源订阅更新失败后要等一小时才重试的问题，新安装时网络尚未就绪也能很快获取在线数据源 (#3344 by @GrahamZen)\n- 修复 Windows 上缓存目录设在网络映射盘时，启动后被改回 C 盘的问题\n- 修复部分数据源中 sp02 等特殊剧集编号丢失的问题，并改进特殊剧集的排序 (#3833 by @ShiroKSH)\n- 修复缓存下载的播放链接过期后任务长时间停在 0 速度的问题，现在会直接显示下载失败 (#3828 by @huocai250)\n- 修复重新开始失败的下载任务后仍显示上次错误信息的问题 (#3790 by @zolicat)\n- 修复调整弹幕字号等设置或跳转进度后，本应显示的顶部和底部弹幕消失的问题 (#3789 by @zolicat)\n- 修复部分 Linux 系统无法打开默认浏览器，Bangumi 登录等授权页面只能手动复制链接的问题 (#3798 by @Mystery406)\n- 修复部分 Linux 桌面环境下 Dock 和应用切换器中缺少应用图标、名称显示异常的问题 (#3776 by @JingYu520626)\n- 桌面端打包时校验全部类的字节码，避免发布版打开部分界面时闪退 (#3826 by @leng-yue)\n- iOS 最低支持版本降至 15.1，不支持画质增强的旧设备自动使用原生播放\n- macOS 最低支持版本调整为 13.3\n\nFull Changelog: https://github.com/open-ani/animeko/compare/v6.5.0...v6.6.0-beta01\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases…\n\n完整更新说明：https://github.com/open-ani/animeko/releases/tag/v6.6.0-beta01"
+        }
+      ]
+    },
+    {
+      "name": "SuperMario64",
+      "bundleIdentifier": "xyz.cypwn.sm64ios-60fps",
+      "developerName": "archive.org",
+      "localizedDescription": "SuperMario64（xyz.cypwn.sm64ios-60fps）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/xyz.cypwn.sm64ios-60fps.png",
+      "version": "1.2.1",
+      "versionDate": "2024-09-15T10:41:11Z",
+      "downloadURL": "https://archive.org/download/super-mario-64_202409/SuperMario64_60FPS_1.2.1.ipa",
+      "size": 9222773,
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2024-09-15T10:41:11Z",
+          "size": 9222773,
+          "sha256": "2d2374796cd8168e3bbb90dd9f496e616a17528448533647906ccfd10e94110f",
+          "minOSVersion": "13.2",
+          "downloadURL": "https://archive.org/download/super-mario-64_202409/SuperMario64_60FPS_1.2.1.ipa"
+        }
+      ]
+    },
+    {
+      "name": "unc0ver",
+      "bundleIdentifier": "science.xnu.undecimus",
+      "developerName": "pwn20wndstuff",
+      "subtitle": "unc0ver jailbreak for iOS 11.0 - 12.4",
+      "localizedDescription": "unc0ver jailbreak for iOS 11.0 - 12.4",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/science.xnu.undecimus.png",
+      "version": "5.2.0",
+      "versionDate": "2020-06-09T23:06:22Z",
+      "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v5.2.0/unc0ver_5.2.0.ipa",
+      "size": 43235739,
+      "versions": [
+        {
+          "version": "5.2.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2020-06-09T23:06:22Z",
+          "size": 43235739,
+          "sha256": "bb2d455c130d07b7c81bd548a66eb3ceecea047c14ca8021040716651b4d3234",
+          "minOSVersion": "11.0",
+          "downloadURL": "https://github.com/pwn20wndstuff/Undecimus/releases/download/v5.2.0/unc0ver_5.2.0.ipa",
+          "localizedDescription": "Last updated at: 06/09/2020\n\n06/09/2020 - v5.2.0 was released for production with the following changes:\n\n⚠️ Support development with https://phonerebel.com ⚠️\n\n- Enable iOS 13.5.5~b1 support\n- Fix a logic bug in disabling auto updates\n- Update bundled Cydia to fix crashes on iOS 13.5 with Hardware Keyboard enabled"
+        }
+      ]
+    },
+    {
+      "name": "zContainer",
+      "bundleIdentifier": "app.reiko.zcontainer",
+      "developerName": "repo.getzeus.app",
+      "localizedDescription": "zContainer（app.reiko.zcontainer）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/app.reiko.zcontainer.png",
+      "version": "2.0",
+      "versionDate": "2026-12-30T20:28:29Z",
+      "downloadURL": "https://repo.getzeus.app/assets/apps/zcontainer/zContainer-2.0-19.ipa",
+      "size": 55929904,
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "19",
+          "buildNumber": "19",
+          "date": "2026-12-30T20:28:29Z",
+          "size": 55929904,
+          "sha256": "125d04684b1e15f5a562f5a4bfa18d79451af22bec475034df2c7c8538b2283f",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zcontainer/zContainer-2.0-19.ipa"
+        }
+      ]
+    },
+    {
+      "name": "ZEUS",
+      "bundleIdentifier": "com.zeusln.zeus",
+      "developerName": "ZeusLN",
+      "subtitle": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
+      "localizedDescription": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.zeusln.zeus.png",
+      "version": "13.2.6",
+      "versionDate": "2026-12-21T15:18:52Z",
+      "downloadURL": "https://github.com/ZeusLN/zeus/releases/download/v13.2.6/zeus-v13.2.6.ipa",
+      "size": 81103748,
+      "versions": [
+        {
+          "version": "13.2.6",
+          "buildVersion": "1206",
+          "buildNumber": "1206",
+          "date": "2026-12-21T15:18:52Z",
+          "size": 81103748,
+          "sha256": "478764dbf60ec5f594035adb0d2b357e3490c04a8a07c8d88a85f515f60cc955",
+          "minOSVersion": "15.1",
+          "downloadURL": "https://github.com/ZeusLN/zeus/releases/download/v13.2.6/zeus-v13.2.6.ipa",
+          "localizedDescription": "v13.2.6 Highlights:\n\n- LDK Node v0.7.1-zeus-rl-0.2.9\n- CDK v0.18.7\n- Full Tor routing coverage\n- Hardened authentication procedures to ZEUS Pay and LND backups services\n- Improved Cashu offline sweep & recovery reliability\n- Further security hardening measures\n- Miscellaneous bug fixes\n- Miscellaneous UI improvements\n\nSpecial thanks\n\nWe're grateful to have received code and security scans from the following teams and individuals:\n\n- Project Loupe\n- Opensats' Red Team\n- MrHodl\n- Renato Garda\n- dritzps\n- tcp-raw\n\nThank you for helping us fortify ZEUS.\n\nWhat's Changed\n* tools: regtest-rig: run on Windows (Git Bash) by @kaloudis in https://github.com/ZeusLN/zeus/pull/5735\n* views: Receive: convert an LNURL-withdraw that arrives later in sats by @kaloudis in https://github.com/ZeusLN/zeus/pull/5434\n* android: don't follow redirects on WebSocket handshakes by @kaloudis in https://github.com/ZeusLN/zeus/pull/5705\n* stores: CashuStore: clear loading when removeMint fails by @kaloudis in https://github.com/ZeusLN/zeus/pull/5634\n* backends: LndHub: reject a login response without an access token by @kaloudis in https://github.com/ZeusLN/zeus/pull/5038\n* stores: ChannelBackupStore: point NO_BACKUP_FOUND at the server test by @kaloudis in https://github.com/ZeusLN/zeus/pull/5751\n* views: PaymentRequest: send the custom amount only for no-amount invoices by @kaloudis in https://github.com/ZeusLN/zeus/pull/5167\n* utils: Bolt11Utils: cap decode input at 7089 characters by @kaloudis in https…\n\n完整更新说明：https://github.com/ZeusLN/zeus/releases/tag/v13.2.6"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon GO",
+      "bundleIdentifier": "com.nianticlabs.pokemongo",
+      "developerName": "ipogo.app",
+      "localizedDescription": "Pokémon GO（com.nianticlabs.pokemongo）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.nianticlabs.pokemongo.png",
+      "version": "0.441.2",
+      "versionDate": "2026-12-26T09:27:17Z",
+      "downloadURL": "https://ipogo.app/download/ipogo-4.8.5.ipa",
+      "size": 148665861,
+      "versions": [
+        {
+          "version": "0.441.2",
+          "buildVersion": "0",
+          "buildNumber": "0",
+          "date": "2026-12-26T09:27:17Z",
+          "size": 148665861,
+          "sha256": "e471cff58f0c4cfd11419732d88256fbc1e949cba35b1a4b77b664affb713fa0",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://ipogo.app/download/ipogo-4.8.5.ipa"
+        }
+      ]
+    },
+    {
+      "name": "LemoNX",
+      "bundleIdentifier": "com.ltchipotle.LemoNX",
+      "developerName": "codeberg.org",
+      "localizedDescription": "LemoNX（com.ltchipotle.LemoNX）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.ltchipotle.LemoNX.png",
+      "version": "2026.12.30",
+      "versionDate": "2026-12-30T19:11:53Z",
+      "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa",
+      "size": 139978228,
+      "versions": [
+        {
+          "version": "2026.12.30",
+          "buildVersion": "465",
+          "buildNumber": "465",
+          "date": "2026-12-30T19:11:53Z",
+          "size": 139978228,
+          "sha256": "c32c4bfd43c92c9d45a0f4626a0dc4a38f8bf8088b86eb5b45e556a4bc023028",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Hana",
+      "bundleIdentifier": "sh.celia.hana",
+      "developerName": "celia-sh",
+      "subtitle": "Hanime1 第三方客户端",
+      "localizedDescription": "Hanime1 第三方客户端",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/sh.celia.hana.png",
+      "version": "1.1.0",
+      "versionDate": "2026-08-27T09:13:24Z",
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
+      "size": 5181163,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "45",
+          "buildNumber": "45",
+          "date": "2026-08-27T09:13:24Z",
+          "size": 5181163,
+          "sha256": "4150dfd231e5be0c9af186bb12136e86967ac6443644d62db38cfb6f56e1e47f",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
+          "localizedDescription": "## What's Changed 🧐\n\n摘要\n\n - 优化视频详情页、系列横向滚动和相关推荐布局。\n - 改进播放列表弹窗交互。\n - 改进 Cloudflare 验证恢复、收藏同步、下载删除失败处理。\n - 更改后台下载会话标识。\n - 调整订阅控件、标签标题、间距和界面适配。\n - 增加 Cloudflare、会话、收藏、滚动布局等测试。\n\n工程\n\n- 仓库迁移到 celia-sh 下，欢迎 PR。\n\n说明\n\n小修小补。\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\nbash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：添加到侧载工具 ↗️\n了解其它项目：celia-sh/Novella 📚\n闲聊吹水 / 反馈问题：点此加入 ✈️"
+        }
+      ]
+    },
+    {
+      "name": "CloverPit",
+      "bundleIdentifier": "com.PanikArcade.CloverPit",
+      "developerName": "ipa.cypwn.xyz",
+      "localizedDescription": "CloverPit（com.PanikArcade.CloverPit）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.PanikArcade.CloverPit.png",
+      "version": "1.4.8",
+      "versionDate": "2026-07-07T19:17:37Z",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/CloverPit-1.4.8.ipa",
+      "size": 146330883,
+      "versions": [
+        {
+          "version": "1.4.8",
+          "buildVersion": "8",
+          "buildNumber": "8",
+          "date": "2026-07-07T19:17:37Z",
+          "size": 146330883,
+          "sha256": "cd55968e6f6b7f170572e2a86237ca62226ac8a7f7be099d44174553bc4fa732",
+          "minOSVersion": "10.0",
+          "downloadURL": "https://ipa.cypwn.xyz/ipas/CloverPit-1.4.8.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Vesc Tool",
+      "bundleIdentifier": "com.vesc-project.vesc-tool",
+      "developerName": "ipa.cypwn.xyz",
+      "localizedDescription": "Vesc Tool（com.vesc-project.vesc-tool）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.vesc-project.vesc-tool.png",
+      "version": "6.06.2",
+      "versionDate": "2026-02-20T21:31:16Z",
+      "downloadURL": "https://ipa.cypwn.xyz/ipas/Vesc_Tool_6.06.2.ipa",
+      "size": 90446319,
+      "versions": [
+        {
+          "version": "6.06.2",
+          "buildVersion": "6.06.2",
+          "buildNumber": "6.06.2",
+          "date": "2026-02-20T21:31:16Z",
+          "size": 90446319,
+          "sha256": "888b2fda381cb40344b0b6ae8f3f5bb8a7ec615fb64176ed6a1e1c0d7dce08db",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://ipa.cypwn.xyz/ipas/Vesc_Tool_6.06.2.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Flappy Bird",
+      "bundleIdentifier": "org.brandonplank.flappybird",
+      "developerName": "crypticplank",
+      "subtitle": "A 1:1 Flappy Bird Clone written 100% in swift!",
+      "localizedDescription": "A 1:1 Flappy Bird Clone written 100% in swift!",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.brandonplank.flappybird.png",
+      "version": "4.5",
+      "versionDate": "2026-09-10T17:53:41Z",
+      "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
+      "size": 1238203,
+      "versions": [
+        {
+          "version": "4.5",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-09-10T17:53:41Z",
+          "size": 1238203,
+          "sha256": "76877101e96ffbcb2c1f39cce8c665de3645d0bf112834cb3956b49244463a32",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
+          "localizedDescription": "Full Changelog: https://github.com/brandonplank/flappybird/compare/4.3...4.5\n\n* Added support for iOS 27\n* Made the bird act like the original game\n\nMore coming soon.\nsorry for 4 years without updates :("
+        }
+      ]
+    },
+    {
+      "name": "DH 2014",
+      "bundleIdentifier": "com.glu.deerhunt2",
+      "developerName": "archive.org",
+      "localizedDescription": "DH 2014（com.glu.deerhunt2）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.glu.deerhunt2.png",
+      "version": "2.2.0",
+      "versionDate": "2025-05-21T19:35:23Z",
+      "downloadURL": "https://archive.org/download/deer_hunter_2014_2.2.0_ios_5.1/Deer_Hunter_2014_2.2.0_ios_5.1.ipa",
+      "size": 123091236,
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "2.2.0",
+          "buildNumber": "2.2.0",
+          "date": "2025-05-21T19:35:23Z",
+          "size": 123091236,
+          "sha256": "ad6fa452a99ca56c32ae4c5628ac599d832fb825d368fec97051c2ff579235f5",
+          "minOSVersion": "5.1",
+          "downloadURL": "https://archive.org/download/deer_hunter_2014_2.2.0_ios_5.1/Deer_Hunter_2014_2.2.0_ios_5.1.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Nado TV",
+      "bundleIdentifier": "com.nadotv.nadoTv",
+      "developerName": "pub-25644d4114404c50baab5bb1fb002079.r2.dev",
+      "localizedDescription": "Nado TV（com.nadotv.nadoTv）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.nadotv.nadoTv.png",
+      "version": "1.0.4",
+      "versionDate": "2026-10-24T08:12:39Z",
+      "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-nadotv-nadotv-014a4e4a/current.ipa",
+      "size": 23701403,
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "5",
+          "buildNumber": "5",
+          "date": "2026-10-24T08:12:39Z",
+          "size": 23701403,
+          "sha256": "8d6926bd90ab04774f97753dbfb255559c00a954ce4a38f6a60635ba790a773b",
+          "minOSVersion": "10.0",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-nadotv-nadotv-014a4e4a/current.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Anime Cloud",
+      "bundleIdentifier": "com.animecloud.rm",
+      "developerName": "pub-25644d4114404c50baab5bb1fb002079.r2.dev",
+      "localizedDescription": "Anime Cloud（com.animecloud.rm）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.animecloud.rm.png",
+      "version": "6.5",
+      "versionDate": "2026-10-23T10:25:33Z",
+      "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-animecloud-rm-aae34788/current.ipa",
+      "size": 8939210,
+      "versions": [
+        {
+          "version": "6.5",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-10-23T10:25:33Z",
+          "size": 8939210,
+          "sha256": "653972c0da4f6c894b4c708e18ca5696f431c42ba7a7b3ecc776acf1c50fa5c2",
+          "minOSVersion": "10.0",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-animecloud-rm-aae34788/current.ipa"
+        }
+      ]
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "claration",
+      "subtitle": "Free on-device iOS/iPadOS application manager/installer, using certificates…",
+      "localizedDescription": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/thewonderofyou.Feather.png",
+      "version": "2.10.0",
+      "versionDate": "2026-12-09T05:49:34Z",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "size": 14207944,
+      "versions": [
+        {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "buildNumber": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
+          "size": 14207944,
+          "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "localizedDescription": "Thank you for all your feedback and contributions!\n\n> [!TIP]\n> For idevice configuration, you can use Impactor for easily retrieving a pairing file for installing!\n\nWhat's Changed\n* Added app update checker inside of library.\n* Added option to merge entitlements inside of signing options.\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\n* Added Korean localization by @seomin0610 in #674\n* Added an alert before initiating a download via URL scheme.\n* Added minimum iOS information within app details by @Am1nCmd in #721\n* Added MikeBuildsApps as a default source.\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\n* Fixed crash when checking certificate revocation.\n* Removed unused settings bundle.\n\nNew Contributors\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\n\nFull Changelog: https://github.com/claration/Feather/compare/v2.9.0...v2.10.1"
+        }
+      ]
+    },
+    {
+      "name": "StikPair",
+      "bundleIdentifier": "com.stik.StikPair",
+      "developerName": "StikDebug",
+      "subtitle": "A simple SwiftUI iOS app that creates a pairing file on-device.",
+      "localizedDescription": "A simple SwiftUI iOS app that creates a pairing file on-device.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.stik.StikPair.png",
+      "version": "1.2.0",
+      "versionDate": "2026-08-25T22:16:01Z",
+      "downloadURL": "https://github.com/StikDebug/StikPair/releases/download/v1.2.0/StikPair.ipa",
+      "size": 7735750,
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-08-25T22:16:01Z",
+          "size": 7735750,
+          "sha256": "985318aa155bb1d169ef9456db9b0ba2f3cd526168d05e6df806bc9f998b4108",
+          "minOSVersion": "27.0",
+          "downloadURL": "https://github.com/StikDebug/StikPair/releases/download/v1.2.0/StikPair.ipa",
+          "localizedDescription": "What's Changed\n* Fix build action by @CelloSerenity in https://github.com/StikDebug/StikPair/pull/7\n* Apple TV wireless pairing by @CelloSerenity in https://github.com/StikDebug/StikPair/pull/8\n\nNew Contributors\n* @CelloSerenity made their first contribution in https://github.com/StikDebug/StikPair/pull/7\n\nFull Changelog: https://github.com/StikDebug/StikPair/compare/v1.1.0...v1.2.0"
+        }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
+      "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.stik.stikdebug.png",
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T06:07:23Z",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "size": 17399661,
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-16T06:07:23Z",
+          "size": 17399661,
+          "sha256": "15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "localizedDescription": "* Yet another loopback VPN migration\n* Proper Apple TV support\n* Misc fixes, including #507\n\nWhat's Changed\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\n\nNew Contributors\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\n\nFull Changelog: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0"
+        }
+      ]
+    },
+    {
+      "name": "AetherPS4",
+      "bundleIdentifier": "com.aether.ps4ios",
+      "developerName": "Leviidev",
+      "subtitle": "PS4 Emulator for iOS & iPadOS (core with standalone app)",
+      "localizedDescription": "PS4 Emulator for iOS & iPadOS (core with standalone app)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.aether.ps4ios.png",
+      "version": "1.2.0",
+      "versionDate": "2026-09-12T02:48:11Z",
+      "downloadURL": "https://github.com/Leviidev/AetherPS4/releases/download/v1.2/AetherPS4-iOS.ipa",
+      "size": 34208394,
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "12",
+          "buildNumber": "12",
+          "date": "2026-09-12T02:48:11Z",
+          "size": 34208394,
+          "sha256": "7e342a8668608bf116c9253cbeab3e69ccb655efce580d9ceddf8f1b55bbe1f6",
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/Leviidev/AetherPS4/releases/download/v1.2/AetherPS4-iOS.ipa",
+          "localizedDescription": "What's Changed\n* Prevent iOS crash on first launch in a fresh sandbox by @hernan0078 in https://github.com/Leviidev/AetherPS4/pull/5\n* Add 'Continue Anyway' button to SetupCheckView by @itsjaylmao in https://github.com/Leviidev/AetherPS4/pull/7\n* Improve iOS runtime compatibility and startup feedback by @hernan0078 in https://github.com/Leviidev/AetherPS4/pull/6\n* Replace Minecraft with Rocket League in README by @itsjaylmao in https://github.com/Leviidev/AetherPS4/pull/9\n\nNew Contributors\n* @hernan0078 made their first contribution in https://github.com/Leviidev/AetherPS4/pull/5\n* @itsjaylmao made their first contribution in https://github.com/Leviidev/AetherPS4/pull/7\n\nFull Changelog: https://github.com/Leviidev/AetherPS4/compare/v1.0.1...v1.2"
+        }
+      ]
+    },
+    {
+      "name": "MeloVertex",
+      "bundleIdentifier": "com.vertexselection.MeloVertex",
+      "developerName": "VertexSelection",
+      "subtitle": "A fork of MeloNX that fixes keyboard and setup problems in the original repo.",
+      "localizedDescription": "A fork of MeloNX that fixes keyboard and setup problems in the original repo.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.vertexselection.MeloVertex.png",
+      "version": "2.4.5",
+      "versionDate": "2026-05-06T18:54:52Z",
+      "downloadURL": "https://github.com/VertexSelection/MeloVertex/releases/download/2.4.5/MeloVertex.ipa",
+      "size": 85263706,
+      "versions": [
+        {
+          "version": "2.4.5",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-05-06T18:54:52Z",
+          "size": 85263706,
+          "sha256": "eb14e15bafdefa1825bf5634d1546e72973636317036ac3e0d8e374db0d00e23",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/VertexSelection/MeloVertex/releases/download/2.4.5/MeloVertex.ipa",
+          "localizedDescription": "Change: Name from MeloNX to MeloVertex and added disclaimer on library launch.\nFix: Updated memory management in texture cache, less RAM should be used in games now."
+        }
+      ]
+    },
+    {
+      "name": "DolphiniOS",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "Sami-Wali",
+      "subtitle": "ryP0 Apps Source",
+      "localizedDescription": "ryP0 Apps Source",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/me.oatmealdome.DolphiniOS-njb-patreon-beta.png",
+      "version": "5.0.0b6",
+      "versionDate": "2026-09-14T01:59:16Z",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/dolphinios.ipa",
+      "size": 17963367,
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "buildVersion": "26",
+          "buildNumber": "26",
+          "date": "2026-09-14T01:59:16Z",
+          "size": 17963367,
+          "sha256": "8460c194f0b24ab3a15594e800e1533cb14e90e0aa51527b3609c7ac0f9745c2",
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/dolphinios.ipa",
+          "localizedDescription": "Staged migration of the existing public IPA assets. Source code and automation are intentionally kept in private repositories."
+        }
+      ]
+    },
+    {
+      "name": "iPSX2",
+      "bundleIdentifier": "com.otti83.iPSX2",
+      "developerName": "Sami-Wali",
+      "subtitle": "ryP0 Apps Source",
+      "localizedDescription": "ryP0 Apps Source",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.otti83.iPSX2.png",
+      "version": "0.2.0dev",
+      "versionDate": "2026-09-14T01:59:16Z",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/ipsx2.ipa",
+      "size": 11172808,
+      "versions": [
+        {
+          "version": "0.2.0dev",
+          "buildVersion": "3",
+          "buildNumber": "3",
+          "date": "2026-09-14T01:59:16Z",
+          "size": 11172808,
+          "sha256": "2f69471194aa01fdbf9111a5f0ffe58257a6cb499a6b645f075024659bc7ff08",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/ipsx2.ipa",
+          "localizedDescription": "Staged migration of the existing public IPA assets. Source code and automation are intentionally kept in private repositories."
+        }
+      ]
+    },
+    {
+      "name": "Minecraft",
+      "bundleIdentifier": "com.mojang.minecraftpe",
+      "developerName": "pub-25644d4114404c50baab5bb1fb002079.r2.dev",
+      "localizedDescription": "Minecraft（com.mojang.minecraftpe）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.mojang.minecraftpe.png",
+      "version": "1.26.71",
+      "versionDate": "2026-12-17T17:56:39Z",
+      "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
+      "size": 720030341,
+      "versions": [
+        {
+          "version": "1.26.71",
+          "buildVersion": "1.26.71.01",
+          "buildNumber": "1.26.71.01",
+          "date": "2026-12-17T17:56:39Z",
+          "size": 720030341,
+          "sha256": "885d038c419b9e9cfdf7a165fbac2fbb9d0d651cfa986e82f7a8da91e0267417",
+          "minOSVersion": "14.0",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa"
+        }
+      ]
+    },
+    {
+      "name": "EnsWilde",
+      "bundleIdentifier": "com.yangjiii.EnsWilde",
+      "developerName": "YangJiiii",
+      "subtitle": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for…",
+      "localizedDescription": "EnsWilde is a tool utilizing itunesstored & bookassetd exploits, designed for iPhone and iPad running the latest iOS Version 26.2b1.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.yangjiii.EnsWilde.png",
+      "version": "3.1.3",
+      "versionDate": "2026-02-25T15:28:02Z",
+      "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+      "size": 13591314,
+      "versions": [
+        {
+          "version": "3.1.3",
+          "buildVersion": "3",
+          "buildNumber": "3",
+          "date": "2026-02-25T15:28:02Z",
+          "size": 13591314,
+          "sha256": "a924663f814e2097378dd9e6c1367dec2119f4221e36e495fea5218c8d19165b",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
+          "localizedDescription": "EnsWilde v3.1.3\n\nUpdates\n- You can now download DDI, fully resolving all DDI-related issues (updated via Settings)\n\nFeatures\n- Added an option to hide the Dynamic Island in Theme UI  \n  *(A device restart is required for this feature to take effect)*\n- Added Feature Flags for in-app functionalities  \n  *(A device restart is required for this feature to take effect)*\n- zpatch Custom no longer requires a password\n\nGuides\n- Updated the guide for obtaining default passcode files and Apple Wallet files  \n  *(You will need a Mac or a device that can receive AirDrop)*  \n  *(The guide is available in Settings)*"
+        }
+      ]
+    },
+    {
+      "name": "3105",
+      "bundleIdentifier": "com.apple.mobile.MobileHouseArrest",
+      "developerName": "YangJiiii",
+      "subtitle": "Native iOS app-data browser, portable patch manager, limited cleaner, and…",
+      "localizedDescription": "Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.apple.mobile.MobileHouseArrest.png",
+      "version": "2.0",
+      "versionDate": "2026-09-14T06:18:20Z",
+      "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v2.0/3105-2.0-build8-20260914-125906-unsigned.ipa",
+      "size": 4604223,
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "8",
+          "buildNumber": "8",
+          "date": "2026-09-14T06:18:20Z",
+          "size": 4604223,
+          "sha256": "239cd9a10ad91bdd708bd84e1b75d6e8416a95d2b1e46e34e5e80cc58c324991",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/YangJiiii/3105/releases/download/v2.0/3105-2.0-build8-20260914-125906-unsigned.ipa",
+          "localizedDescription": "3105 2.0\n\nBản 2.0 chuyển 3105 thành một nơi thống nhất để tìm, cài đặt và quản lý Patch, hình nền, Dialer và các tính năng dành cho thiết bị.\n\nĐiểm mới\n\n- Kho nội dung mới với Dành cho bạn, Mới cập nhật và nhiều nguồn.\n- Mục Đã cài quản lý mọi loại nội dung, có biểu tượng, phân loại và thông báo cập nhật.\n- Patch hỗ trợ nhiều ứng dụng và App Group trong cùng một gói, tùy chỉnh trước khi áp dụng và mật khẩu tùy chọn.\n- Cải thiện sao lưu, đặt lại, khôi phục và xóa Patch đang hoạt động.\n- Hỗ trợ giao diện Dialer dạng .3105pass và hình nền .tendies từ kho.\n- Trình quản lý Tệp mới có Workspace, Application, App Group, tệp ẩn, thẻ, yêu thích và trình sửa plist.\n- Dọn dẹp trở thành tính năng có thể cài hoặc gỡ; các bản iOS 27 được hỗ trợ có thêm Footnote và Supervised.\n- Thiết kế lại trang chủ, nguồn, chi tiết gói và mục Đã cài; tiến trình tải và kết quả thao tác rõ ràng hơn.\n\nCài đặt\n\n- Asset đính kèm là IPA unsigned dành cho việc ký lại bằng chứng chỉ doanh nghiệp.\n- Bundle đích: com.apple.mobile.MobileHouseArrest.\n- Không hỗ trợ SideStore, AltStore, 3uTools hoặc LiveContainer.\n- Chỉ tiếp tục trên các phiên bản iOS được ứng dụng xác nhận hỗ trợ và luôn sao lưu dữ liệu trước khi áp dụng Patch.\n\n---\n\nEnglish summary\n\n3105 2.0 adds a repository marketplace, a unified Installed library, multi-app and App Group patches, configurable plist/JSON edits, dialer themes, repository wallpapers, installable 3105 features, a redesigned Files experience, and safer restore flows.\n\nThe attached IP…\n\n完整更新说明：https://github.com/YangJiiii/3105/releases/tag/v2.0"
+        }
+      ]
+    },
+    {
+      "name": "PancakeStore",
+      "bundleIdentifier": "com.jbdotparty.PancakeStore",
+      "developerName": "jailbreakdotparty",
+      "subtitle": "(EoL/Non-functional) iOS app downgrader based off of MuffinStore Jailed.…",
+      "localizedDescription": "(EoL/Non-functional) iOS app downgrader based off of MuffinStore Jailed. Supports iOS 16.4 and later.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.jbdotparty.PancakeStore.png",
+      "version": "1.3.1",
+      "versionDate": "2026-07-27T08:58:47Z",
+      "downloadURL": "https://github.com/jailbreakdotparty/PancakeStore/releases/download/1.3.1/PancakeStore_v1.3.1.ipa",
+      "size": 3130839,
+      "versions": [
+        {
+          "version": "1.3.1",
+          "buildVersion": "Release",
+          "buildNumber": "Release",
+          "date": "2026-07-27T08:58:47Z",
+          "size": 3130839,
+          "sha256": "062c081e491ee3e5d7aeb660836fdf1538530f3761810956855a7dae4b23097d",
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/jailbreakdotparty/PancakeStore/releases/download/1.3.1/PancakeStore_v1.3.1.ipa",
+          "localizedDescription": "EoL Notice\n\n  \nPancakeStore is officially EoL (End-of-Life) as of 8/22/2026.\n\n  \nApple has implemented server-side changes to the iTunes API that's used in PancakeStore, as well as other popular tools such as ipatool, which primarily include SEP-based device attestation. What this means, in short, is that PancakeStore will not work ever again unless someone figures out an alternative route for downgrading apps, or successfully re-implements the attestation logic (both of which are very difficult).\n\n  \nIn the event that this occurs, or a new method for downgrading apps is discovered and made, we will update PancakeStore.\nUntil then, consider the project EoL.\n\n  \nThank you all for all of your support of this tool, and we apologize that things have to halt like this.\n\n  \n❤️\n\nOriginal release notes\n\nThis update mainly focuses on localizations, but we recommend updating nonetheless.\n\nLocalizations\nWe've added full localization for the following languages:\n- Spanish (@isacucho)\n- Arabic (@neonmodder123)\n- Dutch (@jurre111)\n- Vietnamese (@MineTurtlee)\n- Italian (@tiziodied)\n- Swedish (@nxtcoreee3)\n- Romanian (@nxtcoreee3)\n- Norwegian (@nxtcoreee3)\n\nAs you can see, lots more languages compared to just over a day ago. We are very thankful for all of our volunteer translators for their contributions and assistance.\n\nChanges\n- Added new Translators section to the Credits list.\n- Very minor backend adjustments.\n\nThank you everybody for your patience and support!\nHappy downgrading!"
+        }
+      ]
+    },
+    {
+      "name": "mond",
+      "bundleIdentifier": "com.roooot.mond",
+      "developerName": "Sami-Wali",
+      "subtitle": "ryP0 Apps Source",
+      "localizedDescription": "ryP0 Apps Source",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.roooot.mond.png",
+      "version": "2.2",
+      "versionDate": "2026-09-14T01:59:16Z",
+      "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/mond-development-84109cb5ee11.ipa",
+      "size": 3385571,
+      "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-09-14T01:59:16Z",
+          "size": 3385571,
+          "sha256": "84109cb5ee11964ad92530e3c2e561e4164eab7711a1556cfa32e7fe4c2d8633",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/mond-development-84109cb5ee11.ipa",
+          "localizedDescription": "Staged migration of the existing public IPA assets. Source code and automation are intentionally kept in private repositories."
         }
       ]
     }
