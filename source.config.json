@@ -715,8 +715,7 @@
       "repo": "XIaodou0416/Beans-Music"
     },
     {
-      "repo": "swaggyP36000/TrollStore-IPAs",
-      "assetPattern": "^NineAnimator\\-.*\\.ipa$"
+      "repo": "SuperMarcus/NineAnimator"
     },
     {
       "url": "https://ipa.cypwn.xyz/ipas/CapCut_12.0_Cracked.ipa"
@@ -763,11 +762,6 @@
       "assetPattern": "^org\\.brandonplank\\.flappybird\\.ipa$"
     },
     {
-      "repo": "Sami-Wali/ryP0-repository",
-      "assetPattern": "^com\\.clickgamer\\.AngryBirds\\-.*\\.ipa$",
-      "tagPattern": "imports"
-    },
-    {
       "url": "https://archive.org/download/deer_hunter_2014_2.2.0_ios_5.1/Deer_Hunter_2014_2.2.0_ios_5.1.ipa"
     },
     {
@@ -802,17 +796,13 @@
       "tagPattern": "nightly"
     },
     {
-      "repo": "Sami-Wali/ryP0-repository",
-      "assetPattern": "^xenios\\-release\\-v.*\\.ipa$",
-      "tagPattern": "nightly-2"
+      "repo": "xenios-jp/XeniOS"
     },
     {
       "url": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa"
     },
     {
-      "repo": "Sami-Wali/ryP0-repository",
-      "assetPattern": "^sideinstaller\\-v.*\\.ipa$",
-      "tagPattern": "nightly-2"
+      "repo": "FrizzleM/SideInstaller"
     },
     {
       "repo": "YangJiiii/EnsWilde"
@@ -826,17 +816,17 @@
     {
       "repo": "Sami-Wali/ryP0-repository",
       "assetPattern": "^armsx2-stable-.*\\.ipa$",
-      "tagPattern": "nightly-2"
+      "tagPattern": "nightly"
     },
     {
       "repo": "Sami-Wali/ryP0-repository",
       "assetPattern": "^armsx2-nightly-.*\\.ipa$",
-      "tagPattern": "nightly-2"
+      "tagPattern": "nightly"
     },
     {
       "repo": "Sami-Wali/ryP0-repository",
       "assetPattern": "^jessi\\-.*\\.ipa$",
-      "tagPattern": "nightly-2"
+      "tagPattern": "nightly"
     },
     {
       "repo": "Sami-Wali/ryP0-repository",
