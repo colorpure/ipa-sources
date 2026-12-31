@@ -820,11 +820,6 @@
     },
     {
       "repo": "Sami-Wali/ryP0-repository",
-      "assetPattern": "^armsx2-nightly-.*\\.ipa$",
-      "tagPattern": "nightly"
-    },
-    {
-      "repo": "Sami-Wali/ryP0-repository",
       "assetPattern": "^jessi\\-.*\\.ipa$",
       "tagPattern": "nightly"
     },
