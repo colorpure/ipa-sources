@@ -1,0 +1,21 @@
+{
+  "source": {
+    "name": "我的 IPA 源",
+    "identifier": "com.colorpure.ipa-sources",
+    "subtitle": "自建聚合源",
+    "description": "个人自建的 IPA 聚合源：清单和图标托管在本仓库，IPA 下载地址指向上游 GitHub Release。",
+    "website": "https://github.com/colorpure/ipa-sources",
+    "iconFile": "",
+    "tintColor": ""
+  },
+  "baseURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main",
+  "mode": "direct",
+  "keepVersions": 1,
+  "sha256": true,
+  "downloadProxy": "",
+  "apps": [
+    {
+      "repo": "XITRIX/iTorrent"
+    }
+  ]
+}

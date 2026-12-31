@@ -1,0 +1,34 @@
+{
+  "name": "我的 IPA 源",
+  "identifier": "com.colorpure.ipa-sources",
+  "subtitle": "自建聚合源",
+  "description": "个人自建的 IPA 聚合源：清单和图标托管在本仓库，IPA 下载地址指向上游 GitHub Release。",
+  "website": "https://github.com/colorpure/ipa-sources",
+  "apps": [
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "Torrent client for iOS 16+",
+      "localizedDescription": "Torrent client for iOS 16+",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.xitrix.iTorrent2.png",
+      "version": "2.3.0",
+      "versionDate": "2026-12-01T13:25:01Z",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+      "size": 25073464,
+      "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-01T13:25:01Z",
+          "size": 25073464,
+          "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "localizedDescription": "What’s new:\n- iPhone Duo support.\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\n- Tamil and Turkish are now available in iTorrent.\n\nImprovements:\n- Polished navigation and toolbars for iOS 27.\n- Refreshed download Live Activities on the Lock Screen.\n- Updated libtorrent to 2.1.2 \n- Improved Picture in Picture and AirPlay playback in VLC.\n- Refreshed the Patreon supporters list.\n\nFixes:\n- Fixed false download-complete notifications when reopening the app.\n- Fixed crashes when browsing torrent files or managing trackers.\n- Improved stability when switching background download modes.\n\nFull Changelog v2.2.0-1…v2.3.0-1"
+        }
+      ]
+    }
+  ]
+}

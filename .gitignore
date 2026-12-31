@@ -1,0 +1,4 @@
+.ipa-source-state.json
+.ipa-source-tmp/
+*.part
+*.tmp
