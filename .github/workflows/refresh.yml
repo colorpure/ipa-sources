@@ -38,4 +38,6 @@ jobs:
           git add -f apps.json icons .ipa-source-state.json
           git diff --cached --quiet && echo "no change" && exit 0
           git commit -m "chore: refresh source"
+          # 有人（我或你）在它跑的时候推过配置：先把自己的改动重放到最新提交上，再推
+          git pull --rebase --autostash
           git push
