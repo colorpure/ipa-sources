@@ -3001,27 +3001,27 @@
     },
     "repo:soci-art/3ufpsync-ios": {
       "assets": {
-        "972556920": {
+        "976318784": {
           "bundleIdentifier": "com.sociart.fpsync",
           "version": "1.1.0",
-          "buildVersion": "8",
+          "buildVersion": "10",
           "displayName": "3uFPSync-iOS",
           "minOSVersion": "15.0",
-          "size": 9883945,
-          "sha256": "ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+          "size": 9892501,
+          "sha256": "50bb4fce137471c0b192ff34e5fa050c7002415108b3fb269ff4be96695f37e6",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build10/3uFPSync-iOS-1.1.0-build10-unsigned.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "用于无线配对、连接本机设备服务，并完成应用授权同步与安装。"
           },
           "iconAsset": "AppIcon",
-          "tag": "v1.1.0-build8",
-          "assetName": "3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
-          "assetId": "972556920",
-          "updatedAt": "2026-12-30T15:48:22Z",
-          "date": "2026-12-30T15:48:09Z",
-          "notes": "简体中文 | English\n\n> [!WARNING]\n> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n校验\n\nSHA-256（3uFPSync-iOS-1.1.0-build8-unsigned.ipa，build 8）：\nccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24",
-          "releaseURL": "https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build8"
+          "tag": "v1.1.0-build10",
+          "assetName": "3uFPSync-iOS-1.1.0-build10-unsigned.ipa",
+          "assetId": "976318784",
+          "updatedAt": "2026-12-31T06:09:19Z",
+          "date": "2026-12-31T06:09:14Z",
+          "notes": "简体中文 | English\n\n> [!WARNING]\n> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- 修复 iOS 15/16 首次授权时闪退的问题（issue #18）\n- 修复 iOS 15/16 网络 lockdown 下服务连接在 TLS 握手后被设备立即断开（缺少 heartbeat 会话）导致授权、安装失败的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n校验\n\nSHA-256（3uFPSync-iOS-1.1.0-build10-unsigned.ipa，build 10）：\n50bb4fce137471c0b192ff34e5fa050c7002415108b3fb269ff4be96695f37e6",
+          "releaseURL": "https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build10"
         }
       },
       "versions": [],
@@ -3034,7 +3034,7 @@
         "license": "MIT"
       },
       "order": [
-        "972556920"
+        "976318784"
       ],
       "bundleIdentifier": "com.sociart.fpsync",
       "displayName": "3uFPSync-iOS",
