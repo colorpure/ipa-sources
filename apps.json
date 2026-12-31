@@ -29,6 +29,1205 @@
           "localizedDescription": "What’s new:\n- iPhone Duo support.\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\n- Tamil and Turkish are now available in iTorrent.\n\nImprovements:\n- Polished navigation and toolbars for iOS 27.\n- Refreshed download Live Activities on the Lock Screen.\n- Updated libtorrent to 2.1.2 \n- Improved Picture in Picture and AirPlay playback in VLC.\n- Refreshed the Patreon supporters list.\n\nFixes:\n- Fixed false download-complete notifications when reopening the app.\n- Fixed crashes when browsing torrent files or managing trackers.\n- Improved stability when switching background download modes.\n\nFull Changelog v2.2.0-1…v2.3.0-1"
         }
       ]
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "localizedDescription": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.spotube.spotube.Spotube.png",
+      "version": "1.0",
+      "versionDate": "2026-12-25T16:44:32Z",
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+      "size": 49096748,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-25T16:44:32Z",
+          "size": 49096748,
+          "sha256": "d29ae30ff4cbb7953b2b8c9a6605fe22e3bb99b33569978e8d685d38dffc47cd",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+          "localizedDescription": "Features\n\n- plugin: Add WebView-based plugin configuration API and UI\n- lyrics: Animated word-synced lyrics view and syllable timing in the plugin API\n- player: Show animated lyrics in the expanded-player preview card\n- playback: Add match scoring guardrails, cross-script parallel ISRC & album-art dHash tiebreaker\n- ios: Implement CoreGraphics album-art dHash decoder for platform parity\n- playback: Lazy AddToQueue/PlayNext chaining and remote-control scroll paging\n- desktop: Replace vlcj with Rust audio engine\n- desktop: Replace vlcj with Rust audio engine\n- Cross-platform network connectivity monitor and automatic playback recovery (#3350)\n- Cache DASH and HLS tracks while they play\n- Play and measure MPEG-TS on desktop\n- Have the next DASH or HLS track cached and measured before it plays\n- Add local logs, crash reports and GitHub issue reporting\n\nBug Fixes\n\n- ios: Replace JVM-only MutableMap.putIfAbsent in RealNewPipeAudioAPI\n- plugin: Harden plugin id derivation, update identity checks, and HTTP logging\n- desktop: Pin Rust 1.99.1, fix light titlebar controls, and bundle VLC equalizer plugin\n- desktop: Reduce GPU memory from Skiko cache and coverflow layers\n- desktop: Scale GPU cache limit with display size\n- desktop: Make first play reliable and use native PulseAudio output on Linux\n- desktop: Address rust audio engine review findings\n- desktop: Stop idle memory growth from audio polling\n- desktop: Address audio engine source and retry review findings\n- desktop: Use low-la…\n\n完整更新说明：https://github.com/team-spotube/spotube/releases/tag/v6.3.0"
+        }
+      ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.example.kazumi.png",
+      "version": "2.5.2",
+      "versionDate": "2026-12-28T12:51:57Z",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+      "size": 31508308,
+      "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "20502",
+          "buildNumber": "20502",
+          "date": "2026-12-28T12:51:57Z",
+          "size": 31508308,
+          "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\n- 我的页面新增近 7 天观看统计\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\n- 修复时间表切换季度后未回到顶部的问题"
+        }
+      ]
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "PiliPlus",
+      "localizedDescription": "PiliPlus",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.example.piliplus.png",
+      "version": "2.2.2",
+      "versionDate": "2026-12-30T06:08:53Z",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+      "size": 25433314,
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "5765",
+          "buildNumber": "5765",
+          "date": "2026-12-30T06:08:53Z",
+          "size": 25433314,
+          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "localizedDescription": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454"
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "Run iOS apps without actually installing them!",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.kdt.livecontainer.png",
+      "version": "3.8.18",
+      "versionDate": "2026-12-27T13:27:13Z",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+      "size": 22123736,
+      "versions": [
+        {
+          "version": "3.8.18",
+          "buildVersion": "3.8.18",
+          "buildNumber": "3.8.18",
+          "date": "2026-12-27T13:27:13Z",
+          "size": 22123736,
+          "sha256": "d36b22d70ec59edc7cfc7a7f96be3d831a8ee28afd139499a55d4196184f7c11",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "localizedDescription": "> [!NOTE]\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\n\nCommit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\n\nThis is a nightly release created automatically with GitHub Actions workflow."
+        }
+      ]
+    },
+    {
+      "name": "AltStore",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "altstoreio",
+      "subtitle": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "localizedDescription": "AltStore is an alternative app store for non-jailbroken iOS devices.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.rileytestut.AltStore.png",
+      "version": "2.3.1",
+      "versionDate": "2026-09-30T20:16:23Z",
+      "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+      "size": 40616419,
+      "versions": [
+        {
+          "version": "2.3.1",
+          "buildVersion": "63",
+          "buildNumber": "63",
+          "date": "2026-09-30T20:16:23Z",
+          "size": 40616419,
+          "sha256": "3cffaf3045f34a6728f51f1462fa14de7555130a4342c62837604563bdabef34",
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "localizedDescription": "New\n\nRemote AltServer\n* Supports sideloading apps without a computer\n* Install, refresh, and (de-)activate apps from anywhere with a WiFi connection\n* Tap “Set up Remote AltServer” in AltStore settings to get started\n* Thanks @jkcoxson and the entire SideStore team for making this possible!\n\nLiquid Glass UI\n* Updated design to fit at home on iOS 26\n\nImproved\n\n* Includes ALT_CLASSIC_VER header with current build version when fetching sources\n* Uses app's tint color as background color when loading app icon\n* Improved error messages for better troubleshooting guidance\n* Raised minimum iOS version to 17.4\n\nFixed\n* Fixed unreadable text in light mode for some news alerts (thanks @partyknightsdev!)\n* Fixed showing empty text view for updates with no description\n* Fixed extra space above version description for app updates\n* Fixed category cells not being accessible with VoiceOver\n* Fixed My Apps tab badge count showing incorrect number of app updates\n* Fixed memory leak due to strong-reference cycle in news tab"
+        }
+      ]
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "hrydgard",
+      "subtitle": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want…",
+      "localizedDescription": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.ppsspp.ppsspp.png",
+      "version": "20000.2.0",
+      "versionDate": "2026-12-22T18:07:30Z",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+      "size": 20556282,
+      "versions": [
+        {
+          "version": "20000.2.0",
+          "buildVersion": "20000.2.0",
+          "buildNumber": "20000.2.0",
+          "date": "2026-12-22T18:07:30Z",
+          "size": 20556282,
+          "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the release announcement for what's new, and the downloads page for all platforms."
+        }
+      ]
+    },
+    {
+      "name": "SimpMusic",
+      "bundleIdentifier": "com.maxrave.simpmusic",
+      "developerName": "maxrave-dev",
+      "subtitle": "A cross-platform music app using YouTube Music for backend",
+      "localizedDescription": "A cross-platform music app using YouTube Music for backend",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.maxrave.simpmusic.png",
+      "version": "2.9.0",
+      "versionDate": "2026-12-19T06:24:45Z",
+      "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+      "size": 34695327,
+      "versions": [
+        {
+          "version": "2.9.0",
+          "buildVersion": "66",
+          "buildNumber": "66",
+          "date": "2026-12-19T06:24:45Z",
+          "size": 34695327,
+          "sha256": "1006997a44e1b7139a0803e9cc005783baf18bbac75c30114cba17a2b2f78031",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "localizedDescription": "Full changelogs here: https://www.simpmusic.org/blogs/new-update-simpmusic-v290\nRead the user guide: https://www.simpmusic.org/docs\n\nNew\n\n- Lyrics sources in your order: Reorder your providers in Settings → Lyrics → Lyrics sources. Prefer word by word lets a word-timed version from further down the list take priority. Open Find other lyrics in the song menu to choose a version and keep it for that song. (#2957, #2691, #3088)\n- More lyrics sources: KuGou and NetEase bring word-by-word lyrics, and lrc.red is now available too. Romanization adds Bengali, Gujarati, Tamil, Telugu, Kannada, Malayalam, Greek and Georgian. (#3087, #3089)\n- Block songs and artists: Keep them out of Home, radio and Endless queue from the song menu. You can also skip songs you've disliked on YouTube when they come up in the queue. Songs you pick yourself still play. (#2915, #3093)\n- Equalizer presets per output: Save your own presets and set a separate curve for your headphones, speakers or Bluetooth devices. Playback settings also add chorus, flanger, distortion, headphone crossfeed, night mode, mono and left/right balance. (#2885, #3100)\n- Secure DNS and Media quality: Choose a Secure DNS provider or enter your own. On phones, set separate audio and video quality for Wi-Fi, mobile data and downloads, and opt for smaller artwork on mobile data. (#3101, #3035, #2757)\n- More control over downloads: Turn on Downloaded music only to play songs you've already saved. Downloaded playlists can pick up new trac…\n\n完整更新说明：https://github.com/maxrave-dev/SimpMusic/releases/tag/v2.9.0"
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks…",
+      "localizedDescription": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.huami.gestultx.png",
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+      "size": 7142403,
+      "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "buildNumber": "12230121",
+          "date": "2026-12-22T17:32:00Z",
+          "size": 7142403,
+          "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "localizedDescription": "English | 简体中文\n\nBuild 12230121.\n\nFixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures."
+        }
+      ]
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "SideStore is a fork of AltStore that doesn't require an AltServer.",
+      "localizedDescription": "SideStore is a fork of AltStore that doesn't require an AltServer.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.SideStore.SideStore.png",
+      "version": "0.7.0-20261027.1507+cd260851",
+      "versionDate": "2023-01-04T14:07:28Z",
+      "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
+      "size": 30681634,
+      "versions": [
+        {
+          "version": "0.7.0-20261027.1507+cd260851",
+          "buildVersion": "0700",
+          "buildNumber": "0700",
+          "date": "2023-01-04T14:07:28Z",
+          "size": 30681634,
+          "sha256": "3423b6296158713d9497cd6c0816c3214e2369abf40d772e1249d7c2096316fc",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
+          "localizedDescription": "This is an ⚠️ EXPERIMENTAL ⚠️ Nightly build for commit cd260851ae99bf1fc946b123db24e89c8cd21dc6.\n\nNightly builds are extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!\n\nBuild Info\n\nBuilt at (UTC): Tue Oct 27 04:19:32 2026\nBuilt at (UTC date): 2026-10-27\nCommit SHA: cd260851ae99bf1fc946b123db24e89c8cd21dc6\nVersion: 0.7.0-20261027.1507+cd260851\nWhat's Changed:\n- Update SDK to 27.2 and runner to xcode-27\n\nFull Changelog: d97ec133...cd260851"
+        }
+      ]
+    },
+    {
+      "name": "Dusklight",
+      "bundleIdentifier": "dev.twilitrealm.dusk",
+      "developerName": "TwilitRealm",
+      "subtitle": "Dusklight brings a classic adventure to PC and mobile platforms with a variety…",
+      "localizedDescription": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.twilitrealm.dusk.png",
+      "version": "2.0.4",
+      "versionDate": "2026-12-18T00:11:13Z",
+      "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+      "size": 37094188,
+      "versions": [
+        {
+          "version": "2.0.4",
+          "buildVersion": "2.0.4.0",
+          "buildNumber": "2.0.4.0",
+          "date": "2026-12-18T00:11:13Z",
+          "size": 37094188,
+          "sha256": "35a44ef8011d514febb2ffac661971458e736c9dea70d6277c6378a999288cc9",
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+          "localizedDescription": "Player-facing:\n\n* Added: Infinite Epona stamina cheat. (PR)\n* Added: Setting to disable hit stun freeze frames (PR)\n* Added: Setting to disable culling objects by distance (Commit)\n* Fixed: Crash when entering Malo Mart after completing the side-quest (PR)\n* Fixed: Crash for people in certain time zones. (PR, Aurora PR)\n\nDevelopers/mod API:\n\n* Fixed: audio_res music sample wave replacements not working. (PR)\n* Changed: We now compile against C++23. (PR)\n* Fixed: Compile warning from lacking delete overload for placement new (PR)\n* Fixed: Random spelling fix (PR)\n* Fixed: Fix Apple builds due to SDK version issues (PR)\n* Fixed: Skip LOAD_COPYDATE as it produced a warning on some discs (PR)\n* Changed: Disable Sentry crash reporting in release builds (PR)\n* Changed: Modding documentation now lives at a new site (PR)\n* Fixed: Android build (PR)\n* Changed: Endian helpers now rely on C++23 std::byteswap (PR)\n\nThanks to all contributors:\n\n* @GiorgioMendieta\n* @PJB3005\n* @SuperDude88\n* @TakaRikka\n\nFull history: https://github.com/TwilitRealm/dusklight/compare/v2.0.3...v2.0.4"
+        }
+      ]
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-Emu",
+      "subtitle": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC…",
+      "localizedDescription": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony console systems… Get Started:  https://wiki.provenance-emu.com  |",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.provenance-emu.provenance.alpha.png",
+      "version": "3.4.0",
+      "versionDate": "2026-12-30T12:48:05Z",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+      "size": 828138587,
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11884",
+          "buildNumber": "11884",
+          "date": "2026-12-30T12:48:05Z",
+          "size": 828138587,
+          "sha256": "74300cb71008d25665d8ff165cccb7f2ede067b87f8f6d716bae041c2ae0f374",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "localizedDescription": "Alpha Build bc3c4e8\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | bc3c4e8 |\n| Built | 2026-12-30 12:47 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\nCommits since last alpha\n\nb234b880b fix: pin the merged PVUI revision with ECS compatibility and screen effects fixes\nea06d4f1b fix: align services across Tuist, shipping and PVUI for ECS 0.3.7\n9f82572f9 fix: synchronize shipping package revisions with tvOS imports and shared ECS 0.3.7\n43e591fd9 fix: adopt tvOS settings navigation and first-launch server import fixes\n\nMerged PRs\n- #4217: [Agent] fix: restore tvOS Settings back navigation and first launch after ECS downloads\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload feed — or tap\nAdd to AltStore /\nAdd to SideStore on your device to add it directly.\n\nWhich iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| Provenance-iOS-NoExtensions.ipa | 1 | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| Provenance-iOS.ipa | ~9 | Everything included. |\n\nA free Apple ID can register only 10 App IDs per 7 days, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install…\n\n完整更新说明：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+        }
+      ]
+    },
+    {
+      "name": "Nuvio",
+      "bundleIdentifier": "com.nuvio.media",
+      "developerName": "NuvioMedia",
+      "subtitle": "Official Nuvio Mobile Repository",
+      "localizedDescription": "Official Nuvio Mobile Repository",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.nuvio.media.png",
+      "version": "1.1.0-beta.13",
+      "versionDate": "2026-12-29T07:20:15Z",
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
+      "size": 93870710,
+      "versions": [
+        {
+          "version": "1.1.0-beta.13",
+          "buildVersion": "171",
+          "buildNumber": "171",
+          "date": "2026-12-29T07:20:15Z",
+          "size": 93870710,
+          "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
+          "minOSVersion": "16.1",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
+          "localizedDescription": "> [!IMPORTANT]\n> Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues. If you prefer a reliable experience, we recommend staying on the Stable channel.\n\n- e8dc38deb match detail action icons @tapframe  \n- Update Spanish mobile translations (#3238) @IberianSoldierPC  \n- i18n(pt-BR): consolidated pt-BR catalog from the fork (#3240) @jhojhocraazy  \n- i18n: add French strings for Usenet filters and partial sync status (#3210) @SK-Gits  \n- Fix #3199: Keep the subtitle when switching to other decoders (#3207) @DAnaeto  \n- Fix #3198: Apply an audio track picked while the video loads (#3206) @DAnaeto  \n- Fix #3197: Select an add-on ASS subtitle despite a preferred language (#3205) @DAnaeto  \n- Fix #3196: Restore the right one of several matching audio tracks (#3204) @DAnaeto  \n- Fix #3195: Keep the position when an ASS subtitle rebuilds the player (#3203) @DAnaeto  \n- i18n(vi): update usenet strings and autosync toast (#3200) @blueocean2308"
+        }
+      ]
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "Manga reading app for iOS, iPadOS, and macOS",
+      "localizedDescription": "Manga reading app for iOS, iPadOS, and macOS",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/app.aidoku.Aidoku.png",
+      "version": "0.9.1",
+      "versionDate": "2026-11-30T19:57:32Z",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "size": 15039389,
+      "versions": [
+        {
+          "version": "0.9.1",
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "date": "2026-11-30T19:57:32Z",
+          "size": 15039389,
+          "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\n- Improved source search: search installed sources by URL and alternate names.\n- Fixed webtoon reader incorrectly marking chapters as read.\n- Other small bug fixes and features: see the website for a more complete list."
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at…",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/app.local.iPadn.png",
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "buildNumber": "41",
+          "date": "2026-11-23T15:22:43Z",
+          "size": 50052300,
+          "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "localizedDescription": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n🔧 核心修复与优化\n\n- 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常\n  - 移除强链接 iOS 17+/18+ 的 UnevenRoundedRectangle 与全部 .onGeometryChange 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n- TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化\n  - TestFlight 详情页新增多平台切换（如 iOS / Apple TV），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 tvOS）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 cryptid 校验，修正替换 SINF 计数与完整变体（packages.full）筛选逻辑。\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\n- 设置开放自定义 177 个商店地区（支持搜索筛选与排序）\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 177 个 Apple App Store 商店地区（补齐 AF、LI）。\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\n- 修复 FairPlay 解密误拒、首次获取旧版…\n\n完整更新说明：https://github.com/mengangs/ipadn/releases/tag/v2.3.5"
+        }
+      ]
+    },
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "Run Android with real Linux kernel natively on iOS.",
+      "localizedDescription": "Run Android with real Linux kernel natively on iOS.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.imxieyi.andarium.png",
+      "version": "1.4",
+      "versionDate": "2026-12-25T17:17:42Z",
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+      "size": 1288224509,
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "27",
+          "buildNumber": "27",
+          "date": "2026-12-25T17:17:42Z",
+          "size": 1288224509,
+          "sha256": "ae05d8d8f17a6c5afa3148ec611a6e625a6dd6acea8bfbb55a814d9e16a8dbd5",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "localizedDescription": "What's new\n- Face ID and Touch ID: unlock Android and sign in to apps. Turn it on under Security on Home. After the next start, set a PIN and add a fingerprint in Android's settings.\n- Clipboard: Android and this device can share copied text in both directions. Turn it on under Capabilities on Home, where you can also see how to allow pasting without iOS asking each time.\n- Device discovery: Android apps can find printers, speakers and other devices on your local network. Turn it on under Capabilities on Home.\n- Performance: apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\n- Screen readers: with VoiceOver on, the side keys move to the bottom of the screen (except on a folding iPhone), and you can turn on Android's screen reader from VoiceOver's Actions.\n- New languages: Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese.\n- Fixes and improvements:\n  - Android's security patch level is now December 1, 2026\n  - New Android profiles use this device's language and text-to-speech voices by default\n  - On iPhone, notices, Stats and the icons on the side keys rotate with Android\n  - Settings is available from the side keys in Recovery\n  - ADB over network can start with Android\n  - Fixed crashes in some 32-bit apps that show web pages\n  - Fixed Android sometimes having no sound\n  - Fewer freezes while another app prepares its graphics\n\nThanks to @H644b for the first work on the Recov…\n\n完整更新说明：https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.4"
+        }
+      ]
+    },
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run Android on iOS. Natively or Emulated.",
+      "localizedDescription": "Run Android on iOS. Natively or Emulated.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.husk.app.png",
+      "version": "3.5.1",
+      "versionDate": "2026-12-27T22:20:24Z",
+      "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+      "size": 316418382,
+      "versions": [
+        {
+          "version": "3.5.1",
+          "buildVersion": "151",
+          "buildNumber": "151",
+          "date": "2026-12-27T22:20:24Z",
+          "size": 316418382,
+          "sha256": "b5f2a12739e03a33f015a7f335aea4aac07a0e53ee42c27033b3fd1959b9ee9e",
+          "minOSVersion": "15.5",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "localizedDescription": "What's new?\n\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\n\nFile importer on iOS 27\n- The in-app picker finishes when you pick files from a sheet that also lists folders\n- Importing APKs and other files through that picker works again on iOS 27\n\nKnown Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\n- Touch doesn't work yet in Godot 3 games (#200)\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\n- Winlator containers don't run\n- The older emulated Android is still slow. Use the translation layer for games\n\nThanks\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @La2o, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\n\nLinks\n- Website: https://itslevii.dev"
+        }
+      ]
+    },
+    {
+      "name": "Madeira 0.3.31",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
+      "localizedDescription": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.willfaust.madeora.png",
+      "version": "0.3.31",
+      "versionDate": "2026-12-29T06:30:48Z",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+      "size": 447796869,
+      "versions": [
+        {
+          "version": "0.3.31",
+          "buildVersion": "331",
+          "buildNumber": "331",
+          "date": "2026-12-29T06:30:48Z",
+          "size": 447796869,
+          "sha256": "ef0e22d08af3a2d11727ac6c492fc15bf927467ee806b36224d6d8c3c3e1c1bc",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "localizedDescription": "Fixes\n- Resident Evil 4 (2005) and Saints Row 2: the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- LEGO City Undercover: the start crash should be gone. The repair added earlier never got to run; now it does.\n- Forza Horizon 4 from Steam: it gets the Windows file it stopped without at the start.\n- Wizard101 and Half-Life 2: Update: a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- Sabbat of the Witch: skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- Buckshot Roulette, Melvor Idle 2 and other Godot 4 games: Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- Spelunky: with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\nBetter logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\nStill open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\nBefore you install\n- This build replaces Madeira 0.3.30. If one of these games still stops, send a report with the Report button, so we can see why.\n- Madeira's own VPN for JIT needs a paid certificate and…\n\n完整更新说明：https://github.com/willfaust/Madeira/releases/tag/v0.3.31"
+        }
+      ]
+    },
+    {
+      "name": "OldOS",
+      "bundleIdentifier": "com.zurac.BudgetBuddy",
+      "developerName": "zzanehip",
+      "subtitle": "Recreating a fully functional version of iOS 4 in SwiftUI.",
+      "localizedDescription": "Recreating a fully functional version of iOS 4 in SwiftUI.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.zurac.BudgetBuddy.png",
+      "version": "1.0",
+      "versionDate": "2026-08-22T19:49:31Z",
+      "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
+      "size": 85139997,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "15",
+          "buildNumber": "15",
+          "date": "2026-08-22T19:49:31Z",
+          "size": 85139997,
+          "sha256": "199f5ff97622d84fb07baf7f4498bf9fd5709eef6931acf89677b786e4509b46",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
+          "localizedDescription": "2.0 (8):\n- iOS 4 Keyboard\n- Autocorrect\n- Predictive Touch\n- Text Suggestions\n- Magnifiers\n- Text Selection\n- Cut, Copy & Paste\n- Keyboard Variants"
+        }
+      ]
+    },
+    {
+      "name": "Breeze",
+      "bundleIdentifier": "com.zephyr.breeze",
+      "developerName": "deretame",
+      "subtitle": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
+      "localizedDescription": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.zephyr.breeze.png",
+      "version": "3.1.5",
+      "versionDate": "2026-12-23T10:23:15Z",
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+      "size": 29619872,
+      "versions": [
+        {
+          "version": "3.1.5",
+          "buildVersion": "2228",
+          "buildNumber": "2228",
+          "date": "2026-12-23T10:23:15Z",
+          "size": 29619872,
+          "sha256": "dd484cbef44a0af39f19c88235abdfff5f8d6567a3f1cbbc96a5f62922ca07da",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "localizedDescription": "📝 更新日志\n[v3.1.5]\n\n功能更新\n\n- 书架新增滑动多选与批量整理功能：多选模式下支持从卡片右上角拖拽滑动连续选择，也可通过长按或右键菜单直接起手拖选；新建文件夹时支持实时预览效果并从当前目录挑选内容直接加入；同时支持「解散文件夹」功能，解散后保留内部漫画与子文件夹并移回上级目录 by wCSnDb\n- 收藏与下载书架新增「文件夹排序」功能，支持拖动或置顶手动调整当前目录的文件夹顺序，也可一键恢复默认排序（支持云同步）\n- 书架目标文件夹选择弹窗支持搜索文件夹并展示文件夹封面\n- 书架筛选新增「隐藏文件夹及内部漫画」开关，开启后可同时隐藏文件夹及其内部的漫画条目\n- 新增批量取消下载功能：下载任务页顶栏新增「取消全部」按钮，漫画分组卡片新增「取消该漫画的全部任务」按钮，漫画详情页多选底栏新增「取消下载」按钮，可批量取消下载中或排队中的章节 by StarGazer114\n- 漫画详情页长按收藏按钮添加未收藏漫画时，默认勾选根目录，可直接确认收藏\n\n修复\n\n- 修复从第一话连续阅读至最后一话（或到达首末话边界）时列表意外跳回第一页的问题\n- 修复本地导入的漫画从收藏和历史记录中无法正常打开的问题，并在收藏页隐藏本地漫画不支持的下载入口\n- 修复云同步后空书架未自动刷新、部分情况下同步异常跳过，以及云端暂无漫画数据时手动同步误报成功的问题\n- 修复快速退出或切换漫画时阅读进度偶发未保存，以及下载状态与队列调度异常的问题\n- 修复首章尚未记录时取消下载无效、取消指定任务时误取消正在下载任务，以及取消后进度回写导致任务重新出现的问题 by StarGazer114\n\n优化\n\n- 优化下载期间的阅读性能，提升流畅度 by StarGazer114\n- 优化部分界面性能与列表滑动流畅度\n- 优化书架增删与整理时的列表交互，原地更新封面与数量并伴随补位过渡动画 by wCSnDb\n- 为书架进入与退出文件夹添加双向过渡动画\n\nui调整\n\n- 调整目标文件夹选择弹窗中「新建文件夹」入口位置，移至根目录行右侧，与子文件夹行的新建按钮样式保持一致\n\n---\n\n📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| Windows | windows-installer-v3.1.5.exe |\n| macOS | Breeze-macOS-v3.1.5.dmg |\n| Android | app-arm64-v8a-release-v3.1.5.apk |\n| iOS | Breeze-iOS-v3.1.5.ipa |\n| Linux | breeze-v3.1.5.flatpak |\n| Linux (DEB) | breeze_3.1.5_amd64-v3.1.5.deb |\n| HarmonyOS | Breeze-ohos-arm64-v3.1.5.hap |\n\n> 💡 不知道该下载哪个文件？\n> 请查看 详细安装指南。"
+        }
+      ]
+    },
+    {
+      "name": "NOOP",
+      "bundleIdentifier": "com.noopapp.noop",
+      "developerName": "ryanbr",
+      "subtitle": "Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your…",
+      "localizedDescription": "Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.noopapp.noop.png",
+      "version": "12.1.0",
+      "versionDate": "2026-10-25T18:24:37Z",
+      "downloadURL": "https://github.com/ryanbr/noop/releases/download/testing-latest/NOOP-ios-unsigned-v12.1.0.ipa",
+      "size": 21938257,
+      "versions": [
+        {
+          "version": "12.1.0",
+          "buildVersion": "439",
+          "buildNumber": "439",
+          "date": "2026-10-25T18:24:37Z",
+          "size": 21938257,
+          "sha256": "5eb8dfbc0a1f395bfb8070b8f29cdeb9177d5576c642cae55558a418b5f0ef6e",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/ryanbr/noop/releases/download/testing-latest/NOOP-ios-unsigned-v12.1.0.ipa",
+          "localizedDescription": "Rolling latest testing build — refreshed in place, so this tag is always the newest. NOOP main + ryanbr's open PRs + vetted community PRs, built with the NOOP Staging identity. Android and macOS install beside the official app; the iOS ipa carries the production bundle id, so it replaces an installed official app and uses its data. Filenames carry the base app version (v12.1.0).\n\n- Android (release) — NOOP-android-v12.1.0.apk — optimized, non-debuggable build; installs beside the official app. com.noop.whoop.staging.\n- Android (debug) — NOOP-android-debug-v12.1.0.apk — debuggable build. com.noop.whoop.debug.\n- macOS — NOOP-macos-v12.1.0.zip — unzip, then right-click → Open (ad-hoc signed, not notarized; Gatekeeper warns once). If it says *\"damaged\"*, run xattr -dr com.apple.quarantine /Applications/NOOP.app.\n- iOS — NOOP-ios-unsigned-v12.1.0.ipa — sideload via AltStore / Sideloadly (re-signs on-device). Replaces an installed official app (production bundle id, shared data), so back up first if you have one. Embedded watch app stripped, widget extension retained for Home/Lock-Screen widgets and Live Activities.\n\nBase app version 12.1.0 · built 2026-10-25 · b450dfb."
+        }
+      ]
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "subtitle": "Emulate macOS on iOS and iPadOS",
+      "localizedDescription": "Emulate macOS on iOS and iPadOS",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.henge.app.png",
+      "version": "0.3.0",
+      "versionDate": "2026-11-10T23:53:38Z",
+      "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+      "size": 9036911,
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "101",
+          "buildNumber": "101",
+          "date": "2026-11-10T23:53:38Z",
+          "size": 9036911,
+          "sha256": "b86afa682d98cea0a628dd3ef81a5532c1635ca8c0b654d6749bc4e7dd40cd0c",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "localizedDescription": "What's new?\n- macOS Sonoma 14.6.1 and Ventura 13.6 in the Install tab: smaller downloads (14.1 and 12.3 GB) for devices short on storage\n- Sonoma's and Ventura's graphics drivers work with Henge, including Sonoma's moving wallpaper and video, without green bands\n- A light theme: Settings › Appearance picks System, Light or Dark (the session stays dark while a Mac runs)\n- The screen is a Magic Trackpad 2 to the Mac: macOS's own gestures, tap and hold clicks, and optional volume-button clicks (#54)\n- macOS downloads go on after Henge is closed or killed, and a trash button deletes a downloaded or partial one\n- macOS shuts down and restarts properly, and a Mac can start again without reopening Henge (#50)\n- Installs: a 10 GB Mac no longer runs the phone out of memory two thirds of the way through, the restore streams its ramdisk instead of holding two copies (#39), a second tap can't start a duplicate install (#61), and a Mac finished while the phone locked is still listed\n- JIT: tapping Turn On JIT while it's already turning on no longer leaves a second helper attached (that made the Mac 1.5-2x slower), JIT is prepared when StikDebug attaches a moment after opening Henge (#46), and the helper finds the pairing port itself when iOS reports none (#52)\n- Speed work on how the emulator handles macOS's TLB flushes and code changes, and a 1.5 GB code cache by default where the memory limit allows\n- Lighter macOS (session Details): types a Terminal command that turns off window and Do…\n\n完整更新说明：https://github.com/Leviidev/Henge/releases/tag/0.3"
+        }
+      ]
+    },
+    {
+      "name": "HermesEnabler",
+      "bundleIdentifier": "com.example.HermesEnabler",
+      "developerName": "pookjw",
+      "subtitle": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "localizedDescription": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.example.HermesEnabler.png",
+      "version": "1.0",
+      "versionDate": "2026-12-22T01:28:47Z",
+      "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7.1/HermesEnabler.ipa",
+      "size": 1054859,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-22T01:28:47Z",
+          "size": 1054859,
+          "sha256": "fd8cb53469c89553a08adfa3a7ca2de1a4471246ce12cdaae320ea5dfd207c60",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7.1/HermesEnabler.ipa",
+          "localizedDescription": "- Disabled automatic Hermès face selection to reduce ClockFace crashes on non-Hermès Apple Watches.\n- Improved face removal, app startup stability."
+        }
+      ]
+    },
+    {
+      "name": "OSS Document Scanner",
+      "bundleIdentifier": "com.akylas.documentscanner",
+      "developerName": "ossappscollective",
+      "subtitle": "Document scanning app",
+      "localizedDescription": "Document scanning app",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.akylas.documentscanner.png",
+      "version": "2.00.4",
+      "versionDate": "2026-12-26T22:14:02Z",
+      "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
+      "size": 28426725,
+      "versions": [
+        {
+          "version": "2.00.4",
+          "buildVersion": "95",
+          "buildNumber": "95",
+          "date": "2026-12-26T22:14:02Z",
+          "size": 28426725,
+          "sha256": "f0097983aeb143f4590ff79d9c22db12e25d2b49a5a9691e0b4d83e3ef4e3c8a",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
+          "localizedDescription": "Features\n- add clean color document transform (https://github.com/ossappscollective/OSS-DocumentScanner/commit/94103e5f6dda0e34ae62f27c89a593758f37c42a)\n- replace whitepaper transform with clean color (https://github.com/ossappscollective/OSS-DocumentScanner/commit/4eeeb787c701a0c8cda1bf307a020551d652c6f2)\n- publish AltStore / SideStore source with iOS releases (https://github.com/ossappscollective/OSS-DocumentScanner/commit/e4484134fc990b31f672645298ace0128c24da93)\n- show the document pages as a list with an in place reorder (https://github.com/ossappscollective/OSS-DocumentScanner/commit/51495c80e921e60aa129b0bedc91e826e6712824)\n\nBug fixes\n- keep existing files when exporting images (https://github.com/ossappscollective/OSS-DocumentScanner/commit/91f79536d7afe93f55c427667f9e9cfaa8932ffd)\n- keep existing files when exporting images to a folder path (https://github.com/ossappscollective/OSS-DocumentScanner/commit/3721b2ac9ba9420a6d16c142ef714699ae9e3620)\n- export action fix (https://github.com/ossappscollective/OSS-DocumentScanner/commit/6c253ace9674db55b0859ee9f5a86d992a3b0bab)\n- update @akylas/nativescript to keep the color of text views (https://github.com/ossappscollective/OSS-DocumentScanner/commit/559767864d60583503453fe9d9e1bcd77892436b)\n- complete Turkish translations and fix missing UI locale keys (https://github.com/ossappscollective/OSS-DocumentScanner/commit/5a6e6eef80e70c443f349578a8612675051625b2)\n- resume an interrupted model download (https://github.com/ossapp…\n\n完整更新说明：https://github.com/ossappscollective/OSS-DocumentScanner/releases/tag/com.akylas.documentscanner/ios/alpha/2.00.4/95"
+        }
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query…",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/cz.kolbi.wqfiles.png",
+      "version": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155,
+      "versions": [
+        {
+          "version": "0.9.95",
+          "buildVersion": "164",
+          "buildNumber": "164",
+          "date": "2026-12-28T20:18:21Z",
+          "size": 4448155,
+          "sha256": "c177e098789f6c333f48a929fab64077e063db19c89006408602aeeef2a2d509",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\n\nWorse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\n\nNew\n\n- Minimum Size in the Cache Cleaner (#155): Select → Minimum Size hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen. Crash Logs and folders you added yourself stay in the list. It is off by default, and shortcuts don't use it.\n\nImproved\n\n- Favorites follow their app (#154): iOS gives an app a new folder when you install it again, and sometimes when it is updated. A Favorite in an app's data stopped opening then. It now remembers its app, finds the new folder when you tap it, and keeps its name and place.\n  - Open WQ Files once after updating, so that your existing Favorites can learn which app they belong to.\n  - A Favorite that is already broken is repaired only if iOS still knows whose folder it…\n\n完整更新说明：https://github.com/kolbicz/WQFiles/releases/tag/v0.9.95"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird",
+      "subtitle": "A modified Twitter app, with branding reverts, BHTwitter and other QoL…",
+      "localizedDescription": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.atebits.Tweetie2.png",
+      "version": "12.53",
+      "versionDate": "2026-12-17T18:54:31Z",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+      "size": 307178053,
+      "versions": [
+        {
+          "version": "12.53",
+          "buildVersion": "29",
+          "buildNumber": "29",
+          "date": "2026-12-17T18:54:31Z",
+          "size": 307178053,
+          "sha256": "6b543610bad9c2796377a6e1843788184629c4e10d2f9cfd7f7fd7d35eceb417",
+          "minOSVersion": "15.4",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+          "localizedDescription": "Version 6.12.0\n\nNew Features\n- Updated X to 12.53\n- Updated the “Copy Profile Details” menu to use the newer menu design\n- Added an option to download only audio from a video\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\n- Added an option to open the app to the “Following” tab by default\n\nFixes\n- Fixed an Apple Account sign-in prompt showing up during some launches by @imkrin in https://github.com/NeoFreeBird/app/pull/384\n- Fixed share sheets showing up in the wrong places on iPads\n- Fixed the Tenor module not replacing GIPHY results\n- Fixed tracking params not being stripped from share sheet shares to other apps\n- Fixed the Twitter logo changing size when the startup zoom animation plays\n- Fixed Liquid Glass tab labels not hiding when the bar minimizes by @ph1leas-f0gg in https://github.com/NeoFreeBird/app/pull/403\n\nLocalizations\n* Update French translations [2026-12-12] by @jleroy in https://github.com/NeoFreeBird/app/pull/381\n* i18n(ar): translate custom refresh sound strings by @ipapplus in https://github.com/NeoFreeBird/app/pull/382\n* Update login title and add retry message in Japanese by @so-5699 in https://github.com/NeoFreeBird/app/pull/391\n* l10n(de): add missing German translations by @ph1leas-f0gg in https://github.com/NeoFreeBird/app/pull/407\n* Update Brazilian and European Portuguese localizations by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/410\n* L10n/…\n\n完整更新说明：https://github.com/NeoFreeBird/app/releases/tag/v6.12.0"
+        }
+      ]
+    },
+    {
+      "name": "Roam Control",
+      "bundleIdentifier": "com.roamcontrol",
+      "developerName": "seanhowarthdev",
+      "subtitle": "Choose, test and move an iPhone’s reported location. Available for independent…",
+      "localizedDescription": "Choose, test and move an iPhone’s reported location. Available for independent sideloading.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.roamcontrol.png",
+      "version": "0.9.9",
+      "versionDate": "2026-10-20T19:33:03Z",
+      "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+      "size": 4627321,
+      "versions": [
+        {
+          "version": "0.9.9",
+          "buildVersion": "105",
+          "buildNumber": "105",
+          "date": "2026-10-20T19:33:03Z",
+          "size": 4627321,
+          "sha256": "211f1057c70292da468226b39808d8777549c02923c14afc504d9e1d2daba86e",
+          "minOSVersion": "27.0",
+          "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
+          "localizedDescription": "> [!IMPORTANT]\n> Distribution update - 25 November 2026\n>\n> Roam Control was released on the App Store on 24 November 2026. Following a subsequent re-evaluation by Apple, App Store and TestFlight availability have been disabled.\n>\n> The original Roam Control 0.9.9 (Build 105) IPA is available again for independent sideloading. This is an existing release, not a new update.\n>\n> Apple has been contacted and clarification is pending.\n>\n> Do not unnecessarily delete or uninstall your existing Roam Control installation. Migration to the App Store remains suspended.\n>\n> Existing users are encouraged to create a backup through Settings > Backup & Restore, where supported, and save it safely outside the app.\n>\n> Roam Control has not been discontinued.\n>\n> See the Installation Guide for current guidance.\n\nAvailable release: Roam Control 0.9.9 (Build 105)\n\nOriginally released on 20 October 2026. Restored for independent sideloading on 25 November 2026.\n\nThe IPA attached below is the original, unchanged Build 105 release.\n\nBuild 108 was released on the App Store on 24 November 2026 and removed on 25 November 2026. Existing users should retain their working installation.\n\nDownload Build 105 IPA\n\n---\n\nHighlights\n\n🌍 Roam Control in 10 Languages\nChoose English, Hebrew, Arabic, Simplified Chinese, Traditional Chinese, Japanese, Vietnamese, French, German or Spanish, or use System Default to select from the supported languages based on your iPhone's language preferences. Switch languages imme…\n\n完整更新说明：https://github.com/seanhowarthdev/Roam-Control/releases/tag/v0.9.9"
+        }
+      ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4…",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.huami.facet.png",
+      "version": "0.4.8",
+      "versionDate": "2026-12-30T20:09:16Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "size": 4244344,
+      "versions": [
+        {
+          "version": "0.4.8",
+          "buildVersion": "9",
+          "buildNumber": "9",
+          "date": "2026-12-30T20:09:16Z",
+          "size": 4244344,
+          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n修复\n\n- 修复应用字体后部分符号显示为空白的问题。"
+        }
+      ]
+    },
+    {
+      "name": "AirCard-iOS",
+      "bundleIdentifier": "com.mak5er.aircard",
+      "developerName": "Mak5er",
+      "subtitle": "Apple Wallet card skins and lock screen passcode themes on iOS 27.",
+      "localizedDescription": "Apple Wallet card skins and lock screen passcode themes on iOS 27.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.mak5er.aircard.png",
+      "version": "1.3.2",
+      "versionDate": "2026-10-04T12:22:53Z",
+      "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+      "size": 4638147,
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "1.3.2",
+          "buildNumber": "1.3.2",
+          "date": "2026-10-04T12:22:53Z",
+          "size": 4638147,
+          "sha256": "49aff0267546a2b27ad7eeef036c8af7f9b1d230fce0e92b24d7f6b97cfd7a86",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
+          "localizedDescription": "What's Changed in v1.3.2 🚀\n\nThis update brings full feature parity with AirCard macOS v1.2.6, restores robust card discovery across all iOS versions, introduces automatic bank/network recognition with custom card nicknames, delivers an ultra-fast tunnel cache (0.02s connections), and completely resolves wallpaper flashing for Collections and Mercury wallpapers.\n\n💳 Wallet Card Discovery & Bank Identification\n• Universal Wallet Log Parser: Ported the proven WalletScanParser from AirCard macOS. Captures cards from Dashboard loading (...): for SOO+, passIDs[InSession], passIDs[global], and modern JSON NFC activations (\"identifier\": \"HEX\").\n• Automatic Bank & Network Detection: Recognizes Visa, Mastercard, American Express, UnionPay, Discover, and JCB via applet AIDs during selection.\n• Card Nicknames (Rename): Added a direct Rename button (✏️) so you can give your cards friendly names like *\"Monobank\"*, *\"Salary Card\"*, or *\"Revolut\"*, safely persisted in app settings.\n• 28-Character Fallback Token Matcher: Restores dependable card discovery on devices where standard log patterns are redacted.\n\n⚡ Ultra-Fast Tunnel Routing (from 10s to 0.02s!)\n• Working Route Caching: rust-core now caches the active RSD connection route (LAST_WORKING_ROUTE), eliminating repeated port and interface scanning.\n• RSD-First Priority: Connects directly via RemoteXPC on port 49152, bypassing slow Lockdown retries and broken pipes on iOS 18+.\n• Eliminated Loopback Policy Drops: Removed local loopback atte…\n\n完整更新说明：https://github.com/Mak5er/AirCard-iOS/releases/tag/v1.3.2"
+        }
+      ]
+    },
+    {
+      "name": "Reynard",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "subtitle": "A Gecko-based web browser for iOS 13+.",
+      "localizedDescription": "A Gecko-based web browser for iOS 13+.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.minh-ton.Reynard.png",
+      "version": "0.26.1",
+      "versionDate": "2026-12-23T20:09:29Z",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+      "size": 111471940,
+      "versions": [
+        {
+          "version": "0.26.1",
+          "buildVersion": "53bdb20",
+          "buildNumber": "53bdb20",
+          "date": "2026-12-23T20:09:29Z",
+          "size": 111471940,
+          "sha256": "7dd76e4dbf43e80953e1e966b32f90511a39031e3fe5a912736d17c58949bede",
+          "minOSVersion": "13.0",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard-Jailbroken.ipa",
+          "localizedDescription": "Changes\n\nFull Changelog: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\n\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the 0.26.0 release notes.\n\nBug Fixes\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation."
+        }
+      ]
+    },
+    {
+      "name": "Dopamine",
+      "bundleIdentifier": "com.opa334.Dopamine-roothide",
+      "developerName": "roothide",
+      "subtitle": "Open-source integration of roothide and Dopamine 3.x",
+      "localizedDescription": "Open-source integration of roothide and Dopamine 3.x",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.opa334.Dopamine-roothide.png",
+      "version": "3.0.13-30",
+      "versionDate": "2026-11-06T02:18:04Z",
+      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
+      "size": 55348740,
+      "versions": [
+        {
+          "version": "3.0.13-30",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-06T02:18:04Z",
+          "size": 55348740,
+          "sha256": "98bc39c88161da1671eda56bd4139c85507b9089a8fdae80b333e975b88438f9",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
+          "localizedDescription": "bug fixes and stability enhancements"
+        }
+      ]
+    },
+    {
+      "name": "YouTube",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace",
+      "subtitle": "YTKACE is a free, open-source YouTube enhancer and downloader for iOS with…",
+      "localizedDescription": "YTKACE is a free, open-source YouTube enhancer and downloader for iOS with SponsorBlock, background playback, player controls, and interface customization including liquid glass.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.google.ios.youtube.png",
+      "version": "21.51.1",
+      "versionDate": "2026-12-27T21:40:24Z",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+      "size": 147025223,
+      "versions": [
+        {
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "buildNumber": "21.51.1",
+          "date": "2026-12-27T21:40:24Z",
+          "size": 147025223,
+          "sha256": "3a038a13928421021c571a1e4c1e43b12c289c6891425f1c627feea4d6cca67c",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "localizedDescription": "What's new:\n• Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n• Audio Quality for downloads: Ask, Best, Medium or Low\n• Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n• Top Bar Buttons glass: Off, Grouped or Individual\n• Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n• Private Lookups for SponsorBlock\n• Remove Membership Card under videos\n• Hide Download in Fullscreen for Shorts\n• Choose what goes in the action bar's ⋯ menu and rename its buttons\n• Playlist downloads retry pages and videos that fail\n\nFixed:\n• Videos stopping with an error on TV Streams\n• Loop turning itself off when a new video opens\n• Lock screen player and Dynamic Island not opening the app when sideloaded\n• Shorts auto-scroll skipping Shorts\n• YouTube's top player buttons not working next to YTKACE's\n• Glass tab bar showing too big and too high\n• Tab bar staying dark after leaving a Short\n• DeArrow titles showing in the wrong place\n• Gray rows in Watch Later with OLED\n• Community posts with vertical videos removed by Remove Shorts\n• Default speed not always applied\n• Captions turning on when a video opens with Always Off\n• Doubled PiP captions and the Audio Track list on iPad\n• Captions, dubs and SponsorBlock in YTKACE's own PiP player\n• Save opening the wrong menu, and the action bar order on iPad\n• Account rows in Glass Menus, glass sheets in landscape, and…\n\n完整更新说明：https://github.com/itzzace/ytkace/releases/tag/v1.3.2"
+        }
+      ]
+    },
+    {
+      "name": "LinuxRunner",
+      "bundleIdentifier": "dev.linuxrunner.app",
+      "developerName": "mxhm11cr",
+      "subtitle": "Run ARM64 Linux userspace and desktop applications on iPhone and iPad.",
+      "localizedDescription": "Run ARM64 Linux userspace and desktop applications on iPhone and iPad.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.linuxrunner.app.png",
+      "version": "1.1.3",
+      "versionDate": "2026-11-29T21:20:14Z",
+      "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+      "size": 31815793,
+      "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "915",
+          "buildNumber": "915",
+          "date": "2026-11-29T21:20:14Z",
+          "size": 31815793,
+          "sha256": "905b5492001b3e7c1cf425a75d2cd3206e3c278612c2f6c02b1f3a9f69feffc0",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "localizedDescription": "LinuxRunner brings ARM64 Linux applications and desktop environments to iPhone and iPad without a jailbreak. Version 1.1.3 puts Blender on the GPU, adds experimental Vulkan and OpenGL 4.6, and turns the iPhone into a 24/7 home server with Pi-hole and faster self-hosted services.\n\nWhat's New\n\n- Blender on the GPU: every draw of the test scene now runs on Apple's GPU through the Mesa/Metal bridge. Measured on an iPhone 16 Pro (iOS 27.2): about 20 FPS in Blender. New on Metal: geometry-shader lines, integer outline textures, large uniform blocks, up to 256 instances, program point sizes, exact GPU texture copies and shared contexts. We keep working on Blender performance: upcoming releases aim for smoother viewports and higher frame rates.\n- Vulkan 1.4 and OpenGL 4.6 · Experimental: Settings → Graphics → Vulkan on Arch Linux ARM, Manjaro, Fedora, openSUSE and NixOS. Linux apps get Vulkan through Mesa's Venus driver on KosmicKrisp (Mesa's Vulkan driver for Metal); Applications → Vulkan (Zink) runs OpenGL apps on Vulkan. Needs Metal 4 (A14 or newer, iOS 26); off by default; OpenGL keeps working if Vulkan cannot start.\n- Server Mode (24/7): screen awake, Linux in the background, services restarted after a relaunch, a burn-in-safe screensaver (dim moving status at the lowest brightness), battery and temperature monitoring.\n- Pi-hole: network-wide ad blocking from Pi-hole's official releases; web interface on port 8053, DNS on port 53, blocklist built at install.\n- Faster self-hostin…\n\n完整更新说明：https://github.com/mxhm11cr/LinuxRunner/releases/tag/v1.1.3"
+        }
+      ]
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "localizedDescription": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.ireloc.ios.png",
+      "version": "1.1.0",
+      "versionDate": "2026-12-10T12:20:10Z",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "size": 6845016,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "10",
+          "buildNumber": "10",
+          "date": "2026-12-10T12:20:10Z",
+          "size": 6845016,
+          "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "localizedDescription": "- Anti-Reselling & Disclaimer: Added clear anti-reselling notices and legal disclaimers.\n- Fixed Plaintext MFi-v3 Credential Exposure in IPA: Removed plaintext MFi/ files from the .ipa bundle and switched to encrypted embedded credential protection.\n- Comprehensive AI-Assisted UI & UX Polish: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n- Anti-Snapback & Background Keep-Alive Enhancements: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, CLBackgroundActivitySession authorization guards, and expanded gs-loc anti-snapback rules.\n- Copy & Localization Refinements: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay."
+        }
+      ]
+    },
+    {
+      "name": "Apollo",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "Apollo-Reborn",
+      "subtitle": "iOS tweak for Apollo Reddit app - use your own API keys, unlocked Ultra…",
+      "localizedDescription": "iOS tweak for Apollo Reddit app - use your own API keys, unlocked Ultra features, and other enhancements",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.christianselig.Apollo.png",
+      "version": "4.3.0",
+      "versionDate": "2026-12-24T20:23:04Z",
+      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
+      "size": 138390526,
+      "versions": [
+        {
+          "version": "4.3.0",
+          "buildVersion": "307",
+          "buildNumber": "307",
+          "date": "2026-12-24T20:23:04Z",
+          "size": 138390526,
+          "sha256": "4a4ae7283fdc4417ef20d86886f525c9678d9eba5597186a65e196ef048b729b",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
+          "localizedDescription": "Features\n\n- Put the Holiday extras on one page under Settings → Appearance → Theme Manager → Reborn Themes → Holiday, with a Holiday Theme switch for all of them and a Snowfall slider for how much snow falls (#1936: @icpryde)\n  - The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off\n  - Subreddit List Icons replaces the Holiday choice in Feed Shortcuts → Icon Style, and your holiday settings carry over\n- Add six more options to the Holiday page, all off by default: holiday art on the Post Action Buttons, a Crystal Loader snowflake for loading spinners, Candy Cane Threads, a Peppermint Jump Button, Holly Flairs, and Lights & Ornaments on the Subreddits list (#1941: @IllIIllIllIllII)\n- Show Apollo in your iPhone's language, or in another one you pick under Settings → Apollo Reborn → Language: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde)\n  - Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one\n  - Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation\n- Play YouTube videos right in the post: Settings → General → Open in App → YouTube is now a choice of Off, YouTube App, Classic Player or Play in Post, and yours stays as it was until you change it (#1965: @icp…\n\n完整更新说明：https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.3.0"
+        }
+      ]
+    },
+    {
+      "name": "Nookery",
+      "bundleIdentifier": "com.flyngmt.nookery",
+      "developerName": "flyngmt",
+      "subtitle": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
+      "localizedDescription": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.flyngmt.nookery.png",
+      "version": "1.0.0",
+      "versionDate": "2026-11-02T19:31:17Z",
+      "downloadURL": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-ios-arm64.ipa",
+      "size": 17474473,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0",
+          "buildNumber": "1.0",
+          "date": "2026-11-02T19:31:17Z",
+          "size": 17474473,
+          "sha256": "2b566b78bda7e0c4ba7c54e5e6707b4e4cfa07a5b65a22e78189c2e28dc7c49d",
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-ios-arm64.ipa",
+          "localizedDescription": "> This release contains no game assets. Requires a GAFE01 Rev 0 (USA) disc image (RVZ/ISO/GCM/CISO).\n\nWe are happy to finally announce the 1.0 version of Nookery, or ACGC-PC-Port as it used to be known. Our supported platforms and features grew considerably, so it's no longer just a PC port!\n\nWe have moved to Aurora as our backend instead of the previous custom one to be able to support more platforms and a better feature set. Legacy backend can still be found under legacy-v0.9.3 branch.\n\nThanks to everyone who helped along the way to make the port what it is today. I never imagined it would reach this state when I started this port.\n\nNew Platforms\n\n- Native 64-bit builds for Windows, Linux, macOS, Android and iOS.\n- Vulkan, D3D12, D3D11 and Metal renderers.\n\nNew\n\n- Full mouse support. Walking and all overlays are supported. Many overlays have rewritten logic for mouse support, so that it feels natural to use.\n- Brand new prelaunch menu and UI, with day/night themes.\n- Big performance improvements.\n- Town picker for Card B. You can add multiple towns to Card B, and select whichever town you want to visit.\n- Improved controller support, better rebind menu for buttons.\n- Always fast text option.\n- Update checker on the prelaunch menu.\n- Ability to change where your data is stored through UI.\n- Option to move various HUD elements to the edges while using widescreen.\n- Touch screen controls for mobile platforms.\n- Ability to change the layout of the buttons for touch screen.\n- Be…\n\n完整更新说明：https://github.com/flyngmt/Nookery/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "Custom recording beep",
+      "localizedDescription": "Custom recording beep",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.linkpass888.airbeep.png",
+      "version": "3.0.8",
+      "versionDate": "2026-12-15T01:37:36Z",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+      "size": 255858,
+      "versions": [
+        {
+          "version": "3.0.8",
+          "buildVersion": "27",
+          "buildNumber": "27",
+          "date": "2026-12-15T01:37:36Z",
+          "size": 255858,
+          "sha256": "ab8a05deeabc2eed132055608f3a54a0a43f1e1615df68d15aac7c5a58e4bed8",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+          "localizedDescription": "[3.0.8] - 2026-12-15\n\nEnglish / Fixed\n- Silencing no longer fails when a tone file is missing. On some iOS 27\n  devices StopDisclosure.caf is absent or replaced by a folder; AirBeep now\n  skips unreadable optional files instead of failing and rolling back.\n\nEnglish / Changed\n- iCloud Drive hint restored. AirBeep still needs iCloud Drive. When the\n  tone files cannot be reached, the home screen again tells you to turn on\n  iCloud Drive for the Files app, and the note below the switches is back.\n- Signature warning shows once. The alert about a certificate\n  application-identifier that does not match the bundle id now appears on\n  first launch after install only, not every time the app opens.\n- Lock confirmation title unified to \"Lock cache\"; Chinese copy spacing fixed.\n\n---\n\n中文 / 修复\n- 提示音文件缺失时静音不再失败。 部分 iOS 27 设备上 StopDisclosure.caf\n  缺失或被换成目录，AirBeep 现在会跳过读不到的可选文件，不再静音失败回滚。\n\n中文 / 变更\n- 恢复 iCloud 云盘提示。 AirBeep 仍需要开启 iCloud 云盘。无法访问提示音\n  文件时，首页会重新提示开启「文件」App 的 iCloud 云盘，开关下方的提醒也已恢复。\n- 签名提醒只弹一次。 证书 application-identifier 与 bundle id 不一致的弹窗，\n  改为安装后首次打开时提示，不再每次打开都弹。\n- 锁定弹窗标题统一为「锁定缓存」，证书提示中文加空格。\n\n---\n\nRequirements / 系统要求：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）；需开启 iCloud 云盘 / iCloud Drive required。"
+        }
+      ]
+    },
+    {
+      "name": "GestaltEdit",
+      "bundleIdentifier": "me.ssus.gestaltedit1",
+      "developerName": "frs0n",
+      "subtitle": "iOS 27 MobileGestalt editor",
+      "localizedDescription": "iOS 27 MobileGestalt editor",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/me.ssus.gestaltedit1.png",
+      "version": "3.0.4",
+      "versionDate": "2026-12-24T14:35:12Z",
+      "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+      "size": 6031105,
+      "versions": [
+        {
+          "version": "3.0.4",
+          "buildVersion": "18",
+          "buildNumber": "18",
+          "date": "2026-12-24T14:35:12Z",
+          "size": 6031105,
+          "sha256": "1c6aac943c8aff50d55bdd7b0d9cf5797006e8995576cd8926a7a3038f720553",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+          "localizedDescription": "Full Changelog: https://github.com/frs0n/GestaltEdit/compare/v3.0.3...v3.0.4"
+        }
+      ]
+    },
+    {
+      "name": "Nyxian",
+      "bundleIdentifier": "org.emexlabs.nyxian",
+      "developerName": "emexlab",
+      "subtitle": "IDE to develop native code iOS apps and utilities on stock iOS it self just via…",
+      "localizedDescription": "IDE to develop native code iOS apps and utilities on stock iOS it self just via a certificate and a custom micro kernel for those apps.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.emexlabs.nyxian.png",
+      "version": "0.11.4",
+      "versionDate": "2026-09-10T12:58:18Z",
+      "downloadURL": "https://github.com/emexlab/Nyxian/releases/download/0.11.4/Nyxian.ipa",
+      "size": 111250101,
+      "versions": [
+        {
+          "version": "0.11.4",
+          "buildVersion": "20260910.92.RELEASE",
+          "buildNumber": "20260910.92.RELEASE",
+          "date": "2026-09-10T12:58:18Z",
+          "size": 111250101,
+          "sha256": "295fd286aa0ea56cde28a2c6a8a0a0d781c760243a9dad231b1129db9dc145d0",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/emexlab/Nyxian/releases/download/0.11.4/Nyxian.ipa",
+          "localizedDescription": "Changelog\nNyxian\n- Feature: Swift typechecking. (cd5cb95c76d8279a57abc6a4c980dfb0b2c849e0)\n- Feature: Ksurface Kernel Extension projects. (cf9fcd92f7c8294e63c4e7cb62ff2853025330a3, 9d97e939a88453e8ad6f769997885b3f7cf95a23, f1539b729cd74f3854c5cd8d77d151b5913cbfe0, ca6f57fa2f3affcd471dc413f18bf3df55e790d2, 76dfdb0589147eb19956b1b6e36dd527d656e4f8, c981c47fcf3ce074c5a30b863ee5a7ade967f909, 1878e1a7cc26066b44f15d4f00a08c5d1356838d)\n- Feature: backup and restore app sizing for the entire Nyxian boot session. (39a7dd574647581f96d7dbe3c8480c801a89eb55, 1265add0552cc9e7817709988a89e54dc5d874f9, 075cb37f07f674d9c66317a406b67e4fd1696024)\n- Feature: symlinks are now partially supported in the file manager UI. (ddd3782a8279da0e068f0c80e524b80adcd47c0f, 7d76fea8d5555b7d8bb09040a8361c48d57a1d6e)\n- Feature: added Get Info panel like in macOS Finder to the file manager UI. (72ddb9fc66b052941bd36c32502fb6c5163c9e75)\n- Feature: now bundles and data containers can be easily browsed via a context menu button and the file manager UI. (6db6de99271bd12499b68711da1e92edf169b431)\n- Feature: render icons on iOS 26+ with the actual iOS app icon rendering pipeline. (c08e9906d9e33335863825ed64a243d47a0ecd67, de2747bfac2e6d047ea293b9a6237c808034d348, c3bd58512bced6eb9672ee827cc0bee43dc79e46)\n- Fix: correctly handling fatal compilation errors. (d82fb79ee49c11395ecb2ec4b7ea358eb446dd24)\nCoreCompiler\n- Feature: Swift typechecking. (cd5cb95c76d8279a57abc6a4c980dfb0b2c849e0)\n- Fix: patched -fmodules not worki…\n\n完整更新说明：https://github.com/emexlab/Nyxian/releases/tag/0.11.4"
+        }
+      ]
+    },
+    {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.ryan.anymex",
+      "developerName": "RyanYuuki",
+      "subtitle": "An Open Source app for Tracking Multi Service (AL, MAL, SIMKL)",
+      "localizedDescription": "An Open Source app for Tracking Multi Service (AL, MAL, SIMKL)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.ryan.anymex.png",
+      "version": "3.2.4",
+      "versionDate": "2026-12-27T17:20:52Z",
+      "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.4/AnymeX-iOS-v3.2.4.ipa",
+      "size": 91474697,
+      "versions": [
+        {
+          "version": "3.2.4",
+          "buildVersion": "46",
+          "buildNumber": "46",
+          "date": "2026-12-27T17:20:52Z",
+          "size": 91474697,
+          "sha256": "7c94a0cb3ea98786992465eb338e70220c8bb4d97e8cde30423598910d64e24e",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.4/AnymeX-iOS-v3.2.4.ipa",
+          "localizedDescription": "🆕 Changelog\n🌟 Features\n- ֍ add mark read/unread and watched/unwatched options by @RyanYuuki\n- ֍ add ArtworkService with ani.zip + TMDB waterfall and cache by @RyanYuuki\n- ֍ stream server selection on next episode and fix screenshot dialog by @RyanYuuki\n- ֍ match details header controls, unify sheets, and gate stats by service capabilities by @RyanYuuki\n- ֍ redesign activity cards & replies sheet with media color tint and connective radii by @RyanYuuki\n- ֍ apply repo confirm, auto-play next, AniSkip gating, decimal outline, and frame capture from #705 and #704 by @Shebyyy\n- ֍ add paste code/token login option for Trakt, MangaBaka, MAL, and Simkl by @RyanYuuki\n- ֍ add in-player & reader ep/ch comments (#726) by @Shebyyy\n- ֍ in-app install on Windows and iOS, plus update sheet fixes (#713) by Gabriele Ellade\n- ֍ add capability-gated multi-service profiles for Kitsu, Trakt, MangaBaka, Simkl, MAL & MangaUpdates (#723) by @Shebyyy\n- ֍ apply home release, about desk link, and profile bio/hero fixes from #712 by @Cosmicmaaw\n- ֍ add official OAuth2 Linked Presence alongside IPC and token login (#724) by @Shebyyy\n- ֍ add range, order, and layout style pills to panes and details lists by @RyanYuuki\n- ֍ add AnymeXShape widget, update reader buttons, and polish splash screen by @RyanYuuki\n- ֍ dynamic app accent shape and General tab in UI Components by @RyanYuuki\n- ֍ seasonal effects, clover splash animation, and settings updates by @RyanYuuki\n- ֍ use clover 8-leaf back and play buttons i…\n\n完整更新说明：https://github.com/RyanYuuki/AnymeX/releases/tag/v3.2.4"
+        }
+      ]
+    },
+    {
+      "name": "Terminus",
+      "bundleIdentifier": "com.forcequit.demo",
+      "developerName": "Revealer-team",
+      "localizedDescription": "Unsigned IPAs built from main commit 0d25e14ad7a8153f810f124566efbc7f89831f7a.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.forcequit.demo.png",
+      "version": "1.0",
+      "versionDate": "2026-12-28T07:23:09Z",
+      "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+      "size": 1231262,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-28T07:23:09Z",
+          "size": 1231262,
+          "sha256": "3fc7ae634d6d4d693aa90dbdc3a650f9d1cfe519d9842d068489fba1ba8a18ab",
+          "minOSVersion": "27.0",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+          "localizedDescription": "Unsigned IPAs built from main commit 0d25e14ad7a8153f810f124566efbc7f89831f7a."
+        }
+      ]
+    },
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream…",
+      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.sociart.fpsync.png",
+      "version": "1.1.0",
+      "versionDate": "2026-12-30T15:48:09Z",
+      "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+      "size": 9883945,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "8",
+          "buildNumber": "8",
+          "date": "2026-12-30T15:48:09Z",
+          "size": 9883945,
+          "sha256": "ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+          "localizedDescription": "简体中文 | English\n\n> [!WARNING]\n> 此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n校验\n\nSHA-256（3uFPSync-iOS-1.1.0-build8-unsigned.ipa，build 8）：\nccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24"
+        }
+      ]
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "jailbreakdotparty",
+      "subtitle": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS…",
+      "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.jbdotparty.Erosion.png",
+      "version": "1.0",
+      "versionDate": "2026-12-08T06:45:34Z",
+      "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+      "size": 2464766,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-08T06:45:34Z",
+          "size": 2464766,
+          "sha256": "4120b2b4de178996dfadfe3220c6613dd5704c2c5fe88f0d10fa35695fe8e160",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+          "localizedDescription": "File Browser\n- Improved stability! The file browser has been partially rewritten, so that many bugs (such as with search, loading files, sorting, navigation, etc) have been resolved.\n- Container Caching: Loaded containers will now be saved and loaded back in even when you restart the app, so that you won't have to constantly wait for files to refresh. \n- Improved Navigation: Not only has the navigation system been improved, but you can now favorite files and folders, and jump to a specific directory.\n- New actions & control: You can now rename folders, and controlling inode values are a bit more obvious.\n\nUser Interface\n- Proper iPadOS support! A new UI for iPadOS has been implemented, which should be much better than what was there beforehand.\n\nStability/QoL\n- Improved container fetching: A new ramp-up strategy will try higher inodes with pathleak until it gets both the PosterBoard and Phone container hashes so that the tweaks actually work properly (does quit after 4 attempts, however).\n- Improved consistency: Some prompts and navigation choices were a bit confusing, so that's been cleared up. \n\n*Note: You may face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\n\nIf this is your first time using this project, please look at the README before complaining or asking for support."
+        }
+      ]
+    },
+    {
+      "name": "Placard",
+      "bundleIdentifier": "me.ssus.placard",
+      "developerName": "frs0n",
+      "subtitle": "PosterBoard Wallpapers for iOS 26 - 27",
+      "localizedDescription": "PosterBoard Wallpapers for iOS 26 - 27",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/me.ssus.placard.png",
+      "version": "2.0.3",
+      "versionDate": "2026-11-14T07:47:09Z",
+      "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
+      "size": 6699817,
+      "versions": [
+        {
+          "version": "2.0.3",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-14T07:47:09Z",
+          "size": 6699817,
+          "sha256": "eeec5ab5063477d1f65b3835eb4ebabb2186ad766d84ae7f5e610b50dcc23f83",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
+          "localizedDescription": "- 修复发布 IPA 未嵌入 App Group 权限声明的问题，便于重签工具识别所需权限。\n- 打包时验证实际签名和最终 IPA 中的 App Group 配置。\n\n本地编译，附带 ad-hoc 临时签名，仍需自行重签安装。"
+        }
+      ]
+    },
+    {
+      "name": "Screen Remote",
+      "bundleIdentifier": "com.mobile.scrcpy-ios",
+      "developerName": "wsvn53",
+      "subtitle": "Ported scrcpy for mobile platforms, to remotely control Android devices on your…",
+      "localizedDescription": "Ported scrcpy for mobile platforms, to remotely control Android devices on your iPhone or Android phone.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.mobile.scrcpy-ios.png",
+      "version": "4.6.0",
+      "versionDate": "2026-09-08T17:26:25Z",
+      "downloadURL": "https://github.com/wsvn53/scrcpy-mobile/releases/download/v4.6.0/Scrcpy-Remote-v4.6.0.ipa",
+      "size": 30037601,
+      "versions": [
+        {
+          "version": "4.6.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-09-08T17:26:25Z",
+          "size": 30037601,
+          "sha256": "aadfbedcc4f6dcd779a41223f420a5bd772a3250da34bb27bb06af459ad5428b",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/wsvn53/scrcpy-mobile/releases/download/v4.6.0/Scrcpy-Remote-v4.6.0.ipa",
+          "localizedDescription": "Built on scrcpy v4.0 (SDL3 + FFmpeg 8.1.1).\n\nFixes\n\nMirrored picture geometry\n- Fix the picture overflowing the window and not being draggable back. The porting layer applied SDL_SetRenderScale(nativeScale) on top of the density conversion scrcpy v4 already performs, magnifying the geometry by density × nativeScale (4× on @2x, 9× on @3x).\n- Fix the picture being offset to one side from the moment a session connects. The Stage Manager resize path compared the view size in pixels against SDL_GetWindowSize(), which SDL3 reports in points, so the sizes never matched and every layout pass pushed a resize event carrying a pixel-sized geometry.\n\nBlack screen on high-contrast scene changes\n- A full display-layer queue is normal back-pressure; it no longer escalates to flushing the queue and restarting the server-side encoder after 5 dropped frames. Recovery now requires a sustained stall, and the reset cooldown was raised so a second reset cannot land before the previous restart has produced a keyframe.\n\nDisk filling with logs\n- The active log file is now bounded at runtime (previously only older files were cleaned, and only at cold start — one user reported a single 76 GB log).\n- Decoder and render error logs are rate-limited; they previously wrote one line per packet or per frame for as long as the error persisted.\n\nCrashes and background behaviour\n- Fix SIGTRAP/SIGABRT during teardown (sc_server_destroy, sc_main_thread_destroy, sc_screen_destroy/sc_fps_counter_destroy) when a sess…\n\n完整更新说明：https://github.com/wsvn53/scrcpy-mobile/releases/tag/v4.6.0"
+        }
+      ]
+    },
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "playportdev",
+      "subtitle": "Playport runs Windows games, 64-bit and now 32-bit, on a stock, non-jailbroken…",
+      "localizedDescription": "Playport runs Windows games, 64-bit and now 32-bit, on a stock, non-jailbroken iPhone. Install a game from your library onto the phone, pick up a controller and press Play. The game runs on the phone's own CPU and GPU: no PC, no cloud, no stream.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.playport.app.png",
+      "version": "0.5.0",
+      "versionDate": "2026-11-02T10:13:17Z",
+      "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+      "size": 413322913,
+      "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-02T10:13:17Z",
+          "size": 413322913,
+          "sha256": "2620958cb60a0b452351976ec5d43fd179d1a2ada9d1cc4adef5b7b89beca04a",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+          "localizedDescription": "Playport 0.5.0: World of Warcraft, Red Dead Redemption 2, The Witcher 3: Wild Hunt – Remastered and touch controls\n\nThis is the big one. World of Warcraft is on your iPhone. Install it straight from\nBlizzard through Playport's new Battle.net store, sign in and step into Azeroth. Red\nDead Redemption 2 rides out of Arthur's cabin, The Witcher 3: Wild Hunt – Remastered\nplays in Kaer Morhen, and no controller is needed any more: on-screen touch controls\nwith three layouts, a full layout editor, a touch keyboard, controller mapping and gyro\naim. Add a redesigned Library, a performance overlay and Vulkan for every game.\n\n> ❤️ Playport is free, and it stays free. If it put a PC game in your pocket, please\n> consider supporting it on Ko-fi. Getting World of\n> Warcraft, Red Dead Redemption 2 and The Witcher 3 running on a phone took a lot of work,\n> and every donation buys time for the next release: more games and more fixes.\n>\n> \n>\n> A donation is a gift: it buys no licence, no extra rights and no different build, and\n> everyone may keep sharing Playport under its licence.\n\nUpdated IPA (2 November 2026). The 0.5.0 IPA was replaced with a build that adds three\nfixes:\n\n- 32-bit games that unpack their own code at start-up (The Binding of Isaac: Rebirth, The\n  Witcher 2) no longer crash before their first frame.\n- Playport's Steam client now gives a game Steam's ownership ticket, so The Witcher 2's DRM\n  check passes.\n- A tap on a launcher's window goes to what you see under your finger…\n\n完整更新说明：https://github.com/playportdev/playport/releases/tag/v0.5.0"
+        }
+      ]
+    },
+    {
+      "name": "Filza",
+      "bundleIdentifier": "com.34306.filza5",
+      "developerName": "34306",
+      "subtitle": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the…",
+      "localizedDescription": "FilzaJailed27, support iOS 17.0-26.0.1 & 27.0-27.2.1. This repo open source the tweak inject into the Filza iPA (5.0.1)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.34306.filza5.png",
+      "version": "5.0.1",
+      "versionDate": "2026-12-30T03:04:22Z",
+      "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+      "size": 21291580,
+      "versions": [
+        {
+          "version": "5.0.1",
+          "buildVersion": "8",
+          "buildNumber": "8",
+          "date": "2026-12-30T03:04:22Z",
+          "size": 21291580,
+          "sha256": "b49085a86fa41e5c7429614f07e69bbb1511806ce0868d34d953393263b4d377",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.9.1/FilzaJailed27.ipa",
+          "localizedDescription": "Safety fix (cf81911)\n- If Filza was closed or removed from memory while it was working on the kernel, opening it again could restart the device (#146). Filza now notices that the last kernel session was cut off and asks for a restart of the device instead of starting a new one. After the restart everything works as before.\n\nEverything else is 3.9. If you run Filza inside LiveContainer, please install it on its own instead: the container can end Filza in the middle of its work.\n\nTested: iPhone Duo, iOS 27.1 — the sandbox escape runs and finishes cleanly. The refusal after a cut-off session was not provoked on a device. The devices fixed in 3.9 (A13 and A16 on 27.0.x, A14/M1 on 27.1+) are still unconfirmed; reports are welcome."
+        }
+      ]
+    },
+    {
+      "name": "Locus",
+      "bundleIdentifier": "com.chrismack.locus",
+      "developerName": "ChrisMack32",
+      "subtitle": "Free open-source iPhone location teleport (MIT)",
+      "localizedDescription": "Free open-source iPhone location teleport (MIT)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.chrismack.locus.png",
+      "version": "1.0.3",
+      "versionDate": "2026-11-22T04:17:20Z",
+      "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
+      "size": 7152965,
+      "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "buildNumber": "4",
+          "date": "2026-11-22T04:17:20Z",
+          "size": 7152965,
+          "sha256": "2af370f6222b00509a89cb8d6db409753b805644d0e5bede8cade9ef6e673b8c",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
+          "localizedDescription": "Locus 1.0.3\n\niPhone Duo\nBuilt with the iOS 27.2 SDK, so the app fills the display instead of sitting in the compatibility window with a black bar beside the status area.\n\nFixes\n- LocalDevVPN status. The chip could stay on “Connect LocalDevVPN” after the tunnel was already up. Newer LocalDevVPN builds put 10.7.1.1 on the interface and only route 10.7.0.1, so the old check missed a working tunnel. Teleport was already fine. The status now follows that route.\n\nInstall\nSideload Locus-1.0.3.ipa with Feather, SideStore, AltStore, Sideloadly, or LiveContainer.\n\nBundle ID: com.chrismack.locus"
+        }
+      ]
+    },
+    {
+      "name": "KartPad",
+      "bundleIdentifier": "dev.kartpad.app",
+      "developerName": "chrissotraidis",
+      "subtitle": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS…",
+      "localizedDescription": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.kartpad.app.png",
+      "version": "0.8.17",
+      "versionDate": "2026-12-28T22:05:45Z",
+      "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-ios-for-padmint.ipa",
+      "size": 9633092,
+      "versions": [
+        {
+          "version": "0.8.17",
+          "buildVersion": "283",
+          "buildNumber": "283",
+          "date": "2026-12-28T22:05:45Z",
+          "size": 9633092,
+          "sha256": "963d93aecf466e81afa45ddade78893641915c9803c1074a68d36f7178f10fa0",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.17/KartPad-v0.8.17-ios-for-padmint.ipa",
+          "localizedDescription": "KartPad 0.8.17 (build 283) is an online Retro Rewind compatibility hotfix. Following Retro Rewind's 27 December server maintenance, Retro WFC updated its signed network payload (28,992 -> 30,720 bytes) so QR2 heartbeats attach the GPCM login ticket (wwfc_lt). KartPad 0.8.16 still compiled the previous payload ahead of time, causing missing VR/BR in the Room Browser, frozen leaderboard VR, account-flag risk (#642), and fresh PadMint build failures. 0.8.17 pins and translates the updated payload across Android, iPhone/iPad and Mac, and adds daily payload-drift detection to KartPad's watcher. Retro Rewind stays on 6.14.3.\n\nFixed\n\n- Retro-WFC heartbeat login ticket (#642): pinned and translated the updated signed RMCPD00 payload (30,720 bytes, SHA-256 d4fdce2d21c76ce7e21173d1db679b97f13a712e8f5fa326f3d2078cfb41f058, matching Retro-Rewind-Team/wfc-patcher-wii@e8f5bc37 and wfc-server@375aa992). QR2 heartbeats now include wwfc_lt, restoring Room Browser VR/BR visibility, leaderboard updates and fresh PadMint builds for iPhone, iPad and Mac.\n- Automatic payload-drift detection: scripts/check-retro-rewind-version.py and the daily GitHub Actions watcher now verify both RetroRewindVersion.txt and the live Retro-WFC payload size, SHA-256 and production RSA signature, opening an issue automatically if RWFC rotates the payload without bumping Retro Rewind's version. scripts/update-retro-rewind-profile.py --refresh-payload validates and pins a reviewed payload update without weakening signa…\n\n完整更新说明：https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.17"
+        }
+      ]
     }
   ]
 }
