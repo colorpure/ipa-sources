@@ -182,6 +182,169 @@
     },
     {
       "repo": "chrissotraidis/kartpad"
+    },
+    {
+      "repo": "Ping-2o/lara-f2"
+    },
+    {
+      "repo": "chrissotraidis/bluewake"
+    },
+    {
+      "repo": "Manic-EMU/ManicEMU",
+      "assetPattern": "^ManicEMU\\.v.*\\.ipa$"
+    },
+    {
+      "repo": "ResistanceTo/MiniWatts"
+    },
+    {
+      "repo": "varunsalian/debrify",
+      "assetPattern": "^debrify\\-v.*\\.ipa$",
+      "prerelease": true
+    },
+    {
+      "repo": "nathanialf/ico-pc"
+    },
+    {
+      "repo": "coflyn/Mori"
+    },
+    {
+      "repo": "34306/ForceDuoApp"
+    },
+    {
+      "repo": "TouchFriend/BiliBiliMApp"
+    },
+    {
+      "repo": "kuscholar/iDeck",
+      "prerelease": true
+    },
+    {
+      "repo": "oneamendez/crate-ios"
+    },
+    {
+      "repo": "hugeBlack/GetMoreRam",
+      "prerelease": true
+    },
+    {
+      "repo": "kolbicz/Cyanide-terminus",
+      "assetPattern": "^Cyanide-[0-9][0-9.]*-beta[0-9]+\\.ipa$"
+    },
+    {
+      "repo": "pxx917144686/APP"
+    },
+    {
+      "repo": "hseons/WQManager",
+      "assetPattern": "^HDmanager\\-.*\\.ipa$"
+    },
+    {
+      "repo": "ossappscollective/oss-weather"
+    },
+    {
+      "repo": "EduAlexxis/ByeTunes"
+    },
+    {
+      "repo": "verback2308/Opaline"
+    },
+    {
+      "repo": "infinityf4p/TiebaPure-iOS"
+    },
+    {
+      "repo": "Yebot32/xenra"
+    },
+    {
+      "repo": "iamgasgass/iLoaderX"
+    },
+    {
+      "repo": "34306/jinsb"
+    },
+    {
+      "repo": "fspecii/LinPad"
+    },
+    {
+      "repo": "ichitaso/Regitela"
+    },
+    {
+      "repo": "impin2rex/Laya"
+    },
+    {
+      "repo": "mirazbakis/AltLoad"
+    },
+    {
+      "repo": "sasobhabha/Gester"
+    },
+    {
+      "repo": "g8row/PhotosBackup"
+    },
+    {
+      "repo": "herbrine8403/Amethyst-iOS-MyRemastered"
+    },
+    {
+      "repo": "TarbleFR/RewindBox"
+    },
+    {
+      "repo": "GoldensHQ/GoldenNugget-mobile"
+    },
+    {
+      "repo": "XITRIX/RPCS3-iOS-Releases",
+      "assetPattern": "^RPCS.*\\.ipa$",
+      "prerelease": true
+    },
+    {
+      "repo": "Sami-Wali/ryP0"
+    },
+    {
+      "repo": "Nouvborne/Ketamine"
+    },
+    {
+      "repo": "CHANG-JUI-LIN/Yuedu-reader"
+    },
+    {
+      "repo": "LLCOOLT/paper-cut",
+      "assetPattern": "^papercut\\-.*\\.ipa$"
+    },
+    {
+      "repo": "pwnapplehat/TetherlessiOS",
+      "assetPattern": "^Tetherless\\-.*\\.ipa$"
+    },
+    {
+      "repo": "hitode-project/hitode",
+      "assetPattern": "^Hitode\\-.*\\.ipa$"
+    },
+    {
+      "repo": "iamjhe08/VidGrab"
+    },
+    {
+      "repo": "Thijs2004/CyPort"
+    },
+    {
+      "repo": "stossy11/MeloCafe"
+    },
+    {
+      "repo": "KoreanSeats1/Theft4"
+    },
+    {
+      "repo": "optimalabsistem/NusaNX"
+    },
+    {
+      "repo": "henrywizzrd/zyx"
+    },
+    {
+      "repo": "MaftyManicEMU/DukeX"
+    },
+    {
+      "repo": "pcgger/alink-apps-plus"
+    },
+    {
+      "repo": "pwnapplehat/EscapeOS"
+    },
+    {
+      "repo": "NexSideloading/iRAM-Plus",
+      "prerelease": true
+    },
+    {
+      "repo": "LinkPass888/CarCanvas"
+    },
+    {
+      "repo": "chrissotraidis/padmint"
     }
   ]
 }
