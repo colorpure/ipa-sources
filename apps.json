@@ -1561,21 +1561,21 @@
       "subtitle": "Cyanide 2.0, powered by Terminus. An open-source tweak runner and system…",
       "localizedDescription": "Cyanide 2.0, powered by Terminus. An open-source tweak runner and system customization toolkit for iOS 27.0-27.2.1, featuring SpringBoard tweaks, theming and advanced system utilities without requiring a jailbreak.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.zeroxjf.ios-cyanide1.png",
-      "version": "2.0.11",
-      "versionDate": "2026-12-30T19:51:06Z",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9.ipa",
-      "size": 8316444,
+      "version": "2.0.12",
+      "versionDate": "2026-12-31T14:34:57Z",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
+      "size": 8393544,
       "versions": [
         {
-          "version": "2.0.11",
-          "buildVersion": "2000011",
-          "buildNumber": "2000011",
-          "date": "2026-12-30T19:51:06Z",
-          "size": 8316444,
-          "sha256": "3358e7eff2d4896fa103dd0f3740ea5179ee44dbe01bec60263fefea9cabe0e8",
+          "version": "2.0.12",
+          "buildVersion": "2000012",
+          "buildNumber": "2000012",
+          "date": "2026-12-31T14:34:57Z",
+          "size": 8393544,
+          "sha256": "e911d4df14d7e83d2d5f89ec5e7b38ac2038cab694af03e914e7e826a4a9f71b",
           "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9.ipa",
-          "localizedDescription": "Cyanide Terminus — Beta 9\n\n> ⚠️ Still an early beta. On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 9 lets many more iPads try Cyanide in Experimental mode and should bring tweaks to the iPhone 12 models on iOS 27.0. It can also hide the home bar and replace the system font until you restart.\n\nThe app shows this beta as version 2.0.11. Beta 8 was 2.0.10.\n\nBefore you update: turn off live tweaks, close Cyanide, restart your device, then install Beta 9 over Beta 8. Install it normally, not in LiveContainer.\n\nOn iOS 17.0 – 18.7.1 or 26.0 – 26.0.1? Use Cyanide 1.x instead. Don't install Beta 9 there: it replaces Cyanide 1.x and only shows you where to get it.\n\nDon't update to iOS 27.3 or newer. Apple patched Terminus in this version. Cyanide only runs on iOS 27.0 to 27.2.1.\n\nNew\n\n- More iPads and iOS builds: 30 more combinations of device and iOS build can try Experimental mode, 27 of them iPads. They are listed under Supported devices.\n- iPhone 12 models on 27.0 (24A435, 24A437) no longer need Experimental mode, and tweaks should work there (#296, #308). Not confirmed on a device yet.\n- iPhone 11 (base model, iPhone12,1) on 27.0 RC (24A435) is now supported (#310). iPhone 11 Pro, 11 Pro Max and SE (2nd generation) on 24A435 are not covered. Not confirmed on…\n\n完整更新说明：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-9"
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
+          "localizedDescription": "Cyanide Terminus — Beta 10\n\n> ⚠️ Still an early beta. On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 10 adds Circle Icons and lets almost every iPad with iOS 27 try Cyanide in Experimental mode. SnowBoard Lite now sets its icons once instead of running all the time. Six live tweaks are gone; for those, we recommend jinsb.\n\nThe app shows this beta as version 2.0.12. Beta 9 was 2.0.11.\n\nBefore you update: turn off live tweaks, close Cyanide, restart your device, then install Beta 10 over Beta 9. Install it normally, not in LiveContainer.\n\nOn iOS 17.0 – 18.7.1 or 26.0 – 26.0.1? Use Cyanide 1.x instead. Don't install Beta 10 there: it replaces Cyanide 1.x and only shows you where to get it.\n\nDon't update to iOS 27.3 or newer. Apple patched Terminus in this version. Cyanide only runs on iOS 27.0 to 27.2.1.\n\nNew\n\n- Circle Icons: makes the app and folder icons on your Home Screen and in the Dock round. A Roundness setting goes from slightly rounder than usual to a full circle. It is a single change, so nothing keeps running, and a respring undoes it. It works with SnowBoard Lite and Cylinder. Full circles are confirmed on the iPhone 17 Pro Max with 27.0.1. The Roundness setting isn't confirmed on a device yet.\n- Almost every iPad: over 270 more combinations of…\n\n完整更新说明：https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-10"
         }
       ]
     },
