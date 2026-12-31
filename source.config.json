@@ -18,16 +18,13 @@
       "repo": "XITRIX/iTorrent"
     },
     {
-      "repo": "team-spotube/spotube",
-      "assetPattern": "^Spotube\\-ios\\.ipa$"
+      "repo": "team-spotube/spotube"
     },
     {
-      "repo": "Predidit/Kazumi",
-      "assetPattern": "^Kazumi_ios_2\\.5\\.2_no_sign\\.ipa$"
+      "repo": "Predidit/Kazumi"
     },
     {
-      "repo": "bggRGjQaUbCoE/PiliPlus",
-      "assetPattern": "^PiliPlus_ios_2\\.2\\.2\\+5765\\.ipa$"
+      "repo": "bggRGjQaUbCoE/PiliPlus"
     },
     {
       "repo": "LiveContainer/LiveContainer",
@@ -35,29 +32,23 @@
       "prerelease": true
     },
     {
-      "repo": "altstoreio/Altstore",
-      "assetPattern": "^AltStore_Classic_Notarized_2_3\\.ipa$"
+      "repo": "altstoreio/Altstore"
     },
     {
-      "repo": "hrydgard/PPSSPP",
-      "assetPattern": "^PPSSPP\\-iOS\\-v2\\.0\\.2\\.ipa$"
+      "repo": "hrydgard/PPSSPP"
     },
     {
-      "repo": "maxrave-dev/SimpMusic",
-      "assetPattern": "^SimpMusic\\-2\\.9\\.0\\-c2162d5\\-unsigned\\.ipa$"
+      "repo": "maxrave-dev/SimpMusic"
     },
     {
-      "repo": "huamidev/GestaltX",
-      "assetPattern": "^GestaltX_1\\.2\\.4\\.ipa$"
+      "repo": "huamidev/GestaltX"
     },
     {
       "repo": "SideStore/SideStore",
-      "assetPattern": "^SideStore\\.ipa$",
       "prerelease": true
     },
     {
-      "repo": "TwilitRealm/dusklight",
-      "assetPattern": "^Dusklight\\-v2\\.0\\.4\\-ios\\-arm64\\.ipa$"
+      "repo": "TwilitRealm/dusklight"
     },
     {
       "repo": "Provenance-Emu/Provenance",
@@ -66,126 +57,102 @@
     },
     {
       "repo": "NuvioMedia/NuvioMobile",
-      "assetPattern": "^nuvio\\-1\\.1\\.0\\-beta\\.13\\-full\\-release\\.ipa$",
       "prerelease": true
     },
     {
-      "repo": "Aidoku/Aidoku",
-      "assetPattern": "^Aidoku\\.ipa$"
+      "repo": "Aidoku/Aidoku"
     },
     {
       "repo": "mengangs/ipadn",
-      "assetPattern": "^iPadn\\-2\\.3\\.5\\-unsigned\\.ipa$"
+      "assetPattern": "^iPadn\\-.*\\.ipa$"
     },
     {
-      "repo": "imxieyi/Kernarium",
-      "assetPattern": "^Andarium\\-1\\.4\\-27\\.ipa$"
+      "repo": "imxieyi/Kernarium"
     },
     {
-      "repo": "Leviidev/Husk",
-      "assetPattern": "^Husk\\.ipa$"
+      "repo": "Leviidev/Husk"
     },
     {
-      "repo": "willfaust/Madeira",
-      "assetPattern": "^Madeira\\-0\\.3\\.31\\.ipa$"
+      "repo": "willfaust/Madeira"
     },
     {
-      "repo": "zzanehip/The-OldOS-Project",
-      "assetPattern": "^OldOS\\.ipa$"
+      "repo": "zzanehip/The-OldOS-Project"
     },
     {
-      "repo": "deretame/Breeze",
-      "assetPattern": "^Breeze\\-iOS\\-v3\\.1\\.5\\.ipa$"
+      "repo": "deretame/Breeze"
     },
     {
       "repo": "ryanbr/noop",
-      "assetPattern": "^NOOP\\-ios\\-unsigned\\-v12\\.1\\.0\\.ipa$",
       "prerelease": true
     },
     {
-      "repo": "Leviidev/Henge",
-      "assetPattern": "^Henge\\.ipa$"
+      "repo": "Leviidev/Henge"
     },
     {
       "repo": "pookjw/HermesEnabler",
-      "assetPattern": "^HermesEnabler\\.ipa$",
       "prerelease": true
     },
     {
-      "repo": "ossappscollective/OSS-DocumentScanner",
-      "assetPattern": "^nsdocumentscanner\\.ipa$"
+      "repo": "ossappscollective/OSS-DocumentScanner"
     },
     {
-      "repo": "kolbicz/WQFiles",
-      "assetPattern": "^WQFiles\\.ipa$"
+      "repo": "kolbicz/WQFiles"
     },
     {
       "repo": "NeoFreeBird/app",
-      "assetPattern": "^NeoFreeBird\\-sideloaded\\-Twitter_6\\.12\\.0_12\\.53\\.ipa$"
+      "assetPattern": "^NeoFreeBird\\-sideloaded\\-Twitter_.*\\.ipa$"
     },
     {
-      "repo": "seanhowarthdev/Roam-Control",
-      "assetPattern": "^RoamControl\\-0\\.9\\.9\\-Build105\\.ipa$"
+      "repo": "seanhowarthdev/Roam-Control"
     },
     {
-      "repo": "huami1314/Facet",
-      "assetPattern": "^Facet_0\\.4\\.8\\.ipa$"
+      "repo": "huami1314/Facet"
     },
     {
-      "repo": "Mak5er/AirCard-iOS",
-      "assetPattern": "^AirCard\\-iOS\\.ipa$"
+      "repo": "Mak5er/AirCard-iOS"
     },
     {
       "repo": "minh-ton/reynard-browser",
       "assetPattern": "^Reynard\\-Jailbroken\\.ipa$"
     },
     {
-      "repo": "roothide/Dopamine-roothide",
-      "assetPattern": "^Dopamine\\-roothide\\-3\\.0\\.13\\-30\\.ipa$"
+      "repo": "roothide/Dopamine-roothide"
     },
     {
       "repo": "itzzace/ytkace",
-      "assetPattern": "^YTKACE_1\\.3\\.2_YouTube_21\\.51\\.1\\.ipa$"
+      "assetPattern": "^YTKACE_.*\\.ipa$"
     },
     {
-      "repo": "rooootdev/lara",
-      "assetPattern": "^lara\\.ipa$"
+      "repo": "rooootdev/lara"
     },
     {
-      "repo": "mxhm11cr/LinuxRunner",
-      "assetPattern": "^LinuxRunner\\-1\\.1\\.3\\-build915\\.ipa$"
+      "repo": "mxhm11cr/LinuxRunner"
     },
     {
-      "repo": "copymuse/iReloc",
-      "assetPattern": "^iReloc\\-v1\\.1\\.0\\.ipa$"
+      "repo": "copymuse/iReloc"
     },
     {
       "repo": "Apollo-Reborn/Apollo-Reborn",
       "assetPattern": "^Apollo-Reborn-[0-9][0-9.]*\\.ipa$"
     },
     {
-      "repo": "flyngmt/Nookery",
-      "assetPattern": "^Nookery\\-v1\\.0\\.0\\-ios\\-arm64\\.ipa$"
+      "repo": "flyngmt/Nookery"
     },
     {
-      "repo": "LinkPass888/AirBeep",
-      "assetPattern": "^airbeep\\-v3\\.0\\.8\\-unsigned\\.ipa$"
+      "repo": "LinkPass888/AirBeep"
     },
     {
-      "repo": "frs0n/GestaltEdit",
-      "assetPattern": "^GestaltEdit\\-v3\\.0\\.4\\-adhoc\\.ipa$"
+      "repo": "frs0n/GestaltEdit"
     },
     {
       "repo": "suversal/WrapPin",
-      "assetPattern": "^WrapPin\\-Standard\\-1\\.0\\.18\\-build61\\-unsigned\\.ipa$"
+      "assetPattern": "^WrapPin\\-Standard\\-.*\\.ipa$"
     },
     {
-      "repo": "emexlab/Nyxian",
-      "assetPattern": "^Nyxian\\.ipa$"
+      "repo": "emexlab/Nyxian"
     },
     {
-      "repo": "RyanYuuki/AnymeX",
-      "assetPattern": "^AnymeX\\-iOS\\-v3\\.2\\.4\\.ipa$"
+      "repo": "RyanYuuki/AnymeX"
     },
     {
       "repo": "Revealer-team/Terminus",
@@ -193,36 +160,28 @@
     },
     {
       "repo": "soci-art/3uFPSync-iOS",
-      "assetPattern": "^3uFPSync\\-iOS\\-1\\.1\\.0\\-build8\\-unsigned\\.ipa$",
       "prerelease": true
     },
     {
-      "repo": "jailbreakdotparty/Erosion",
-      "assetPattern": "^Erosion_v1\\.0\\.ipa$"
+      "repo": "jailbreakdotparty/Erosion"
     },
     {
-      "repo": "frs0n/placard",
-      "assetPattern": "^placard\\-v2\\.0\\.3\\-unsigned\\.ipa$"
+      "repo": "frs0n/placard"
     },
     {
-      "repo": "wsvn53/scrcpy-mobile",
-      "assetPattern": "^Scrcpy\\-Remote\\-v4\\.6\\.0\\.ipa$"
+      "repo": "wsvn53/scrcpy-mobile"
     },
     {
-      "repo": "playportdev/playport",
-      "assetPattern": "^Playport\\-0\\.5\\.0\\.ipa$"
+      "repo": "playportdev/playport"
     },
     {
-      "repo": "34306/FilzaJailed27",
-      "assetPattern": "^FilzaJailed27\\.ipa$"
+      "repo": "34306/FilzaJailed27"
     },
     {
-      "repo": "ChrisMack32/Locus",
-      "assetPattern": "^Locus\\-1\\.0\\.3\\.ipa$"
+      "repo": "ChrisMack32/Locus"
     },
     {
-      "repo": "chrissotraidis/kartpad",
-      "assetPattern": "^KartPad\\-v0\\.8\\.17\\-ios\\-for\\-padmint\\.ipa$"
+      "repo": "chrissotraidis/kartpad"
     }
   ]
 }

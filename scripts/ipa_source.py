@@ -822,8 +822,24 @@ def now_z():
 
 # ---------------------------------------------------------------- 配置与状态
 
-def key_of(entry):
-    return "repo:" + entry["repo"].lower() if entry.get("repo") else "url:" + entry["url"]
+def key_of(entry, cfg=None):
+    """App 在配置与状态里的唯一键。
+
+    默认是「仓库名」或「直链地址」。同一个仓库要放多个 App 时（合集仓库、镜像仓库），
+    键再加上 tagPattern / assetPattern 区分；只有该仓库在配置里出现多次时才加，
+    这样单个仓库的已有状态键不变，不会触发重新下载。
+    """
+    if not entry.get("repo"):
+        return "url:" + entry["url"]
+    base = "repo:" + entry["repo"].lower()
+    if cfg is None:
+        return base
+    repo = entry["repo"].lower()
+    same = sum(1 for e in (cfg.get("apps") or []) if (e.get("repo") or "").lower() == repo)
+    if same <= 1:
+        return base
+    extra = "|".join(x for x in (entry.get("tagPattern"), entry.get("assetPattern")) if x)
+    return base + "|" + extra if extra else base
 
 
 def identifier_from_url(url):
@@ -1102,7 +1118,7 @@ def render(cfg, state):
         m["iconURL"] = cfg["baseURL"] + "/" + state["sourceIcon"]["file"]
     put(m, "website", src.get("website"))
     put(m, "tintColor", src.get("tintColor"))
-    m["apps"] = [a for a in (render_app(e, cfg, state["apps"].get(key_of(e)) or {}) for e in cfg["apps"]) if a]
+    m["apps"] = [a for a in (render_app(e, cfg, state["apps"].get(key_of(e, cfg)) or {}) for e in cfg["apps"]) if a]
     return m
 
 
@@ -1551,15 +1567,16 @@ def cmd_add(a):
                 raise UserError(f"--{arg.replace('_', '-')} 要写成 26.0 这样的版本号，收到：{value}")
             entry[key] = value
 
-    key = key_of(entry)
-    for i, old in enumerate(cfg["apps"]):
-        if key_of(old) == key:
-            if not a.replace:
-                raise UserError(f"{key} 已经在源里；要改它的设置请加 --replace")
-            merged = dict(old)
-            merged.update(entry)
-            cfg["apps"][i] = merged
-            break
+    # 同仓库多条：tag / asset 完全相同才算「同一条」，否则当作新增一条
+    patterns = (entry.get("tagPattern"), entry.get("assetPattern"))
+    key = key_of(entry, cfg)
+    idx = next((i for i, old in enumerate(cfg["apps"]) if key_of(old, cfg) == key), None)
+    if idx is not None and patterns == (cfg["apps"][idx].get("tagPattern"), cfg["apps"][idx].get("assetPattern")):
+        if not a.replace:
+            raise UserError(f"{key} 已经在源里；要改它的设置请加 --replace")
+        merged = dict(cfg["apps"][idx])
+        merged.update(entry)
+        cfg["apps"][idx] = merged
     else:
         cfg["apps"].append(entry)
     validate_config(cfg)
@@ -1576,13 +1593,13 @@ def cmd_remove(a):
     bundle = (a.bundle_id or "").strip().lower()
     hits = [e for e in cfg["apps"]
             if (target and (e.get("repo", "").lower() == target or e.get("url", "").lower() == target))
-            or (bundle and (state["apps"].get(key_of(e)) or {}).get("bundleIdentifier", "").lower() == bundle)]
+            or (bundle and (state["apps"].get(key_of(e, cfg)) or {}).get("bundleIdentifier", "").lower() == bundle)]
     if not hits:
         raise UserError("没找到要移除的 App")
     if len(hits) > 1:
         raise UserError("匹配到多个 App，请写得更具体一些")
     entry = hits[0]
-    key = key_of(entry)
+    key = key_of(entry, cfg)
     st = state["apps"].pop(key, {})
     cfg["apps"].remove(entry)
 
@@ -1645,12 +1662,12 @@ def cmd_sync(a):
     cfg = load_config(d)
     state = load_state(d)
     check_url(cfg["baseURL"] + "/" + MANIFEST_NAME, require_https=True, what="baseURL")
-    known = {key_of(e) for e in cfg["apps"]}
+    known = {key_of(e, cfg) for e in cfg["apps"]}
     for key in list(state["apps"]):
         if key not in known:
             del state["apps"][key]
     selected = [e for e in cfg["apps"] if not a.app
-                or a.app.lower() in (e.get("repo", "").lower(), e.get("url", "").lower(), key_of(e))]
+                or a.app.lower() in (e.get("repo", "").lower(), e.get("url", "").lower(), key_of(e, cfg))]
     if not selected:
         raise UserError(f"源里没有叫 {a.app} 的 App")
 
@@ -1660,16 +1677,16 @@ def cmd_sync(a):
     failures = []
     try:
         for entry in selected:
-            st = state["apps"].setdefault(key_of(entry), {"assets": {}, "versions": []})
+            st = state["apps"].setdefault(key_of(entry, cfg), {"assets": {}, "versions": []})
             try:
                 if entry.get("repo"):
                     sync_repo_app(entry, st, ctx)
                 else:
                     sync_url_app(entry, st, ctx)
             except (HttpError, SyncError, OSError) as e:
-                failures.append((key_of(entry), str(e)))
+                failures.append((key_of(entry, cfg), str(e)))
             except Exception as e:  # 没预料到的错误：不让一个 App 拖垮整次同步，但一定报告出来
-                failures.append((key_of(entry), f"内部错误 {type(e).__name__}：{e}"))
+                failures.append((key_of(entry, cfg), f"内部错误 {type(e).__name__}：{e}"))
     finally:
         shutil.rmtree(ctx.tmp, ignore_errors=True)
 
