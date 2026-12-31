@@ -802,14 +802,14 @@
     },
     "repo:provenance-emu/provenance": {
       "assets": {
-        "976044354": {
+        "978474448": {
           "bundleIdentifier": "org.provenance-emu.provenance.alpha",
           "version": "3.4.0",
-          "buildVersion": "11885",
+          "buildVersion": "11888",
           "displayName": "Provenance Alpha",
           "minOSVersion": "17.0",
-          "size": 828006391,
-          "sha256": "bc51176fb5f50ec63cdad90a27c0ea5edcb674818954c58118f1be8a48801614",
+          "size": 828131208,
+          "sha256": "7202bd98797b68c753e2585bec46c5db677e639471ffef1dcce25deeb93580c2",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "entitlements": [],
           "privacy": {
@@ -829,10 +829,10 @@
           "iconAsset": "AppIcon",
           "tag": "alpha",
           "assetName": "Provenance-iOS-NoExtensions.ipa",
-          "assetId": "976044354",
-          "updatedAt": "2026-12-31T05:00:01Z",
-          "date": "2026-12-31T05:00:31Z",
-          "notes": "Alpha Build fb96238\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | fb96238 |\n| Built | 2026-12-31 04:58 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\nCommits since last alpha\n\nfb962385d [Agent] fix: prevent duplicate SwiftPM framework identifiers in focused apps (#4220)\n\nMerged PRs\n- #4220: [Agent] fix: prevent duplicate SwiftPM framework identifiers in focused apps\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload feed — or tap\nAdd to AltStore /\nAdd to SideStore on your device to add it directly.\n\nWhich iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| Provenance-iOS-NoExtensions.ipa | 1 | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| Provenance-iOS.ipa | ~9 | Everything included. |\n\nA free Apple ID can register only 10 App IDs per 7 days, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. The sideload feed serves\nthe NoExtensions build for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\nEmbedded cores (per-IPA sizes)\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\nProvenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| App | Provenance-iOS.app |\n| Uncompressed size | 1.9 GB |\n| Native cores | 20 |\n| libretro cores | 114 |\n| Support frameworks | 96 (107.9 MB) |\n\nNative cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 234.4 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\nlibretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.6 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf | 138.6 KB |\n| freeintv | 693.4 KB |\n| fuse | 1.5 MB |\n| gambatte | 3.8 MB |\n| gearcoleco | 866.7 KB |\n| genesis.plus.gx | 8.6 MB |\n| genesis.plus.gx.wide | 7.9 MB |\n| geolith | 1.1 MB |\n| gme | 713.5 KB |\n| gpsp | 565.7 KB |\n| handy | 763.2 KB |\n| hatari | 3.0 MB |\n| m2000 | 207.3 KB |\n| mame | 363.3 MB |\n| mame2000 | 11.3 MB |\n| mame2003 | 29.0 MB |\n| mame2003.plus | 35.5 MB |\n| mame2010 | 48.0 MB |\n| mednafen.gba | 525.6 KB |\n| mednafen.lynx | 192.8 KB |\n| mednafen.ngp | 298.9 KB |\n| mednafen.pce.fast | 3.7 MB |\n| mednafen.pce | 4.7 MB |\n| mednafen.pcfx | 1.7 MB |\n| mednafen.psx.hw | 7.3 MB |\n| mednafen.psx | 5.3 MB |\n| mednafen.saturn | 9.7 MB |\n| mednafen.snes | 3.1 MB |\n| mednafen.supergrafx | 3.1 MB |\n| mednafen.vb | 199.6 KB |\n| mednafen.wswan | 1.0 MB |\n| melonds | 6.0 MB |\n| melondsds | 4.7 MB |\n| mesen-s | 2.9 MB |\n| mesen | 3.2 MB |\n| mgba | 2.7 MB |\n| minivmac | 654.0 KB |\n| mrboom | 8.5 MB |\n| mu | 660.9 KB |\n| mupen64plus.next | 6.5 MB |\n| neocd | 1.3 MB |\n| nestopia | 5.8 MB |\n| noods | 928.5 KB |\n| np2kai | 2.6 MB |\n| numero | 767.9 KB |\n| o2em | 386.4 KB |\n| opera | 638.5 KB |\n| parallel.n64 | 2.5 MB |\n| pcsx.rearmed | 1.4 MB |\n| pcsx2 | 10.2 MB |\n| play | 4.0 MB |\n| pokemini | 381.2 KB |\n| potator | 90.7 KB |\n| ppsspp | 15.7 MB |\n| prboom | 3.7 MB |\n| prosystem | 239.9 KB |\n| puae | 17.9 MB |\n| puae2021 | 8.1 MB |\n| quicknes | 1.4 MB |\n| race | 375.2 KB |\n| same.cdi | 14.6 MB |\n| sameboy | 349.2 KB |\n| sameduck | 148.2 KB |\n| scummvm | 147.8 MB |\n| smsplus | 235.1 KB |\n| snes9x | 2.9 MB |\n| snes9x2002 | 783.8 KB |\n| snes9x2005 | 700.8 KB |\n| snes9x2005.plus | 643.0 KB |\n| snes9x2010 | 2.6 MB |\n| stella | 3.1 MB |\n| stella2014 | 1.4 MB |\n| stella2023 | 2.9 MB |\n| theodore | 2.2 MB |\n| tyrquake | 942.6 KB |\n| vba.next | 706.9 KB |\n| vbam | 1.2 MB |\n| vecx | 173.1 KB |\n| vice.x128 | 3.4 MB |\n| vice.x64 | 3.2 MB |\n| vice.x64sc | 3.2 MB |\n| vice.xpet | 2.6 MB |\n| vice.xplus4 | 2.7 MB |\n| vice.xvic | 2.6 MB |\n| virtualjaguar | 2.3 MB |\n| x1 | 436.9 KB |\n| xrick | 435.0 KB |\n| yabause | 1.8 MB |\n\nProvenance-iOS.ipa\n\n| | |\n|---|---|\n| App | Provenance-iOS.app |\n| Uncompressed size | 2.5 GB |\n| Native cores | 20 |\n| libretro cores | 114 |\n| Support frameworks | 96 (107.9 MB) |\n\nNative cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/Fr…",
+          "assetId": "978474448",
+          "updatedAt": "2026-12-31T14:25:23Z",
+          "date": "2026-12-31T14:25:36Z",
+          "notes": "Alpha Build 890da73\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 890da73 |\n| Built | 2026-12-31 14:24 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\nCommits since last alpha\n\n890da7365 fix: keep paused Phosphor Persistence previews visible on tvOS (#4224)\n\nMerged PRs\n- #4224: fix: keep paused Phosphor Persistence previews visible on tvOS\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload feed — or tap\nAdd to AltStore /\nAdd to SideStore on your device to add it directly.\n\nWhich iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| Provenance-iOS-NoExtensions.ipa | 1 | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| Provenance-iOS.ipa | ~9 | Everything included. |\n\nA free Apple ID can register only 10 App IDs per 7 days, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. The sideload feed serves\nthe NoExtensions build for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\nEmbedded cores (per-IPA sizes)\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\nProvenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| App | Provenance-iOS.app |\n| Uncompressed size | 1.9 GB |\n| Native cores | 20 |\n| libretro cores | 114 |\n| Support frameworks | 96 (107.9 MB) |\n\nNative cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n| Stella | 3.8 MB | 2600 | 8.0_pre |\n| TGBDual | 234.4 KB | gb, gbc | v0.8.3 |\n| VisualBoyAdvance | 1.1 MB | gba | 2.2.3 |\n| EmuThreeds | 26.9 MB | 3ds | 1.0.6 |\n| Mupen64Plus | 2.3 MB | n64 | 2.5 |\n\nlibretro cores\n\n| Core | Size |\n|---|---:|\n| 2048 | 115.7 KB |\n| 81 | 394.9 KB |\n| a5200 | 300.8 KB |\n| armsx2 | 37.0 MB |\n| atari800 | 955.6 KB |\n| bluemsx | 1.4 MB |\n| bsnes.hd.beta | 3.1 MB |\n| bsnes | 5.9 MB |\n| bsnes.mercury.accuracy | 1.8 MB |\n| bsnes.mercury.balanced | 1.8 MB |\n| bsnes.mercury.performance | 1.8 MB |\n| cemu | 25.2 MB |\n| desmume | 3.3 MB |\n| dolphin | 14.6 MB |\n| dosbox.pure | 2.3 MB |\n| ecwolf | 2.0 MB |\n| fbalpha2012.cps1 | 2.7 MB |\n| fbalpha2012.cps2 | 2.5 MB |\n| fbalpha2012.cps3 | 399.5 KB |\n| fbalpha2012 | 18.0 MB |\n| fbalpha2012.neogeo | 2.0 MB |\n| fbneo | 62.7 MB |\n| fceumm | 4.1 MB |\n| flycast-jitless | 17.6 MB |\n| flycast | 18.5 MB |\n| fmsx | 289.3 KB |\n| freechaf | 138.6 KB |\n| freeintv | 693.4 KB |\n| fuse | 1.5 MB |\n| gambatte | 3.8 MB |\n| gearcoleco | 866.7 KB |\n| genesis.plus.gx | 8.6 MB |\n| genesis.plus.gx.wide | 7.9 MB |\n| geolith | 1.1 MB |\n| gme | 713.5 KB |\n| gpsp | 565.7 KB |\n| handy | 763.2 KB |\n| hatari | 3.0 MB |\n| m2000 | 207.3 KB |\n| mame | 363.3 MB |\n| mame2000 | 11.3 MB |\n| mame2003 | 29.0 MB |\n| mame2003.plus | 35.5 MB |\n| mame2010 | 48.0 MB |\n| mednafen.gba | 525.6 KB |\n| mednafen.lynx | 192.8 KB |\n| mednafen.ngp | 298.9 KB |\n| mednafen.pce.fast | 3.7 MB |\n| mednafen.pce | 4.7 MB |\n| mednafen.pcfx | 1.7 MB |\n| mednafen.psx.hw | 7.3 MB |\n| mednafen.psx | 5.3 MB |\n| mednafen.saturn | 9.7 MB |\n| mednafen.snes | 3.1 MB |\n| mednafen.supergrafx | 3.1 MB |\n| mednafen.vb | 199.6 KB |\n| mednafen.wswan | 1.0 MB |\n| melonds | 6.0 MB |\n| melondsds | 4.7 MB |\n| mesen-s | 2.9 MB |\n| mesen | 3.2 MB |\n| mgba | 2.7 MB |\n| minivmac | 654.0 KB |\n| mrboom | 8.5 MB |\n| mu | 660.9 KB |\n| mupen64plus.next | 6.5 MB |\n| neocd | 1.3 MB |\n| nestopia | 5.8 MB |\n| noods | 928.5 KB |\n| np2kai | 2.6 MB |\n| numero | 767.9 KB |\n| o2em | 386.4 KB |\n| opera | 638.5 KB |\n| parallel.n64 | 2.5 MB |\n| pcsx.rearmed | 1.4 MB |\n| pcsx2 | 10.2 MB |\n| play | 4.0 MB |\n| pokemini | 381.2 KB |\n| potator | 90.7 KB |\n| ppsspp | 15.7 MB |\n| prboom | 3.7 MB |\n| prosystem | 239.9 KB |\n| puae | 17.9 MB |\n| puae2021 | 8.1 MB |\n| quicknes | 1.4 MB |\n| race | 375.2 KB |\n| same.cdi | 14.6 MB |\n| sameboy | 349.2 KB |\n| sameduck | 148.2 KB |\n| scummvm | 147.8 MB |\n| smsplus | 235.1 KB |\n| snes9x | 2.9 MB |\n| snes9x2002 | 783.8 KB |\n| snes9x2005 | 700.8 KB |\n| snes9x2005.plus | 643.0 KB |\n| snes9x2010 | 2.6 MB |\n| stella | 3.1 MB |\n| stella2014 | 1.4 MB |\n| stella2023 | 2.9 MB |\n| theodore | 2.2 MB |\n| tyrquake | 942.6 KB |\n| vba.next | 706.9 KB |\n| vbam | 1.2 MB |\n| vecx | 173.1 KB |\n| vice.x128 | 3.4 MB |\n| vice.x64 | 3.2 MB |\n| vice.x64sc | 3.2 MB |\n| vice.xpet | 2.6 MB |\n| vice.xplus4 | 2.7 MB |\n| vice.xvic | 2.6 MB |\n| virtualjaguar | 2.3 MB |\n| x1 | 436.9 KB |\n| xrick | 435.0 KB |\n| yabause | 1.8 MB |\n\nProvenance-iOS.ipa\n\n| | |\n|---|---|\n| App | Provenance-iOS.app |\n| Uncompressed size | 2.5 GB |\n| Native cores | 20 |\n| libretro cores | 114 |\n| Support frameworks | 96 (107.9 MB) |\n\nNative cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |…",
           "releaseURL": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
         }
       },
@@ -846,7 +846,7 @@
         "license": "NOASSERTION"
       },
       "order": [
-        "976044354"
+        "978474448"
       ],
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
       "displayName": "Provenance Alpha",
@@ -885,27 +885,27 @@
     },
     "repo:nuviomedia/nuviomobile": {
       "assets": {
-        "963356014": {
+        "977417099": {
           "bundleIdentifier": "com.nuvio.media",
-          "version": "1.1.0-beta.13",
-          "buildVersion": "171",
+          "version": "1.1.0",
+          "buildVersion": "172",
           "displayName": "Nuvio",
           "minOSVersion": "16.1",
-          "size": 93870710,
-          "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
+          "size": 93876117,
+          "sha256": "b35154a1a771198f44cd2078173dabfb9595f086626e07dc25ea738958344e5f",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
           },
           "iconAsset": "AppIcon",
-          "tag": "1.1.0-beta.13",
-          "assetName": "nuvio-1.1.0-beta.13-full-release.ipa",
-          "assetId": "963356014",
-          "updatedAt": "2026-12-29T06:44:59Z",
-          "date": "2026-12-29T07:20:15Z",
-          "notes": "> [!IMPORTANT]\n> Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues. If you prefer a reliable experience, we recommend staying on the Stable channel.\n\n- e8dc38deb match detail action icons @tapframe  \n- Update Spanish mobile translations (#3238) @IberianSoldierPC  \n- i18n(pt-BR): consolidated pt-BR catalog from the fork (#3240) @jhojhocraazy  \n- i18n: add French strings for Usenet filters and partial sync status (#3210) @SK-Gits  \n- Fix #3199: Keep the subtitle when switching to other decoders (#3207) @DAnaeto  \n- Fix #3198: Apply an audio track picked while the video loads (#3206) @DAnaeto  \n- Fix #3197: Select an add-on ASS subtitle despite a preferred language (#3205) @DAnaeto  \n- Fix #3196: Restore the right one of several matching audio tracks (#3204) @DAnaeto  \n- Fix #3195: Keep the position when an ASS subtitle rebuilds the player (#3203) @DAnaeto  \n- i18n(vi): update usenet strings and autosync toast (#3200) @blueocean2308",
-          "releaseURL": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.13"
+          "tag": "1.1.0",
+          "assetName": "nuvio-1.1.0-full-release.ipa",
+          "assetId": "977417099",
+          "updatedAt": "2026-12-31T10:32:17Z",
+          "date": "2026-12-31T11:31:20Z",
+          "notes": "Nuvio 1.1.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\n> [!NOTE]\n> On Android, choose Stable in Settings → About → Update channel for fewer updates and a more stable build. Choose Beta for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on Beta until you switch.\n>\n> On iOS, choose the stable or beta source in AltStore or SideStore.\n\nWhat's new\n\nEpisode calendar\n- See when new episodes air for shows you watch or have in your library. Switch between Agenda and Month views, with layouts for tablets and phones in landscape (@tapframe)\n- Calendar marks season premieres and hides shows marked On Hold or Dropped (@skoruppa)\n- Episode release alerts now follow the schedule in Calendar (@tapframe)\n- Continue Watching can show premieres of new series in your library, with shorter air dates on poster cards (@skoruppa, @Alr67)\n\nLibrary and tracking\n- Organize your Nuvio library by Watching, Plan to Watch, On Hold, Completed, or Dropped. Statuses update as you watch and sync across devices (@tapframe)\n- Filter by genre, year, and watched status. The library remembers the last list and content type you chose for each profile (@skoruppa)\n- Manage lists from the poster menu and see which titles you've saved with the optional In library badge (@tapframe, @skoruppa)\n- Track rewatches with Simkl PRO or VIP and pick up a rewatch from Continue Watching (@Judzim, @skoruppa)\n- Set the watched threshold for Simkl and MDBList. End credits markers take priority when available (@Judzim, @skoruppa)\n- Trakt now keeps a local copy of each profile's library, refreshes only changed lists, and has a Sync now button (@skoruppa)\n- Support for Stremio tracking add-ons, with a prompt before sharing your playback and library activity (@skoruppa)\n\nDownloads\n- Redesigned Downloads with transfer speeds, watched episode counts, and controls to pause or resume all downloads (@tapframe)\n- Download torrent streams for offline playback. Files from the same torrent queue up and download one at a time (@skoruppa)\n- Long-press a media server stream and choose Download file to save the original file from your server (@skoruppa)\n- Fixed retries on iOS and stopped incomplete downloads from showing as finished (@DAnaeto)\n\nPlex and Silo\n- Connect Plex Media Server or Silo to browse, search, and play your library on Android and iOS (@ysosrs123)\n- Choose a Plex Home user or Silo profile, resume playback, and sync watched status with your server (@ysosrs123)\n- Signing in to Jellyfin or Emby on one profile no longer signs you out of another (@skoruppa)\n\nBuilt-in Usenet\n- Add your own NNTP providers and Newznab indexers under Settings → Integrations → Usenet (@kernexshadow)\n- Choose how each indexer searches and labels results. Filter and sort by quality, size, and language (@kernexshadow)\n- Automatic Usenet fallback can try another release and keep your place if a stream fails (@kernexshadow)\n- Test providers and tune connection counts on Android (@kernexshadow)\n\nPlayer\n- Turn on Are you still watching? to pause after two to six auto-played episodes (@kvnshroom)\n- With Prefer Binge Group on, auto-play checks the current add-on first for the next episode. Source fallback now works between episodes too (@skoruppa)\n- Night Mode in ExoPlayer on Android makes dialogue and quiet sounds easier to hear at low volume (@kernexshadow)\n- Remember your player brightness between sessions. On iOS, Picture in Picture restores the screen's original brightness (@tapframe, @WhiteGiso)\n- Memory-only cache for torrent streaming (@skoruppa)\n- Play ClearKey streams from add-ons on Android and iOS (@WhiteGiso)\n- Better detection of opening and ending chapters. Next episode sources start loading before you skip to a post-credits scene (@skoruppa)\n- If a stream cuts out halfway through an episode, the player saves your place and leaves the episode unwatched (@kernexshadow, @DAnaeto)\n\nSubtitles\n- Turn on Sync subtitles to audio to line up add-on subtitles with dialogue when AutoSync can't use an embedded track (@DavidVamaiotu, @skoruppa)\n- Faster AutoSync with better timing across different cuts, recaps, and inserted scenes (@DavidVamaiotu, @tapframe)\n- With AutoSync on, long-press the selected add-on subtitle to see timing adjustments, change the sync source, or turn sync off for that track (@skoruppa)\n- Long-press the subtitles button to turn subtitles off or back on (@skoruppa)\n- Adjust outline width, set a separate style for ASS/SSA subtitles, and use font sizes up to 60 sp on Android (@skoruppa, @Laskco, @Joe00011)\n- Fixed missing or duplicate ASS subtitles (@kernexshadow, @DAnaeto)\n- The player can select your preferred subtitle even when the add-on responds after playback starts (@DavidVamaiotu, @sergihrs, @skoruppa)\n\nHome, details, and streams\n- New launch animation that matches your app icon, plus a Gold icon for supporters (@tapframe, @skoruppa)\n- Drag to reorder add-ons and let Home catalogs follow your add-on order (@skoruppa)\n- When you open Details from Next Up, the episode you tapped is already selected (@DAnaeto)\n- Play trailers from direct add-on links and read descriptions on trailer cards (@skoruppa)\n- Reorder external rating providers and see episode ratings in the order your add-on uses (@halibiram, @skoruppa)\n- Use stream formatting templates for built-in Usenet and media server results (@kernexshadow)\n\nPerformance and fixes\n- Stream results appear before the app finishes matching badges (@kernexshadow)\n- Fixed resume positions for Simkl and MDBList movies when the stream length differs from the listed runtime (@kernexshadow)\n- Switching decoders keeps your selected subtitle. Loading ASS subtitles preserves your audio track and playback position (@DAnaeto)\n- Fixed live DASH streams jumping back on iOS and a crash when switching episodes or leaving the player (@WhiteGiso, @Larson-Logan)\n- Fixed landscape content overlapping the Dynamic I…",
+          "releaseURL": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0"
         }
       },
       "versions": [],
@@ -918,7 +918,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "963356014"
+        "977417099"
       ],
       "bundleIdentifier": "com.nuvio.media",
       "displayName": "Nuvio",
@@ -1922,27 +1922,27 @@
     },
     "repo:huami1314/facet": {
       "assets": {
-        "975612130": {
+        "976850678": {
           "bundleIdentifier": "com.huami.facet",
-          "version": "0.4.9",
-          "buildVersion": "10",
+          "version": "0.4.12",
+          "buildVersion": "13",
           "displayName": "Facet",
           "minOSVersion": "16.0",
-          "size": 4244297,
-          "sha256": "21efd5f5faff677c9e3d1ba31b1dda2123b5348b7e2d891ce482cde9b1b77dcd",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "size": 4251661,
+          "sha256": "01daf3bec071e8684c18cc034660e96981f3e47d2a205b8522a9e3040d96c39a",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
           "entitlements": [],
           "privacy": {
             "NSPhotoLibraryUsageDescription": "Choose an image to use as a custom icon or Wallet card artwork."
           },
           "iconAsset": "AppIcon",
-          "tag": "v0.4.9",
-          "assetName": "Facet_0.4.9.ipa",
-          "assetId": "975612130",
-          "updatedAt": "2026-12-31T03:08:19Z",
-          "date": "2026-12-31T03:08:20Z",
-          "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。",
-          "releaseURL": "https://github.com/huami1314/Facet/releases/tag/v0.4.9"
+          "tag": "v0.4.12",
+          "assetName": "Facet_0.4.12.ipa",
+          "assetId": "976850678",
+          "updatedAt": "2026-12-31T08:22:31Z",
+          "date": "2026-12-31T08:22:32Z",
+          "notes": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\nAdded\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n新增\n\n- 新增中文标点间距调整。",
+          "releaseURL": "https://github.com/huami1314/Facet/releases/tag/v0.4.12"
         }
       },
       "versions": [],
@@ -1955,7 +1955,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "975612130"
+        "976850678"
       ],
       "bundleIdentifier": "com.huami.facet",
       "displayName": "Facet",
@@ -4004,27 +4004,27 @@
     },
     "repo:kuscholar/ideck": {
       "assets": {
-        "947690558": {
-          "bundleIdentifier": "com.kuschqin.madeira.steamui",
-          "version": "0.1.3",
-          "buildVersion": "793",
+        "976284822": {
+          "bundleIdentifier": "com.kuscholar.ideck.native",
+          "version": "0.2.0",
+          "buildVersion": "810",
           "displayName": "iDeck",
-          "minOSVersion": "26.0",
-          "size": 173289418,
-          "sha256": "50547094c1651f83c237225eaba35c21db481f500255b4ffe6d6765b9de674ea",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
+          "minOSVersion": "27.0",
+          "size": 61517171,
+          "sha256": "8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
           "entitlements": [],
           "privacy": {
-            "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer."
+            "NSLocalNetworkUsageDescription": "iDeck pairs with this iPhone and connects to its local developer service. Steam also uses the local network."
           },
-          "iconAsset": "AppIcon",
-          "tag": "v0.1.3-alpha.8",
-          "assetName": "iDeck-0.1.3-alpha.8-build793.ipa",
-          "assetId": "947690558",
-          "updatedAt": "2026-12-26T17:24:56Z",
-          "date": "2026-12-26T17:25:18Z",
-          "notes": "Experimental prerelease · Build 793 · Device results · Upgrade steps\n\nSecurity notice. Antivirus alerts reported for earlier builds remain unresolved. This package retains the same i386 runtime files as Alpha 7. No independent security clearance or new scan is claimed. The Steam setup uses an older client and CEF with limited isolation and updates. Do not bypass security warnings. If in doubt, defer installation and sign-in.\n\n- Improved JIT memory placement when part of the game image range is occupied. The affected layout was replayed on the host.\n- Reclaim more thread buffers and guarded stacks after a verified clean exit to reduce failures on repeated launches.\n- A separate test installation on one iPhone 15 Pro Max running iOS 27 reached the Crab Game 3D menu and returned to Steam automatically five times in one session. The public IPA was checked separately at package level. Extended idle, multiplayer, other games and save restoration remain unverified.\n\nUpdating from Alpha 7. Back up saves and check Steam Cloud first. Verify the Build 793 IPA against SHA256SUMS before signing. Update in place with the same signing account and bundle ID. Keep Memory+ and the JIT extension. Keep an existing working Steam64 setup and enable JIT again after reopening. Cancel cross-device conflicts and check both copies before continuing.\n\n中文\n\n安全提示　历史版本的杀毒软件告警仍在调查。此包沿用 Alpha 7 的 i386 运行库，尚无新的扫描结果或独立安全结论。旧版 Steam 客户端和 CEF 的隔离与更新能力有限。请勿绕过安全警告，有疑虑时暂缓安装和登录。\n\n- 改进部分地址窗口被占用时的 JIT 内存分配，相关布局已通过主机回放。\n- 确认游戏正常退出并完成线程清理后，回收更多缓冲区和带保护页的栈，降低连续启动失败的概率。\n- 在一台 iOS 27 的 iPhone 15 Pro Max 上，独立测试安装连续五次进入 Crab Game 3D 主菜单，退出后均自动返回 Steam。公开 IPA 做了单独的包级校验。长时间待机、联机、其他游戏和存档恢复尚未验证。\n\n从 Alpha 7 升级　先备份存档并确认 Steam 云同步完成，签名前用 SHA256SUMS 核对 793 安装包。沿用原签名账号和 Bundle ID 覆盖安装，保留 Memory+ 和 JIT 扩展。无需卸载或重装正常工作的 Steam64。重开应用后重新启用 JIT。遇到跨设备冲突先取消并核对两端进度。",
-          "releaseURL": "https://github.com/kuscholar/iDeck/releases/tag/v0.1.3-alpha.8"
+          "iconAsset": "",
+          "tag": "v0.2.0-beta.1",
+          "assetName": "iDeck-0.2.0-build810.ipa",
+          "assetId": "976284822",
+          "updatedAt": "2026-12-31T06:01:16Z",
+          "date": "2026-12-31T06:01:52Z",
+          "notes": "Download the Build 810 IPA · Checksums · Source guide · Credits\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nKeep your Alpha 8 installation and back up your saves. Logins and saves do not transfer automatically. If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is 8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e.\n\nInstallation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled.\n\nIn Setup, choose Install Steam. Connect LocalDevVPN, tap Pair in iDeck and allow local network access. Open Settings → Privacy & Security → Developer Mode and choose Pair with DroidDeck. The name comes from the pairing helper. If it does not appear after you first allow local network access, return to iDeck and tap Pair in iDeck again. Return to iDeck to enable JIT and launch Steam Big Picture.\n\nBuild 810 received a positive hands-on report after an in-place upgrade. A clean install and five consecutive game sessions have not been verified for this build.\n\nCredits and licenses\n\nThanks to Kurt Himebauch and the DroidDeck-iOS contributors for the host, pairing, client integration, controller transport and Windows runtime. Thanks also to Madeira and the Wine, FEX, DXMT, Mesa and Proton contributors. iDeck is independently maintained. Component notices are available under Runtime diagnostics → Credits and licenses.\n\nThe included Windows runtime uses Proton’s Steam helper and compatibility bridge. The Proton notices include Valve’s BSD terms and the Steamworks SDK agreement from the lsteamclient directory. Each component retains its own terms. Steam is downloaded directly from Valve. iDeck is independent of Valve and Apple.\n\nSources and notices\n\nStart with the source guide for pinned upstream revisions and separately obtained inputs. Use the archives below alongside the tagged app source.\n\n| Attachment | Contents |\n| --- | --- |\n| iDeck-0.2.0-build810-native-sources.tar.gz | iDeck application sources, host, helper extension, upstream source, display and controller support, build, packaging and local signing instructions |\n| iDeck-0.2.0-build810-runtime-source.tar | The selected runtime source trees, patches, lock records, setup and restoration scripts |\n| iDeck-0.2.0-build810-wine-recipes.tar.gz | Build 810 Wine configuration, library modifications, re-linking, state table generation and local packaging |\n| iDeck-0.2.0-build810-components.tar.gz | Per-file source mapping, baseline target selection, Mesa patches, CA source and notices |\n| iDeck-0.2.0-build810-upstream-inputs.tsv | Revision-specific links and destinations for separately obtained build inputs |\n| iDeck-0.2.0-build810-licenses.tar.gz | Offline copy of the application notices, source record and third-party licenses |\n| iDeck-0.2.0-build810.inventory.json | IPA file inventory and hashes |\n| iDeck-0.2.0-build810.comparison.json | Executable and runtime hashes compared with the device build |\n\nThe pinned upstream source is DroidDeck-iOS 59ea9b4. The individual component terms apply. SDKs and developer credentials must be supplied separately. The Build 810 Wine recipes were prepared by static review and have not been run end to end.",
+          "releaseURL": "https://github.com/kuscholar/iDeck/releases/tag/v0.2.0-beta.1"
         }
       },
       "versions": [],
@@ -4037,9 +4037,9 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "947690558"
+        "976284822"
       ],
-      "bundleIdentifier": "com.kuschqin.madeira.steamui",
+      "bundleIdentifier": "com.kuscholar.ideck.native",
       "displayName": "iDeck",
       "entitlements": [
         "com.apple.developer.kernel.increased-memory-limit",
@@ -4048,7 +4048,7 @@
       ],
       "entitlementsSource": "repo:app/Madeira/Madeira.entitlements",
       "privacy": {
-        "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer."
+        "NSLocalNetworkUsageDescription": "iDeck pairs with this iPhone and connects to its local developer service. Steam also uses the local network."
       },
       "repoEntitlements": [
         "com.apple.developer.kernel.increased-memory-limit",
@@ -4058,12 +4058,13 @@
       "repoEntitlementsFile": "app/Madeira/Madeira.entitlements",
       "icon": {
         "origin": "repo:app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-        "file": "icons/com.kuschqin.madeira.steamui.png",
+        "file": "icons/com.kuscholar.ideck.native.png",
         "size": [
           1024,
           1024
         ]
-      }
+      },
+      "ipaIconB64": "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"
     },
     "repo:oneamendez/crate-ios": {
       "assets": {
@@ -4248,15 +4249,15 @@
     },
     "repo:pxx917144686/app": {
       "assets": {
-        "971465061": {
+        "976957586": {
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.3.8",
+          "version": "3.3.9",
           "buildVersion": "1",
           "displayName": "APP",
           "minOSVersion": "17.0",
-          "size": 69218408,
-          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
+          "size": 69427040,
+          "sha256": "04f3e2afcebc9c96fad7a964eb64c974d2a37cebc36aa02f488744846737f12b",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
           "entitlements": [],
           "privacy": {
             "NSCameraUsageDescription": "需要访问相机以扫描二维码下载应用。",
@@ -4264,13 +4265,13 @@
             "NSLocalNetworkUsageDescription": "需要访问本地网络以启动临时服务器，用于安装下载的应用程序。"
           },
           "iconAsset": "AppIcon",
-          "tag": "3.3.8",
-          "assetName": "APP_3.3.8.ipa",
-          "assetId": "971465061",
-          "updatedAt": "2026-12-30T12:08:14Z",
-          "date": "2026-12-30T12:09:07Z",
-          "notes": "js\n\n1.修改：修改已知问题",
-          "releaseURL": "https://github.com/pxx917144686/APP/releases/tag/3.3.8"
+          "tag": "3.3.9",
+          "assetName": "APP_3.3.9.ipa",
+          "assetId": "976957586",
+          "updatedAt": "2026-12-31T08:48:23Z",
+          "date": "2026-12-31T08:32:46Z",
+          "notes": "js\n\n1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件",
+          "releaseURL": "https://github.com/pxx917144686/APP/releases/tag/3.3.9"
         }
       },
       "versions": [],
@@ -4283,7 +4284,7 @@
         "license": ""
       },
       "order": [
-        "971465061"
+        "976957586"
       ],
       "bundleIdentifier": "com.pxx917144686.App",
       "displayName": "APP",
@@ -4726,27 +4727,27 @@
     },
     "repo:34306/jinsb": {
       "assets": {
-        "975620787": {
+        "978204901": {
           "bundleIdentifier": "com.34306.jinsb",
-          "version": "1.0.14",
+          "version": "2.2",
           "buildVersion": "1",
           "displayName": "jinsb",
           "minOSVersion": "26.5",
-          "size": 2936892,
-          "sha256": "627118116672b6e4f80bde21e882b469266c4fbcba0e3d6d62977e99c7bd6288",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
+          "size": 3708668,
+          "sha256": "476134c6130714fc809fb41410624ae48f7eb98613f17fa9e6eef956a57a2718",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "Reads a source of tweaks from a computer on your network."
           },
           "iconAsset": "AppIcon",
-          "tag": "1.0.14",
+          "tag": "2.2",
           "assetName": "jinsb.ipa",
-          "assetId": "975620787",
-          "updatedAt": "2026-12-31T03:10:44Z",
-          "date": "2026-12-31T03:10:45Z",
-          "notes": "- SpringBoard no longer freezes and restarts when jinsb is closed or killed while a tweak is running\n- the injection holds a kernel lock for a shorter time: a phone could freeze and reboot in that moment. This makes it less likely, it does not rule it out\n\nTested on iPhone Duo (27.1): injection, and killing jinsb inside a running hook (SpringBoard went on, the next injection worked).\nNot tested: other devices and iOS versions.",
-          "releaseURL": "https://github.com/34306/jinsb/releases/tag/1.0.14"
+          "assetId": "978204901",
+          "updatedAt": "2026-12-31T13:26:22Z",
+          "date": "2026-12-31T13:26:23Z",
+          "notes": "- Fixed: injection failed with \"no process layout for this kernel\" after iOS had emptied the app's caches. The kernelcache is now downloaded again.\n- New: \"Inject\" action for the Shortcuts app, it starts the tweaks without opening jinsb.\n- New: inject on launch and return to the Home Screen (gear on the Log tab, both off by default). Thanks to @Jond-ie.\n- Atria: switches for the welcome text and the weather icon.\n\nTested on an iPhone Duo: injection with emptied caches, injection in the background, inject on launch, the welcome text switch. Not tested: the action from inside the Shortcuts app, other devices.\n\nUnsigned, sign it with your own tool.",
+          "releaseURL": "https://github.com/34306/jinsb/releases/tag/2.2"
         }
       },
       "versions": [],
@@ -4759,7 +4760,7 @@
         "license": ""
       },
       "order": [
-        "975620787"
+        "978204901"
       ],
       "bundleIdentifier": "com.34306.jinsb",
       "displayName": "jinsb",
@@ -5601,25 +5602,25 @@
     },
     "repo:llcoolt/paper-cut": {
       "assets": {
-        "941967924": {
+        "978464468": {
           "bundleIdentifier": "io.github.ttyd-port.eu",
-          "version": "0.7.1",
+          "version": "0.7.2",
           "buildVersion": "10",
           "displayName": "Paper Cut (EU)",
           "minOSVersion": "14.0",
-          "size": 184399,
-          "sha256": "8cc531b581ececf24b09d204fbf9393a84620322a477e51da106b63fdd4176b3",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-eu-ios-unsigned.ipa",
+          "size": 184426,
+          "sha256": "9c727f1151b4f41970d3013229dc3bb21cec92be2f700a3356a68be429382447",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.2/papercut-0.7.2-eu-ios-unsigned.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "",
-          "tag": "v0.7.1",
-          "assetName": "papercut-0.7.1-eu-ios-unsigned.ipa",
-          "assetId": "941967924",
-          "updatedAt": "2026-12-25T17:56:06Z",
-          "date": "2026-12-25T22:32:33Z",
-          "notes": "Paper Cut 0.7.1, a holiday fix release with plenty of treats:\n\nHighlights\n\n- Day and night: outdoor places get sunsets and starry skies, by your clock or on a cycle.\n- Legend, a new difficulty above Expert, for anyone who wants the hardest TTYD yet.\n- Online: play again with friends without a code, less delay, and each other's battle menus.\n- New in the Wardrobe: Gold for a complete Journal, Ice Mario, Ice Luigi and Peach's ponytail. (#146)\n- Luigi, Peach and Bowser can play in Super Paper Mario's own poses, from your own copy. Off by default.\n- Star Finder, Dazzle's new badge, chimes near the Star Pieces and Shine Sprites you've missed.\n- The randomizer can hide more badges, partners and Crystal Stars, and open-world dead ends are fixed. (#151)\n- The remake's rooms, from your own copy, get its cameras, paper shadows and footprints.\n- The Partner wheel opens on L, as in the remake.\n- Music packs, and HD texture packs for your linked games.\n- Battles and high refresh rates run smoother. (#138)\n- No more crashes at choices, and iPhone plays EU and JP discs. (#137, #139, #141)\n\n12 reported issues closed. Thank you for playing and reporting, and to a2937 (Ice Mario, Ice Luigi) and nesdeq (even frame pacing) for their pull requests. Happy Holidays!\n\nDownloads\n\nWhich file?\n- Windows PC: papercut-0.7.1-windows-x64.zip (unzip, run Paper Cut.exe).\n- Steam Deck and Linux: the .AppImage.\n- Mac: papercut-0.7.1-macos-universal.zip.\n- Android and iPhone: papercut-0.7.1-android-arm64.apk or papercut-0.7.1-ios-unsigned.ipa; one app plays every region.\n- Everything else below is for other devices; if you're unsure, it isn't the one you need.\n\n| Platform | File |\n| --- | --- |\n| Windows (x64) | papercut-0.7.1-windows-x64.zip |\n| Windows (ARM64) | papercut-0.7.1-windows-arm64.zip |\n| macOS (Apple silicon and Intel) | papercut-0.7.1-macos-universal.zip |\n| Linux (x86-64) | papercut-0.7.1-linux-x64.zip, papercut-0.7.1-linux-x64.tar.xz, Paper_Cut-0.7.1-x86_64.AppImage or papercut-0.7.1-linux-x64.flatpak (Ubuntu 22.04, SteamOS and newer) |\n| Linux (ARM64) | papercut-0.7.1-linux-arm64.zip, papercut-0.7.1-linux-arm64.tar.xz, Paper_Cut-0.7.1-aarch64.AppImage or papercut-0.7.1-linux-arm64.flatpak |\n| Linux handhelds (ARM64) | papercut-0.7.1-portmaster.zip (PortMaster; experimental) |\n| iPhone and iPad | papercut-0.7.1-ios-unsigned.ipa (AltStore, SideStore or Sideloadly) |\n| Android (arm64) | papercut-0.7.1-android-arm64.apk |\n\nEvery download plays all three releases (US, JP and EU discs), phones too. On a phone, 0.7.1 installs over 0.7.0 (INSTALL.md).\n\nYou need your own copy of the game: a disc image (.iso, .rvz, .gcm...) made from your own disc (dumped with a Wii and CleanRip, for example). Paper Cut includes no game data. The other games' features read your own copies, on your device: for Paper Mario 64, your own Paper Mario ROM; for Super Paper Mario, your own disc; for Sticker Star, a decrypted dump of your own cartridge or download (.3ds, .cci, .cia or its extracted RomFS); for the remake's soundtrack, look and text, your own copy of the remake; for the European text fixes, your own European disc. Paper Cut never downloads or decrypts any of them.\n\nNothing is code-signed. Windows SmartScreen warns on first run (More info > Run anyway). On macOS, the first time it's blocked: try to open it, then System Settings > Privacy & Security > Open Anyway. On iPhone and iPad, a sideloading tool signs the app, and Paper Cut warns you 3 days before the install expires.\n\nQuestions, bug reports and testing: the Paper Cut Discord, https://discord.gg/qkSQuRPzcQ\n\nUpdating from 0.7.0: your saves, settings and replays carry over. Classic+ turns Faster text outside battle off once (#136). A file that lost partner ranks to the shared-rank bug gets the Shine Sprites back once, with a notice; Merlon can give the ranks again (#149). Started from Quiver or RecompLauncher, 0.7.1 brings in your saves and settings from before 0.7.0.\n\n- Online, both players need 0.7.1. It doesn't play with 0.7.0 or older. Update everyone in your room.\n- Once, at the first start: the setup you picked gets 0.7.1's new settings, and what you changed yourself stays. If your L button already does something else, Wheel on L is turned off, with a notice.\n- Once for each save file, when you load it: its own settings are updated the same way. If you go back to 0.7.0 and save there, it can happen once more.\n- Linux, from the .zip or .tar.xz: if you update inside 0.7.0, 0.7.0 shows once more. Close it and start it again, and you're on 0.7.1.\n- Your own files in docs, examples or mod_sdk, in the program's folder, are kept from this update on. The General tab says where.\n- If you went from 0.5.1 straight to 0.7.0: 0.7.0 changed four settings by mistake, and 0.7.1 can't tell that from your own choice. Check Item wheel (Controls > Wheels), Bros. Attacks (Multiplayer > Brothers and teams, with Brothers mode on), and Paper Mario 64 bosses and enemies (Games and mods > PM64: foes and more).\n- European disc on Android or Mac: the game's text now follows your device's language, as the menus do. It used to be English. To choose another: Settings > General > Language > Text language, then start again.\n- Randomizer seeds: a new open-world seed puts things in other places than 0.7.0 did, even with the same text, and its links start with PC3-. Files you've started and older links keep their places. Today's seed has a results board of its own.\n- Stuck in an open-world file? Load it in 0.7.1: the Journal's map takes Mario back to Rogueport, and items an old seed put out of reach are handed over.\n- The Album fills in again with what your story proves you had. Used-up items and prizes can't be proven.\n- What can't be brought back: a hardcore file ended by a mode's Game Over, and items, badges or Star Pieces already lost from a save.\n\nWhat's new\n\n*Looks*\n- Day and night (Graphics > Time of day): outdoor places follow your clock, or a cycle as long as you pick. Off by default. Set or f…",
-          "releaseURL": "https://github.com/LLCOOLT/paper-cut/releases/tag/v0.7.1"
+          "tag": "v0.7.2",
+          "assetName": "papercut-0.7.2-eu-ios-unsigned.ipa",
+          "assetId": "978464468",
+          "updatedAt": "2026-12-31T14:22:25Z",
+          "date": "2026-12-31T14:31:14Z",
+          "notes": "Paper Cut 0.7.2: now with 100% more Goomba King!\n\nMostly it's a fix release, built from your reports: sturdier saves and online play, with a few new things along the way.\n\n Happy New Year! 🎉\n\nHighlights\n\n- Sturdier saves, and exports with your achievements.\n- Online battles and raids survive a lost connection.\n- The Super Hammer lesson can be finished again. (#154)\n- Goomba King, from your own Paper Mario 64.\n- Night now falls in houses and battles too. (#158)\n- See what you've collected, beside the picture. (#160)\n- Beat Doopliss to earn the new Shadow look.\n- The randomizer shuffles more blocks. (#161)\n- Second screens: smoother play, plugged-in ones too. (#164)\n\n9 reported issues closed. If something still acts up, please tell us on Discord or GitHub.\n\nThank you to everyone who played, tested and wrote in. This one is made of your reports.\n\nDownloads\n\nWhich file?\n- Windows PC: papercut-0.7.2-windows-x64.zip (unzip, run Paper Cut.exe).\n- Steam Deck and Linux: the .AppImage.\n- Mac: papercut-0.7.2-macos-universal.zip.\n- Android and iPhone: papercut-0.7.2-android-arm64.apk or papercut-0.7.2-ios-unsigned.ipa; one app plays every region.\n- Everything else below is for other devices; if you're unsure, it isn't the one you need.\n\n| Platform | File |\n| --- | --- |\n| Windows (x64) | papercut-0.7.2-windows-x64.zip |\n| Windows (ARM64) | papercut-0.7.2-windows-arm64.zip |\n| macOS (Apple silicon and Intel) | papercut-0.7.2-macos-universal.zip |\n| Linux (x86-64) | papercut-0.7.2-linux-x64.zip, papercut-0.7.2-linux-x64.tar.xz, Paper_Cut-0.7.2-x86_64.AppImage or papercut-0.7.2-linux-x64.flatpak (Ubuntu 22.04, SteamOS and newer) |\n| Linux (ARM64) | papercut-0.7.2-linux-arm64.zip, papercut-0.7.2-linux-arm64.tar.xz, Paper_Cut-0.7.2-aarch64.AppImage or papercut-0.7.2-linux-arm64.flatpak |\n| Linux handhelds (ARM64) | papercut-0.7.2-portmaster.zip (PortMaster; experimental) |\n| iPhone and iPad | papercut-0.7.2-ios-unsigned.ipa (AltStore, SideStore or Sideloadly) |\n| Android (arm64) | papercut-0.7.2-android-arm64.apk |\n\nEvery download plays all three releases (US, JP and EU discs), phones too. On a phone, 0.7.2 installs over 0.7.1 (INSTALL.md).\n\nYou need your own copy of the game: a disc image (.iso, .rvz, .gcm...) made from your own disc (dumped with a Wii and CleanRip, for example). Paper Cut includes no game data. The other games' features read your own copies, on your device: for Paper Mario 64, your own Paper Mario ROM; for Super Paper Mario, your own disc; for Sticker Star, a decrypted dump of your own cartridge or download (.3ds, .cci, .cia or its extracted RomFS); for the remake's soundtrack, look and text, your own copy of the remake; for the European text fixes, your own European disc. Paper Cut never downloads or decrypts any of them.\n\nWhat you need: a 64-bit system: Windows, macOS 12, Linux from Ubuntu 22.04's age on (SteamOS too), Android 9 or iOS 14, or newer.\n\nNothing is code-signed. Windows SmartScreen warns on first run (More info > Run anyway). On macOS, the first time it's blocked: try to open it, then System Settings > Privacy & Security > Open Anyway. On iPhone and iPad, a sideloading tool signs the app, and Paper Cut warns you 3 days before the install expires.\n\nQuestions, bug reports and testing: the Paper Cut Discord, https://discord.gg/qkSQuRPzcQ\n\nUpdating from 0.7.1: your saves, settings and records carry over. Coming from 0.7.0 or older, 0.7.1's update notes apply too.\n\n- Stuck in the Super Hammer lesson? Load your last save and talk to the juice bar's owner again. If you turned on Skip the tutorials to get past it, you can turn it off (Helpers > Skip and rewind).\n- Replays recorded in 0.7.1 don't play in 0.7.2. Keep 0.7.1 if you want to watch them.\n- Online: everyone in a room needs 0.7.2. A room with 0.7.1 in it may open, but we haven't tried it, and many of the online fixes need 0.7.2 on both sides.\n- Phones and tablets: Auto resolution now draws fewer pixels, for less heat and steadier speed. The picture is a little softer. For a sharper one, choose a resolution yourself under Graphics > Internal resolution.\n- Remake rules: a group you had on now includes the rules 0.7.1 added to it. This happens once, for your settings and for each save file as you load it.\n- Randomizer: new seeds in the game's own story have Common blocks on. Files you've started and older links keep their places. Links with it start with PC4-, and 0.7.1 can't open them.\n\nWhat's new\n\n*Looks and places*\n- Day and night goes on in battles, houses, rooms with windows and Poshley Sanctum, with a softer light. Places with a time of their own keep it. The light no longer drops out for a moment between areas. If your device can't show it, the setting says why. (#158)\n- Shadow (Wardrobe): a dark purple look for whoever you play, earned by beating Doopliss in chapter 4.\n- Peach's ponytail works with the remake's characters too.\n- Side bar counters (Display > HUD and pop-ups): the bars beside the picture count your Star Pieces, Shine Sprites, badges, Tattles and recipes, for the room, the area or the whole game. On by default, except in Classic. (#160)\n- Tracker counts (Helpers > Travel and maps): the corner tracker can count the area or the whole game too.\n\n*Play*\n- Goomba King, with the Red and Blue Goombas: link your own Paper Mario 64 ROM and find him in Petal Meadows after chapter 1, or on Rogueport's east side if your bosses wait there. Later he's in Star Haven. Not online.\n- Common blocks (Adventure > Randomizer > More finds): blocks with coins and common items are shuffled too, in the game's own story. On for new seeds. (#161)\n- Dazzle shows all of his shuffled rewards at once, to buy in any order. In Archipelago they still come one by one. (#163)\n- Low HP warnings (Display > HUD and pop-ups): turn off the panting, the tired poses, and the Danger and Peril signs with their beep. On by default.\n- Mute Mario in chapter 4 (Audio > Volume): Mario has no voice while Doopliss has his name and body. This is on purpose…",
+          "releaseURL": "https://github.com/LLCOOLT/paper-cut/releases/tag/v0.7.2"
         }
       },
       "versions": [],
@@ -5632,7 +5633,7 @@
         "license": "MIT"
       },
       "order": [
-        "941967924"
+        "978464468"
       ],
       "bundleIdentifier": "io.github.ttyd-port.eu",
       "displayName": "Paper Cut (EU)",
@@ -7450,27 +7451,27 @@
     },
     "repo:leonardob8777-bit/eagle": {
       "assets": {
-        "700465781": {
-          "bundleIdentifier": "com.leonardobaptiste.laracustom",
-          "version": "1.0.7",
-          "buildVersion": "102",
+        "976653449": {
+          "bundleIdentifier": "app.eagle.personalization",
+          "version": "2.0",
+          "buildVersion": "200",
           "displayName": "Eagle",
           "minOSVersion": "16.0",
-          "size": 14336488,
-          "sha256": "365719741e552ff4ee031e33e8602308fc09b0ea1c283491f0f9241f6982e3d9",
-          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
+          "size": 22730376,
+          "sha256": "918691c17982df470892287432a89a9a6faed5427149d9c06da2a8d8f90005e5",
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
           "entitlements": [],
           "privacy": {
             "NSMicrophoneUsageDescription": "Eagle uses a four-second sound sample to generate visual artwork locally, then deletes the recording."
           },
           "iconAsset": "AppIcon",
-          "tag": "v1.0.7",
-          "assetName": "Eagle-1.0.7-102.ipa",
-          "assetId": "700465781",
-          "updatedAt": "2026-11-02T04:10:21Z",
-          "date": "2026-11-02T04:15:54Z",
-          "notes": "Eagle 1.0.7 (102)\n\n- Added Russian and Vietnamese to Settings and the welcome language selector, including system prompts and translated update notes.\n- Completed Vietnamese coverage for recent controls and diagnostic messages; verified 83 templates preserve their inserted values.\n- Wallpaper and passcode catalog names follow the selected language, with English fallback.\n- Added likes, HOT ordering and online presence, with an introductory guide.\n- Refreshed galleries, previews, Settings, notifications and Passcode actions.\n- Saved PosterBoard UUID support lets the wallpaper workflow reuse previously prepared access.\n- Kept Prepare available to iPads within the engine range and excluded M5 and unvalidated iPadOS 16 combinations.\n\nCompatibility and validation\n\nPrepare range: iOS/iPadOS 17.0–18.7.1 and 26.0–26.0.1, excluding A19/M5.\nThe existing iPhone-only 16.7.2 exception remains. Dynamic Island requires compatible iPhone hardware.\n\nRelease build and package integrity, language dispatch, Vietnamese phrase/template coverage,\nsystem localization resources, and 50 public/laboratory Prepare checks were verified.\nThis release has not been accepted on a physical iPad; individual iPad effects remain unverified.\nTranslation coverage checks do not replace review by a native Vietnamese speaker.\n\nThe IPA requires signing with your usual personal installation method.\nDownload: Eagle-1.0.7-102.ipa.\n\nIPA size: 14,336,488 bytes. SHA-256:\n\n365719741e552ff4ee031e33e8602308fc09b0ea1c283491f0f9241f6982e3d9\n\nEspañol\n\nRuso y vietnamita, novedades traducidas, likes y HOT, personas en línea,\ngalerías renovadas y reutilización del UUID de PosterBoard para fondos.\nSe verificó la admisión de iPads dentro del rango del motor; M5 e iPadOS 16 quedan fuera.\nLa compilación y las comprobaciones automáticas pasaron. Falta validar los efectos en un iPad físico.",
-          "releaseURL": "https://github.com/leonardob8777-bit/Eagle/releases/tag/v1.0.7"
+          "tag": "v2.0",
+          "assetName": "Eagle-2.0-200.ipa",
+          "assetId": "976653449",
+          "updatedAt": "2026-12-31T07:33:29Z",
+          "date": "2026-12-31T07:33:33Z",
+          "notes": "Eagle 2.0 (200)\n\n- Eagle on iOS 27 (experimental): Dock, Island and other system effects can be used on many models with iOS 27.0 to 27.2.1.\n- Your media: apply your own photo or video to Dock and Island on iOS 27 once Prepare has finished.\n- Compatibility list: the first window and Updates now show which iOS versions work and which do not.\n- Card: opens without waiting for Wallet, with a larger card and its name below.\n- Updates: smoother scrolling.\n- Extended Dock: the control is no longer greyed out. 4–6 icons is the normal range; 7–50 is experimental and is refused on devices using the iOS 27 access.\n\nCompatibility\n\n| iOS | Status |\n| --- | --- |\n| 17.0 – 18.7.1 | Compatible |\n| 26.0 – 26.0.1 | Compatible, except the iPhone 17 family, iPhone Air and iPad Pro (M5) |\n| 16 (all versions) | Experimental |\n| 27.0 – 27.0.1 | Experimental. On 27.0.1, not yet on iPhone SE (2nd generation), iPhone 15 Pro Max or iPhone 18 Pro |\n| 27.1 | Experimental. iPhone Duo only, depending on the exact build |\n| 27.2 – 27.2.1 | Experimental. On 27.2.1, not yet on iPhone 11, iPhone 11 Pro, iPhone SE (2nd generation) or iPad mini (A17 Pro) |\n| 15 and earlier | Not compatible |\n| 18.7.2 and later iOS 18 | Not compatible |\n| 26.0.2 and later iOS 26 | Not compatible |\n| 27.3 and later | Not ready for most models yet |\n\nExperimental means it can fail or restart the device. Restarts have been reported on iPhone 18 Pro Max, and their cause is not confirmed: avoid applying Dock or Island themes on that model for now.\nOn iOS 27, Eagle needs internet the first time to check your exact model.\n\nComing from 1.0.7 or earlier\n\nEagle 2.0 has a new app identity, so it can install next to the old app and your data does not move by itself. Keep the old app if you still need its saved media or recovery copies.\n\nValidation\n\nThe release build and package checks passed. This exact build has not yet been confirmed on a physical iPhone. Back up important data and apply one feature at a time.\n\nThe IPA requires signing with your usual personal installation method.\nDownload: Eagle-2.0-200.ipa.\n\nIPA size: 22,730,376 bytes. SHA-256:\n\n918691c17982df470892287432a89a9a6faed5427149d9c06da2a8d8f90005e5\n\nEspañol\n\nEagle llega a iOS 27 de forma experimental: Dock, Island y tus propias fotos o videos en muchos modelos con iOS 27.0 a 27.2.1.\nLa primera ventana y Actualizaciones muestran qué versiones de iOS son compatibles y cuáles no.\nTarjeta abre sin esperar a Wallet, con la tarjeta más grande, y Actualizaciones se desliza mejor.\nEn iPhone 18 Pro Max se han reportado reinicios sin causa confirmada: por ahora evita aplicar temas de Dock o Island en ese modelo.\nTiene una identidad nueva: puede instalarse junto a la app anterior y tus datos no pasan solos. Conserva la anterior si aún la necesitas.\nLa compilación y sus comprobaciones pasaron. Falta confirmar esta versión exacta en un iPhone físico.",
+          "releaseURL": "https://github.com/leonardob8777-bit/Eagle/releases/tag/v2.0"
         }
       },
       "versions": [],
@@ -7483,9 +7484,9 @@
         "license": "AGPL-3.0"
       },
       "order": [
-        "700465781"
+        "976653449"
       ],
-      "bundleIdentifier": "com.leonardobaptiste.laracustom",
+      "bundleIdentifier": "app.eagle.personalization",
       "displayName": "Eagle",
       "entitlements": [
         "com.apple.developer.kernel.extended-virtual-addressing",
@@ -7526,7 +7527,7 @@
       "repoEntitlementsFile": "Config/lara.entitlements",
       "icon": {
         "origin": "repo:lara/other/media.xcassets/AppIcon.appiconset/Eagle-Light.png",
-        "file": "icons/com.leonardobaptiste.laracustom.png",
+        "file": "icons/app.eagle.personalization.png",
         "size": [
           1024,
           1024
@@ -7829,15 +7830,15 @@
     },
     "repo:provenance-emu/icube": {
       "assets": {
-        "973300610": {
+        "978210640": {
           "bundleIdentifier": "com.joemattiello.iCube",
           "version": "1.0.0",
-          "buildVersion": "1865",
+          "buildVersion": "1905",
           "displayName": "iCube SL",
           "minOSVersion": "17.0",
-          "size": 146107629,
-          "sha256": "e9f7f7a1b358cd2821b4a80d52e25202adf08b19fdffd1326e0569d2bab6cb06",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
+          "size": 146189450,
+          "sha256": "6fbab792aa7c65eeefc7c3ecfa1b2f5e59ace19ded5f7f052ece58b525946ca5",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1905/Non-Jailbroken.ipa",
           "entitlements": [],
           "privacy": {
             "NFCReaderUsageDescription": "iCube reads and writes NFC tags that launch a game from your library.",
@@ -7848,13 +7849,13 @@
             "NSPhotoLibraryAddUsageDescription": "Used to save gameplay clips you record with Instant Replay."
           },
           "iconAsset": "AppIconSideload",
-          "tag": "alpha-1865",
+          "tag": "alpha-1905",
           "assetName": "Non-Jailbroken.ipa",
-          "assetId": "973300610",
-          "updatedAt": "2026-12-30T18:17:59Z",
-          "date": "2026-12-30T18:17:59Z",
-          "notes": "Unsigned iOS nightly (03a7aee). Latest nightly and store sources.",
-          "releaseURL": "https://github.com/Provenance-Emu/iCube/releases/tag/alpha-1865"
+          "assetId": "978210640",
+          "updatedAt": "2026-12-31T13:27:39Z",
+          "date": "2026-12-31T13:27:40Z",
+          "notes": "Unsigned iOS nightly (839decf). Latest nightly and store sources.",
+          "releaseURL": "https://github.com/Provenance-Emu/iCube/releases/tag/alpha-1905"
         }
       },
       "versions": [],
@@ -7867,7 +7868,7 @@
         "license": "NOASSERTION"
       },
       "order": [
-        "973300610"
+        "978210640"
       ],
       "bundleIdentifier": "com.joemattiello.iCube",
       "displayName": "iCube SL",
@@ -12267,15 +12268,15 @@
     },
     "repo:joematt/ifly-releases": {
       "assets": {
-        "971189778": {
+        "977141886": {
           "bundleIdentifier": "com.joemattiello.iFly",
           "version": "1.0.0",
-          "buildVersion": "1798628220",
+          "buildVersion": "1798708775",
           "displayName": "iFly EMU",
           "minOSVersion": "17.4",
-          "size": 111828768,
-          "sha256": "0f935f69b3e3753f6bfb699a8b293f7deb6746d0b439ca94ce65d0f55183f562",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
+          "size": 111844468,
+          "sha256": "a1bbc45f7b18e4aa38390c44f7bf0bcc67e7eec6b86f7847f7e993690d4e3209",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798708775/iFly-1.0.0-1798708775.ipa",
           "entitlements": [
             "aps-environment",
             "com.apple.developer.associated-domains",
@@ -12306,13 +12307,13 @@
             "NSPhotoLibraryAddUsageDescription": "Save game screenshots and recordings you choose to keep in Photos."
           },
           "iconAsset": "AppIcon",
-          "tag": "v1.0.0+1798628220",
-          "assetName": "iFly-1.0.0-1798628220.ipa",
-          "assetId": "971189778",
-          "updatedAt": "2026-12-30T11:10:47Z",
-          "date": "2026-12-30T11:10:48Z",
-          "notes": "iFly EMU 1.0.0 (build 1798628220)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798628220 (63cf7a4f5, changes since 66f044363)\n\n- fix: retry paused bezel previews after Metal surface layout\n- Route directional focus explicitly between Reset, Cancel and Save\n- Give standalone shader borders a Metal surface without a vector document\n- Exercise the catalog callback with a preset bundled on Apple TV\n- Show Apple TV pause picker names beside their current values\n- Focus Zoom on panel entry and include the entire stepper row in vertical navigation\n- Register bundled uBorder presets with the shared TV catalog\n- Synchronize focus ownership across remote callbacks and Menu delivery\n- release: update altstore.json\n- Refresh Apple TV processing rows on the first frame and shader changes\n- Honor Screen Effects on standalone uBorder TVs and keep the frame\n- Return fractional step values directly\n- Keep the adjustment binding valid during dismissal and move focus between rows\n- Step by whole ticks with a single Apple TV adjustment target\n- Separate Apple TV adjustment drafts from automatic bezel placement\n- Share focusable TV bezel options between Video settings and the full list",
-          "releaseURL": "https://github.com/JoeMatt/iFly-releases/releases/tag/v1.0.0%2B1798628220"
+          "tag": "v1.0.0+1798708775",
+          "assetName": "iFly-1.0.0-1798708775.ipa",
+          "assetId": "977141886",
+          "updatedAt": "2026-12-31T09:31:23Z",
+          "date": "2026-12-31T09:31:24Z",
+          "notes": "iFly EMU 1.0.0 (build 1798708775)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798708775 (2e5151990, changes since 254d61b47)\n\n- build(deps): PVRemoteLibrary 0.3.8 (#1208)\n- release: update altstore.json",
+          "releaseURL": "https://github.com/JoeMatt/iFly-releases/releases/tag/v1.0.0%2B1798708775"
         }
       },
       "versions": [],
@@ -12325,7 +12326,7 @@
         "license": ""
       },
       "order": [
-        "971189778"
+        "977141886"
       ],
       "bundleIdentifier": "com.joemattiello.iFly",
       "displayName": "iFly EMU",
@@ -13687,8 +13688,8 @@
         }
       ],
       "current": {
-        "etag": "\"dnycn9igtn28-xarsg\"",
-        "lastModified": "Wed, 30 Dec 2026 20:28:29 GMT",
+        "etag": "\"dnymspmmm1a8-xarsg\"",
+        "lastModified": "Thu, 31 Dec 2026 04:25:47 GMT",
         "length": "55929904",
         "sha256": "125d04684b1e15f5a562f5a4bfa18d79451af22bec475034df2c7c8538b2283f"
       },
@@ -13956,25 +13957,25 @@
     },
     "repo:celia-sh/hana": {
       "assets": {
-        "532055555": {
+        "977178251": {
           "bundleIdentifier": "sh.celia.hana",
-          "version": "1.1.0",
-          "buildVersion": "45",
+          "version": "1.1.1",
+          "buildVersion": "46",
           "displayName": "Hana",
           "minOSVersion": "26.0",
-          "size": 5181163,
-          "sha256": "4150dfd231e5be0c9af186bb12136e86967ac6443644d62db38cfb6f56e1e47f",
-          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
+          "size": 5196659,
+          "sha256": "e99da4e9e00df8f92d8df20899d4679fd618c0b98ae6f1cc21fe32dcfbb6a0bd",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "AppIcon",
-          "tag": "v1.1.0",
-          "assetName": "Hana-iOS-1.1.0-45-unsigned.ipa",
-          "assetId": "532055555",
-          "updatedAt": "2026-08-27T09:21:10Z",
-          "date": "2026-08-27T09:13:24Z",
-          "notes": "## What's Changed 🧐\n\n摘要\n\n - 优化视频详情页、系列横向滚动和相关推荐布局。\n - 改进播放列表弹窗交互。\n - 改进 Cloudflare 验证恢复、收藏同步、下载删除失败处理。\n - 更改后台下载会话标识。\n - 调整订阅控件、标签标题、间距和界面适配。\n - 增加 Cloudflare、会话、收藏、滚动布局等测试。\n\n工程\n\n- 仓库迁移到 celia-sh 下，欢迎 PR。\n\n说明\n\n小修小补。\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\nbash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：添加到侧载工具 ↗️\n了解其它项目：celia-sh/Novella 📚\n闲聊吹水 / 反馈问题：点此加入 ✈️",
-          "releaseURL": "https://github.com/celia-sh/hana/releases/tag/v1.1.0"
+          "tag": "v1.1.1",
+          "assetName": "Hana-iOS-1.1.1-46-unsigned.ipa",
+          "assetId": "977178251",
+          "updatedAt": "2026-12-31T09:39:42Z",
+          "date": "2026-12-31T09:40:01Z",
+          "notes": "What's Changed 🧐\n\n修复\n\n- 适配网站视频源的新结构，视频地址改从新的字段读取。\n- 适配网站评论区改版，按新结构拆分每条评论并读取评论 ID。\n- 适配网站回复的新结构，读取每条回复及其点赞数。\n- 适配视频卡片的新结构，读取上传时间。\n- 适配网站新的播放清单删除方式。\n\n新增\n\n- 评论支持分批加载，不再只显示前 100 条；按「最早」「赞最多」等排序时会先加载全部评论再排序。\n- 支持 4K 清晰度，可设为默认清晰度；默认清晰度缺失时选择不高于它的最高一档。\n- 搜索标签与网站同步：「1080p」换为「4K」，新增 12 个标签和「新番预告片」类型。\n\n改进\n\n- 搜索排序选项顺序与网站保持一致。\n- 清晰度列表按分辨率从高到低排列。\n\n工程\n\n- 增加视频源、评论、回复、卡片、清晰度、播放清单的站点兼容测试。\n- 清理无用代码，测试样例不再计入仓库语言统计。\n\n说明\n\n网站近期调整了视频、评论等页面结构，建议尽快更新。\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\nbash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：添加到侧载工具 ↗️",
+          "releaseURL": "https://github.com/celia-sh/hana/releases/tag/v1.1.1"
         }
       },
       "versions": [],
@@ -13987,7 +13988,7 @@
         "license": "AGPL-3.0"
       },
       "order": [
-        "532055555"
+        "977178251"
       ],
       "bundleIdentifier": "sh.celia.hana",
       "displayName": "Hana",

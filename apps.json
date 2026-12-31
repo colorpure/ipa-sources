@@ -288,20 +288,20 @@
       "localizedDescription": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony console systems… Get Started:  https://wiki.provenance-emu.com  |",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.provenance-emu.provenance.alpha.png",
       "version": "3.4.0",
-      "versionDate": "2026-12-31T05:00:31Z",
+      "versionDate": "2026-12-31T14:25:36Z",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-      "size": 828006391,
+      "size": 828131208,
       "versions": [
         {
           "version": "3.4.0",
-          "buildVersion": "11885",
-          "buildNumber": "11885",
-          "date": "2026-12-31T05:00:31Z",
-          "size": 828006391,
-          "sha256": "bc51176fb5f50ec63cdad90a27c0ea5edcb674818954c58118f1be8a48801614",
+          "buildVersion": "11888",
+          "buildNumber": "11888",
+          "date": "2026-12-31T14:25:36Z",
+          "size": 828131208,
+          "sha256": "7202bd98797b68c753e2585bec46c5db677e639471ffef1dcce25deeb93580c2",
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "localizedDescription": "Alpha Build fb96238\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | fb96238 |\n| Built | 2026-12-31 04:58 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\nCommits since last alpha\n\nfb962385d [Agent] fix: prevent duplicate SwiftPM framework identifiers in focused apps (#4220)\n\nMerged PRs\n- #4220: [Agent] fix: prevent duplicate SwiftPM framework identifiers in focused apps\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload feed — or tap\nAdd to AltStore /\nAdd to SideStore on your device to add it directly.\n\nWhich iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| Provenance-iOS-NoExtensions.ipa | 1 | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| Provenance-iOS.ipa | ~9 | Everything included. |\n\nA free Apple ID can register only 10 App IDs per 7 days, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. The sideload feed serves\nthe NoExtensions build for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\nEmbedded cores (per-IPA sizes)…\n\n完整更新说明：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+          "localizedDescription": "Alpha Build 890da73\n\nAutomated alpha build from develop branch\n\n| | |\n|---|---|\n| Commit | 890da73 |\n| Built | 2026-12-31 14:24 UTC |\n| CI Run | View build log |\n| Bundle ID | org.provenance-emu.provenance.alpha |\n\n> Note: This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\nCommits since last alpha\n\n890da7365 fix: keep paused Phosphor Persistence previews visible on tvOS (#4224)\n\nMerged PRs\n- #4224: fix: keep paused Phosphor Persistence previews visible on tvOS\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the Provenance Alpha app (separate from stable) by adding the\nsideload feed — or tap\nAdd to AltStore /\nAdd to SideStore on your device to add it directly.\n\nWhich iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| Provenance-iOS-NoExtensions.ipa | 1 | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| Provenance-iOS.ipa | ~9 | Everything included. |\n\nA free Apple ID can register only 10 App IDs per 7 days, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. The sideload feed serves\nthe NoExtensions build for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\nEmbedded cores (per-IPA sizes)\n\nCores found inside each buil…\n\n完整更新说明：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
         }
       ]
     },
@@ -312,21 +312,21 @@
       "subtitle": "Official Nuvio Mobile Repository",
       "localizedDescription": "Official Nuvio Mobile Repository",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.nuvio.media.png",
-      "version": "1.1.0-beta.13",
-      "versionDate": "2026-12-29T07:20:15Z",
-      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
-      "size": 93870710,
+      "version": "1.1.0",
+      "versionDate": "2026-12-31T11:31:20Z",
+      "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+      "size": 93876117,
       "versions": [
         {
-          "version": "1.1.0-beta.13",
-          "buildVersion": "171",
-          "buildNumber": "171",
-          "date": "2026-12-29T07:20:15Z",
-          "size": 93870710,
-          "sha256": "d3da3ead2b632d5a5f192d216f300da69c1692e5fb748a97d3d71adef9d0fd9b",
+          "version": "1.1.0",
+          "buildVersion": "172",
+          "buildNumber": "172",
+          "date": "2026-12-31T11:31:20Z",
+          "size": 93876117,
+          "sha256": "b35154a1a771198f44cd2078173dabfb9595f086626e07dc25ea738958344e5f",
           "minOSVersion": "16.1",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
-          "localizedDescription": "> [!IMPORTANT]\n> Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues. If you prefer a reliable experience, we recommend staying on the Stable channel.\n\n- e8dc38deb match detail action icons @tapframe  \n- Update Spanish mobile translations (#3238) @IberianSoldierPC  \n- i18n(pt-BR): consolidated pt-BR catalog from the fork (#3240) @jhojhocraazy  \n- i18n: add French strings for Usenet filters and partial sync status (#3210) @SK-Gits  \n- Fix #3199: Keep the subtitle when switching to other decoders (#3207) @DAnaeto  \n- Fix #3198: Apply an audio track picked while the video loads (#3206) @DAnaeto  \n- Fix #3197: Select an add-on ASS subtitle despite a preferred language (#3205) @DAnaeto  \n- Fix #3196: Restore the right one of several matching audio tracks (#3204) @DAnaeto  \n- Fix #3195: Keep the position when an ASS subtitle rebuilds the player (#3203) @DAnaeto  \n- i18n(vi): update usenet strings and autosync toast (#3200) @blueocean2308"
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+          "localizedDescription": "Nuvio 1.1.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\n> [!NOTE]\n> On Android, choose Stable in Settings → About → Update channel for fewer updates and a more stable build. Choose Beta for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on Beta until you switch.\n>\n> On iOS, choose the stable or beta source in AltStore or SideStore.\n\nWhat's new\n\nEpisode calendar\n- See when new episodes air for shows you watch or have in your library. Switch between Agenda and Month views, with layouts for tablets and phones in landscape (@tapframe)\n- Calendar marks season premieres and hides shows marked On Hold or Dropped (@skoruppa)\n- Episode release alerts now follow the schedule in Calendar (@tapframe)\n- Continue Watching can show premieres of new series in your library, with shorter air dates on poster cards (@skoruppa, @Alr67)\n\nLibrary and tracking\n- Organize your Nuvio library by Watching, Plan to Watch, On Hold, Completed, or Dropped. Statuses update as you watch and sync across devices (@tapframe)\n- Filter by genre, year, and watched status. The library remembers the last list and content type you chose for each profile (@skoruppa)\n- Manage lists from the poster menu and see which titles you've saved with the optional In library badge (@tapframe, @skoruppa)\n- Track rewatches with Simkl PRO or VIP and pick up a rewatch from Continue Watching (@Judzim, @skoruppa)\n- Set the…\n\n完整更新说明：https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0"
         }
       ]
     },
@@ -687,21 +687,21 @@
       "subtitle": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4…",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.huami.facet.png",
-      "version": "0.4.9",
-      "versionDate": "2026-12-31T03:08:20Z",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
-      "size": 4244297,
+      "version": "0.4.12",
+      "versionDate": "2026-12-31T08:22:32Z",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+      "size": 4251661,
       "versions": [
         {
-          "version": "0.4.9",
-          "buildVersion": "10",
-          "buildNumber": "10",
-          "date": "2026-12-31T03:08:20Z",
-          "size": 4244297,
-          "sha256": "21efd5f5faff677c9e3d1ba31b1dda2123b5348b7e2d891ce482cde9b1b77dcd",
+          "version": "0.4.12",
+          "buildVersion": "13",
+          "buildNumber": "13",
+          "date": "2026-12-31T08:22:32Z",
+          "size": 4251661,
+          "sha256": "01daf3bec071e8684c18cc034660e96981f3e47d2a205b8522a9e3040d96c39a",
           "minOSVersion": "16.0",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
-          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。"
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nFixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\nAdded\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n新增\n\n- 新增中文标点间距调整。"
         }
       ]
     },
@@ -1481,26 +1481,26 @@
     },
     {
       "name": "iDeck",
-      "bundleIdentifier": "com.kuschqin.madeira.steamui",
+      "bundleIdentifier": "com.kuscholar.ideck.native",
       "developerName": "kuscholar",
       "subtitle": "iDeck brings the Steam Big Picture experience to iOS",
       "localizedDescription": "iDeck brings the Steam Big Picture experience to iOS",
-      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.kuschqin.madeira.steamui.png",
-      "version": "0.1.3",
-      "versionDate": "2026-12-26T17:25:18Z",
-      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
-      "size": 173289418,
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.kuscholar.ideck.native.png",
+      "version": "0.2.0",
+      "versionDate": "2026-12-31T06:01:52Z",
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
+      "size": 61517171,
       "versions": [
         {
-          "version": "0.1.3",
-          "buildVersion": "793",
-          "buildNumber": "793",
-          "date": "2026-12-26T17:25:18Z",
-          "size": 173289418,
-          "sha256": "50547094c1651f83c237225eaba35c21db481f500255b4ffe6d6765b9de674ea",
-          "minOSVersion": "26.0",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
-          "localizedDescription": "Experimental prerelease · Build 793 · Device results · Upgrade steps\n\nSecurity notice. Antivirus alerts reported for earlier builds remain unresolved. This package retains the same i386 runtime files as Alpha 7. No independent security clearance or new scan is claimed. The Steam setup uses an older client and CEF with limited isolation and updates. Do not bypass security warnings. If in doubt, defer installation and sign-in.\n\n- Improved JIT memory placement when part of the game image range is occupied. The affected layout was replayed on the host.\n- Reclaim more thread buffers and guarded stacks after a verified clean exit to reduce failures on repeated launches.\n- A separate test installation on one iPhone 15 Pro Max running iOS 27 reached the Crab Game 3D menu and returned to Steam automatically five times in one session. The public IPA was checked separately at package level. Extended idle, multiplayer, other games and save restoration remain unverified.\n\nUpdating from Alpha 7. Back up saves and check Steam Cloud first. Verify the Build 793 IPA against SHA256SUMS before signing. Update in place with the same signing account and bundle ID. Keep Memory+ and the JIT extension. Keep an existing working Steam64 setup and enable JIT again after reopening. Cancel cross-device conflicts and check both copies before continuing.\n\n中文\n\n安全提示　历史版本的杀毒软件告警仍在调查。此包沿用 Alpha 7 的 i386 运行库，尚无新的扫描结果或独立安全结论。旧版 Steam 客户端和 CEF 的隔离与更新能力有限。请勿绕过安全警告，有疑虑时暂缓安装和登录。\n\n- 改进部分地址窗口被占用时的 JIT 内存分配，相关布局已通过主机回放。…\n\n完整更新说明：https://github.com/kuscholar/iDeck/releases/tag/v0.1.3-alpha.8"
+          "version": "0.2.0",
+          "buildVersion": "810",
+          "buildNumber": "810",
+          "date": "2026-12-31T06:01:52Z",
+          "size": 61517171,
+          "sha256": "8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e",
+          "minOSVersion": "27.0",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
+          "localizedDescription": "Download the Build 810 IPA · Checksums · Source guide · Credits\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nKeep your Alpha 8 installation and back up your saves. Logins and saves do not transfer automatically. If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is 8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e.\n\nInstallation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled.\n\nIn Setup, choose Install Steam. Connect LocalDevVPN, tap Pair in iDeck and allow local network access. Open Settings → Privacy & Security → Developer Mode and choose Pair with DroidDeck. The name comes from the pairing helper. If it does not appear after you first allow local network access, return to iDeck and tap Pair in iDeck again. Return to iDeck to enable JIT and launch Steam Big Picture.\n\nBuild 810 received a positive hands-on report after an in-place upgrade. A cl…\n\n完整更新说明：https://github.com/kuscholar/iDeck/releases/tag/v0.2.0-beta.1"
         }
       ]
     },
@@ -1586,21 +1586,21 @@
       "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.pxx917144686.App.png",
-      "version": "3.3.8",
-      "versionDate": "2026-12-30T12:09:07Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-      "size": 69218408,
+      "version": "3.3.9",
+      "versionDate": "2026-12-31T08:32:46Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+      "size": 69427040,
       "versions": [
         {
-          "version": "3.3.8",
+          "version": "3.3.9",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2026-12-30T12:09:07Z",
-          "size": 69218408,
-          "sha256": "c8161ad629d2b9579fe7fac508db7b0db8551d5cf88ab2e8ac7c34105ac29e2c",
+          "date": "2026-12-31T08:32:46Z",
+          "size": 69427040,
+          "sha256": "04f3e2afcebc9c96fad7a964eb64c974d2a37cebc36aa02f488744846737f12b",
           "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.8/APP_3.3.8.ipa",
-          "localizedDescription": "js\n\n1.修改：修改已知问题"
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "localizedDescription": "js\n\n1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件"
         }
       ]
     },
@@ -1783,23 +1783,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "- SpringBoard no longer freezes and restarts when jinsb is closed or killed while a tweak is running\n- the injection holds a kernel lock for a shorter time: a phone could freeze and reboot in that moment. This makes it less likely, it does not rule it out\n\nTested on iPhone Duo (27.1): injection, and killing jinsb inside a running hook (SpringBoard went on, the next injection worked).\nNot tested: other devices and iOS versions.",
+      "localizedDescription": "- Fixed: injection failed with \"no process layout for this kernel\" after iOS had emptied the app's caches. The kernelcache is now downloaded again.\n- New: \"Inject\" action for the Shortcuts app, it starts the tweaks without opening jinsb.\n- New: inject on launch and return to the Home Screen (gear on the Log tab, both off by default). Thanks to @Jond-ie.\n- Atria: switches for the welcome text and the weather icon.\n\nTested on an iPhone Duo: injection with emptied caches, injection in the background, inject on launch, the welcome text switch. Not tested: the action from inside the Shortcuts app, other devices.\n\nUnsigned, sign it with your own tool.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.34306.jinsb.png",
-      "version": "1.0.14",
-      "versionDate": "2026-12-31T03:10:45Z",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
-      "size": 2936892,
+      "version": "2.2",
+      "versionDate": "2026-12-31T13:26:23Z",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
+      "size": 3708668,
       "versions": [
         {
-          "version": "1.0.14",
+          "version": "2.2",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2026-12-31T03:10:45Z",
-          "size": 2936892,
-          "sha256": "627118116672b6e4f80bde21e882b469266c4fbcba0e3d6d62977e99c7bd6288",
+          "date": "2026-12-31T13:26:23Z",
+          "size": 3708668,
+          "sha256": "476134c6130714fc809fb41410624ae48f7eb98613f17fa9e6eef956a57a2718",
           "minOSVersion": "26.5",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
-          "localizedDescription": "- SpringBoard no longer freezes and restarts when jinsb is closed or killed while a tweak is running\n- the injection holds a kernel lock for a shorter time: a phone could freeze and reboot in that moment. This makes it less likely, it does not rule it out\n\nTested on iPhone Duo (27.1): injection, and killing jinsb inside a running hook (SpringBoard went on, the next injection worked).\nNot tested: other devices and iOS versions."
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
+          "localizedDescription": "- Fixed: injection failed with \"no process layout for this kernel\" after iOS had emptied the app's caches. The kernelcache is now downloaded again.\n- New: \"Inject\" action for the Shortcuts app, it starts the tweaks without opening jinsb.\n- New: inject on launch and return to the Home Screen (gear on the Log tab, both off by default). Thanks to @Jond-ie.\n- Atria: switches for the welcome text and the weather icon.\n\nTested on an iPhone Duo: injection with emptied caches, injection in the background, inject on launch, the welcome text switch. Not tested: the action from inside the Shortcuts app, other devices.\n\nUnsigned, sign it with your own tool."
         }
       ]
     },
@@ -2131,21 +2131,21 @@
       "subtitle": "Paper Cut brings a paper adventure to PC and mobile platforms with a variety of…",
       "localizedDescription": "Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted)",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/io.github.ttyd-port.eu.png",
-      "version": "0.7.1",
-      "versionDate": "2026-12-25T22:32:33Z",
-      "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-eu-ios-unsigned.ipa",
-      "size": 184399,
+      "version": "0.7.2",
+      "versionDate": "2026-12-31T14:31:14Z",
+      "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.2/papercut-0.7.2-eu-ios-unsigned.ipa",
+      "size": 184426,
       "versions": [
         {
-          "version": "0.7.1",
+          "version": "0.7.2",
           "buildVersion": "10",
           "buildNumber": "10",
-          "date": "2026-12-25T22:32:33Z",
-          "size": 184399,
-          "sha256": "8cc531b581ececf24b09d204fbf9393a84620322a477e51da106b63fdd4176b3",
+          "date": "2026-12-31T14:31:14Z",
+          "size": 184426,
+          "sha256": "9c727f1151b4f41970d3013229dc3bb21cec92be2f700a3356a68be429382447",
           "minOSVersion": "14.0",
-          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-eu-ios-unsigned.ipa",
-          "localizedDescription": "Paper Cut 0.7.1, a holiday fix release with plenty of treats:\n\nHighlights\n\n- Day and night: outdoor places get sunsets and starry skies, by your clock or on a cycle.\n- Legend, a new difficulty above Expert, for anyone who wants the hardest TTYD yet.\n- Online: play again with friends without a code, less delay, and each other's battle menus.\n- New in the Wardrobe: Gold for a complete Journal, Ice Mario, Ice Luigi and Peach's ponytail. (#146)\n- Luigi, Peach and Bowser can play in Super Paper Mario's own poses, from your own copy. Off by default.\n- Star Finder, Dazzle's new badge, chimes near the Star Pieces and Shine Sprites you've missed.\n- The randomizer can hide more badges, partners and Crystal Stars, and open-world dead ends are fixed. (#151)\n- The remake's rooms, from your own copy, get its cameras, paper shadows and footprints.\n- The Partner wheel opens on L, as in the remake.\n- Music packs, and HD texture packs for your linked games.\n- Battles and high refresh rates run smoother. (#138)\n- No more crashes at choices, and iPhone plays EU and JP discs. (#137, #139, #141)\n\n12 reported issues closed. Thank you for playing and reporting, and to a2937 (Ice Mario, Ice Luigi) and nesdeq (even frame pacing) for their pull requests. Happy Holidays!\n\nDownloads\n\nWhich file?\n- Windows PC: papercut-0.7.1-windows-x64.zip (unzip, run Paper Cut.exe).\n- Steam Deck and Linux: the .AppImage.\n- Mac: papercut-0.7.1-macos-universal.zip.\n- Android and iPhone: papercut-0.7.1-android-arm64.apk or…\n\n完整更新说明：https://github.com/LLCOOLT/paper-cut/releases/tag/v0.7.1"
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.2/papercut-0.7.2-eu-ios-unsigned.ipa",
+          "localizedDescription": "Paper Cut 0.7.2: now with 100% more Goomba King!\n\nMostly it's a fix release, built from your reports: sturdier saves and online play, with a few new things along the way.\n\n Happy New Year! 🎉\n\nHighlights\n\n- Sturdier saves, and exports with your achievements.\n- Online battles and raids survive a lost connection.\n- The Super Hammer lesson can be finished again. (#154)\n- Goomba King, from your own Paper Mario 64.\n- Night now falls in houses and battles too. (#158)\n- See what you've collected, beside the picture. (#160)\n- Beat Doopliss to earn the new Shadow look.\n- The randomizer shuffles more blocks. (#161)\n- Second screens: smoother play, plugged-in ones too. (#164)\n\n9 reported issues closed. If something still acts up, please tell us on Discord or GitHub.\n\nThank you to everyone who played, tested and wrote in. This one is made of your reports.\n\nDownloads\n\nWhich file?\n- Windows PC: papercut-0.7.2-windows-x64.zip (unzip, run Paper Cut.exe).\n- Steam Deck and Linux: the .AppImage.\n- Mac: papercut-0.7.2-macos-universal.zip.\n- Android and iPhone: papercut-0.7.2-android-arm64.apk or papercut-0.7.2-ios-unsigned.ipa; one app plays every region.\n- Everything else below is for other devices; if you're unsure, it isn't the one you need.\n\n| Platform | File |\n| --- | --- |\n| Windows (x64) | papercut-0.7.2-windows-x64.zip |\n| Windows (ARM64) | papercut-0.7.2-windows-arm64.zip |\n| macOS (Apple silicon and Intel) | papercut-0.7.2-macos-universal.zip |\n| Linux (x86-64) | papercut-0.7.2-linux-x6…\n\n完整更新说明：https://github.com/LLCOOLT/paper-cut/releases/tag/v0.7.2"
         }
       ]
     },
@@ -2899,26 +2899,26 @@
     },
     {
       "name": "Eagle",
-      "bundleIdentifier": "com.leonardobaptiste.laracustom",
+      "bundleIdentifier": "app.eagle.personalization",
       "developerName": "leonardob8777-bit",
       "subtitle": "Experimental iOS personalization powered by DarkSword",
       "localizedDescription": "Experimental iOS personalization powered by DarkSword",
-      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.leonardobaptiste.laracustom.png",
-      "version": "1.0.7",
-      "versionDate": "2026-11-02T04:15:54Z",
-      "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
-      "size": 14336488,
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/app.eagle.personalization.png",
+      "version": "2.0",
+      "versionDate": "2026-12-31T07:33:33Z",
+      "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
+      "size": 22730376,
       "versions": [
         {
-          "version": "1.0.7",
-          "buildVersion": "102",
-          "buildNumber": "102",
-          "date": "2026-11-02T04:15:54Z",
-          "size": 14336488,
-          "sha256": "365719741e552ff4ee031e33e8602308fc09b0ea1c283491f0f9241f6982e3d9",
+          "version": "2.0",
+          "buildVersion": "200",
+          "buildNumber": "200",
+          "date": "2026-12-31T07:33:33Z",
+          "size": 22730376,
+          "sha256": "918691c17982df470892287432a89a9a6faed5427149d9c06da2a8d8f90005e5",
           "minOSVersion": "16.0",
-          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
-          "localizedDescription": "Eagle 1.0.7 (102)\n\n- Added Russian and Vietnamese to Settings and the welcome language selector, including system prompts and translated update notes.\n- Completed Vietnamese coverage for recent controls and diagnostic messages; verified 83 templates preserve their inserted values.\n- Wallpaper and passcode catalog names follow the selected language, with English fallback.\n- Added likes, HOT ordering and online presence, with an introductory guide.\n- Refreshed galleries, previews, Settings, notifications and Passcode actions.\n- Saved PosterBoard UUID support lets the wallpaper workflow reuse previously prepared access.\n- Kept Prepare available to iPads within the engine range and excluded M5 and unvalidated iPadOS 16 combinations.\n\nCompatibility and validation\n\nPrepare range: iOS/iPadOS 17.0–18.7.1 and 26.0–26.0.1, excluding A19/M5.\nThe existing iPhone-only 16.7.2 exception remains. Dynamic Island requires compatible iPhone hardware.\n\nRelease build and package integrity, language dispatch, Vietnamese phrase/template coverage,\nsystem localization resources, and 50 public/laboratory Prepare checks were verified.\nThis release has not been accepted on a physical iPad; individual iPad effects remain unverified.\nTranslation coverage checks do not replace review by a native Vietnamese speaker.\n\nThe IPA requires signing with your usual personal installation method.\nDownload: Eagle-1.0.7-102.ipa.\n\nIPA size: 14,336,488 bytes. SHA-256:\n\n365719741e552ff4ee031e33e8602308fc09b0ea1c283491f0f9…\n\n完整更新说明：https://github.com/leonardob8777-bit/Eagle/releases/tag/v1.0.7"
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
+          "localizedDescription": "Eagle 2.0 (200)\n\n- Eagle on iOS 27 (experimental): Dock, Island and other system effects can be used on many models with iOS 27.0 to 27.2.1.\n- Your media: apply your own photo or video to Dock and Island on iOS 27 once Prepare has finished.\n- Compatibility list: the first window and Updates now show which iOS versions work and which do not.\n- Card: opens without waiting for Wallet, with a larger card and its name below.\n- Updates: smoother scrolling.\n- Extended Dock: the control is no longer greyed out. 4–6 icons is the normal range; 7–50 is experimental and is refused on devices using the iOS 27 access.\n\nCompatibility\n\n| iOS | Status |\n| --- | --- |\n| 17.0 – 18.7.1 | Compatible |\n| 26.0 – 26.0.1 | Compatible, except the iPhone 17 family, iPhone Air and iPad Pro (M5) |\n| 16 (all versions) | Experimental |\n| 27.0 – 27.0.1 | Experimental. On 27.0.1, not yet on iPhone SE (2nd generation), iPhone 15 Pro Max or iPhone 18 Pro |\n| 27.1 | Experimental. iPhone Duo only, depending on the exact build |\n| 27.2 – 27.2.1 | Experimental. On 27.2.1, not yet on iPhone 11, iPhone 11 Pro, iPhone SE (2nd generation) or iPad mini (A17 Pro) |\n| 15 and earlier | Not compatible |\n| 18.7.2 and later iOS 18 | Not compatible |\n| 26.0.2 and later iOS 26 | Not compatible |\n| 27.3 and later | Not ready for most models yet |\n\nExperimental means it can fail or restart the device. Restarts have been reported on iPhone 18 Pro Max, and their cause is not confirmed: avoid applying Dock or Island themes on that…\n\n完整更新说明：https://github.com/leonardob8777-bit/Eagle/releases/tag/v2.0"
         }
       ]
     },
@@ -3054,20 +3054,20 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.joemattiello.iCube.png",
       "version": "1.0.0",
-      "versionDate": "2026-12-30T18:17:59Z",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
-      "size": 146107629,
+      "versionDate": "2026-12-31T13:27:40Z",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1905/Non-Jailbroken.ipa",
+      "size": 146189450,
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1865",
-          "buildNumber": "1865",
-          "date": "2026-12-30T18:17:59Z",
-          "size": 146107629,
-          "sha256": "e9f7f7a1b358cd2821b4a80d52e25202adf08b19fdffd1326e0569d2bab6cb06",
+          "buildVersion": "1905",
+          "buildNumber": "1905",
+          "date": "2026-12-31T13:27:40Z",
+          "size": 146189450,
+          "sha256": "6fbab792aa7c65eeefc7c3ecfa1b2f5e59ace19ded5f7f052ece58b525946ca5",
           "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1865/Non-Jailbroken.ipa",
-          "localizedDescription": "Unsigned iOS nightly (03a7aee). Latest nightly and store sources."
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1905/Non-Jailbroken.ipa",
+          "localizedDescription": "Unsigned iOS nightly (839decf). Latest nightly and store sources."
         }
       ]
     },
@@ -4964,20 +4964,20 @@
       "localizedDescription": "iFly EMU releases",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.joemattiello.iFly.png",
       "version": "1.0.0",
-      "versionDate": "2026-12-30T11:10:48Z",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
-      "size": 111828768,
+      "versionDate": "2026-12-31T09:31:24Z",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798708775/iFly-1.0.0-1798708775.ipa",
+      "size": 111844468,
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1798628220",
-          "buildNumber": "1798628220",
-          "date": "2026-12-30T11:10:48Z",
-          "size": 111828768,
-          "sha256": "0f935f69b3e3753f6bfb699a8b293f7deb6746d0b439ca94ce65d0f55183f562",
+          "buildVersion": "1798708775",
+          "buildNumber": "1798708775",
+          "date": "2026-12-31T09:31:24Z",
+          "size": 111844468,
+          "sha256": "a1bbc45f7b18e4aa38390c44f7bf0bcc67e7eec6b86f7847f7e993690d4e3209",
           "minOSVersion": "17.4",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
-          "localizedDescription": "iFly EMU 1.0.0 (build 1798628220)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798628220 (63cf7a4f5, changes since 66f044363)\n\n- fix: retry paused bezel previews after Metal surface layout\n- Route directional focus explicitly between Reset, Cancel and Save\n- Give standalone shader borders a Metal surface without a vector document\n- Exercise the catalog callback with a preset bundled on Apple TV\n- Show Apple TV pause picker names beside their current values\n- Focus Zoom on panel entry and include the entire stepper row in vertical navigation\n- Register bundled uBorder presets with the shared TV catalog\n- Synchronize focus ownership across remote callbacks and Menu delivery\n- release: update altstore.json\n- Refresh Apple TV processing rows on the first frame and shader changes\n- Honor Screen Effects on standalone uBorder TVs and keep the frame\n- Return fractional step values directly\n- Keep the adjustment binding valid during dismissal and move focus between rows\n- Step by whole ticks with a single Apple TV adjustment target\n- Separate Apple TV adjustment drafts from automatic bezel placement\n- Share focusable TV bezel options between Video settin…\n\n完整更新说明：https://github.com/JoeMatt/iFly-releases/releases/tag/v1.0.0%2B1798628220"
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798708775/iFly-1.0.0-1798708775.ipa",
+          "localizedDescription": "iFly EMU 1.0.0 (build 1798708775)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798708775 (2e5151990, changes since 254d61b47)\n\n- build(deps): PVRemoteLibrary 0.3.8 (#1208)\n- release: update altstore.json"
         }
       ]
     },
@@ -5647,21 +5647,21 @@
       "subtitle": "Hanime1 第三方客户端",
       "localizedDescription": "Hanime1 第三方客户端",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/sh.celia.hana.png",
-      "version": "1.1.0",
-      "versionDate": "2026-08-27T09:13:24Z",
-      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
-      "size": 5181163,
+      "version": "1.1.1",
+      "versionDate": "2026-12-31T09:40:01Z",
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
+      "size": 5196659,
       "versions": [
         {
-          "version": "1.1.0",
-          "buildVersion": "45",
-          "buildNumber": "45",
-          "date": "2026-08-27T09:13:24Z",
-          "size": 5181163,
-          "sha256": "4150dfd231e5be0c9af186bb12136e86967ac6443644d62db38cfb6f56e1e47f",
+          "version": "1.1.1",
+          "buildVersion": "46",
+          "buildNumber": "46",
+          "date": "2026-12-31T09:40:01Z",
+          "size": 5196659,
+          "sha256": "e99da4e9e00df8f92d8df20899d4679fd618c0b98ae6f1cc21fe32dcfbb6a0bd",
           "minOSVersion": "26.0",
-          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
-          "localizedDescription": "## What's Changed 🧐\n\n摘要\n\n - 优化视频详情页、系列横向滚动和相关推荐布局。\n - 改进播放列表弹窗交互。\n - 改进 Cloudflare 验证恢复、收藏同步、下载删除失败处理。\n - 更改后台下载会话标识。\n - 调整订阅控件、标签标题、间距和界面适配。\n - 增加 Cloudflare、会话、收藏、滚动布局等测试。\n\n工程\n\n- 仓库迁移到 celia-sh 下，欢迎 PR。\n\n说明\n\n小修小补。\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\nbash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：添加到侧载工具 ↗️\n了解其它项目：celia-sh/Novella 📚\n闲聊吹水 / 反馈问题：点此加入 ✈️"
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
+          "localizedDescription": "What's Changed 🧐\n\n修复\n\n- 适配网站视频源的新结构，视频地址改从新的字段读取。\n- 适配网站评论区改版，按新结构拆分每条评论并读取评论 ID。\n- 适配网站回复的新结构，读取每条回复及其点赞数。\n- 适配视频卡片的新结构，读取上传时间。\n- 适配网站新的播放清单删除方式。\n\n新增\n\n- 评论支持分批加载，不再只显示前 100 条；按「最早」「赞最多」等排序时会先加载全部评论再排序。\n- 支持 4K 清晰度，可设为默认清晰度；默认清晰度缺失时选择不高于它的最高一档。\n- 搜索标签与网站同步：「1080p」换为「4K」，新增 12 个标签和「新番预告片」类型。\n\n改进\n\n- 搜索排序选项顺序与网站保持一致。\n- 清晰度列表按分辨率从高到低排列。\n\n工程\n\n- 增加视频源、评论、回复、卡片、清晰度、播放清单的站点兼容测试。\n- 清理无用代码，测试样例不再计入仓库语言统计。\n\n说明\n\n网站近期调整了视频、评论等页面结构，建议尽快更新。\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\nbash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：添加到侧载工具 ↗️"
         }
       ]
     },
