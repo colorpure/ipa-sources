@@ -4,6 +4,15 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+    inputs:
+      app:
+        description: "只同步这个仓库或直链（留空 = 全部）"
+        required: false
+        default: ""
+      refresh:
+        description: "忽略缓存重新下载并重读元数据（true / false）"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -23,9 +32,14 @@ jobs:
       - name: Sync releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SYNC_APP: ${{ inputs.app }}
+          SYNC_REFRESH: ${{ inputs.refresh }}
         run: |
           set +e
-          python3 -I scripts/ipa_source.py sync --dir .
+          args=(--dir .)
+          if [ -n "$SYNC_APP" ]; then args+=(--app "$SYNC_APP"); fi
+          if [ "$SYNC_REFRESH" = "true" ]; then args+=(--refresh); fi
+          python3 -I scripts/ipa_source.py sync "${args[@]}"
           code=$?
           set -e
           echo "sync exit code: $code"
