@@ -195,7 +195,7 @@
     },
     {
       "repo": "varunsalian/debrify",
-      "assetPattern": "^debrify\\-v.*\\.ipa$",
+      "assetPattern": "^debrify\\-v(?!.*(?:tvos|appletv|apple[-_. ]?tv)).*\\.ipa$",
       "prerelease": true
     },
     {

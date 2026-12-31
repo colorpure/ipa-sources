@@ -435,7 +435,10 @@ def _best_ipa_icon(zf, app_dir, pl):
     """在 .app 顶层找 Info.plist 声明过的图标 PNG，取像素最大的那张。"""
     roots = set()
     for key in ("CFBundleIcons", "CFBundleIcons~ipad"):
-        primary = (pl.get(key) or {}).get("CFBundlePrimaryIcon") or {}
+        icons = pl.get(key)
+        primary = icons.get("CFBundlePrimaryIcon") if isinstance(icons, dict) else None
+        if not isinstance(primary, dict):
+            primary = {}          # 有的包把 CFBundlePrimaryIcon 写成字符串，不能当字典用
         for item in primary.get("CFBundleIconFiles") or []:
             roots.add(re.split(r"[@~]", _text(item))[0].removesuffix(".png"))
         if primary.get("CFBundleIconName"):
@@ -1567,11 +1570,12 @@ def cmd_add(a):
                 raise UserError(f"--{arg.replace('_', '-')} 要写成 26.0 这样的版本号，收到：{value}")
             entry[key] = value
 
-    # 同仓库多条：tag / asset 完全相同才算「同一条」，否则当作新增一条
+    # 同仓库多条：tag / asset 不同就是两条不同的 App；带 --replace 时按仓库（或直链）覆盖已有那条
     patterns = (entry.get("tagPattern"), entry.get("assetPattern"))
     key = key_of(entry, cfg)
     idx = next((i for i, old in enumerate(cfg["apps"]) if key_of(old, cfg) == key), None)
-    if idx is not None and patterns == (cfg["apps"][idx].get("tagPattern"), cfg["apps"][idx].get("assetPattern")):
+    if idx is not None and (a.replace or patterns == (cfg["apps"][idx].get("tagPattern"),
+                                                     cfg["apps"][idx].get("assetPattern"))):
         if not a.replace:
             raise UserError(f"{key} 已经在源里；要改它的设置请加 --replace")
         merged = dict(cfg["apps"][idx])
