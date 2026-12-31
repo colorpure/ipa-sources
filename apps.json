@@ -1355,6 +1355,31 @@
       ]
     },
     {
+      "name": "Debrify",
+      "bundleIdentifier": "com.varunsalian.debrify",
+      "developerName": "varunsalian",
+      "subtitle": "Your personal media hub — browse, stream, and organize media from your own…",
+      "localizedDescription": "Your personal media hub — browse, stream, and organize media from your own services and servers, with a cinematic built-in player. Android, Android TV, iOS, Windows, macOS, and Linux.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.varunsalian.debrify.png",
+      "version": "0.11.3.1",
+      "versionDate": "2026-11-24T14:07:46Z",
+      "downloadURL": "https://github.com/varunsalian/debrify/releases/download/v0.11.3-alpha.1/debrify-v0.11.3-alpha.1-unsigned.ipa",
+      "size": 39981676,
+      "versions": [
+        {
+          "version": "0.11.3.1",
+          "buildVersion": "66",
+          "buildNumber": "66",
+          "date": "2026-11-24T14:07:46Z",
+          "size": 39981676,
+          "sha256": "10be91fb5bf68e55d129d5bd4052019fb1b0c50d25bd43e74d42554a29371e7c",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/varunsalian/debrify/releases/download/v0.11.3-alpha.1/debrify-v0.11.3-alpha.1-unsigned.ipa",
+          "localizedDescription": "> ⚠️ Alpha build — this release is for early testers only. Take a backup before upgrading, expect rough edges, and please report anything broken. Regular users should wait for the upcoming beta.\n\n⚽ Sports\n- New Match stats page. Open a match on the Sports board and choose Match stats to see:\n  - a win-probability chart once play starts, or the matchup predictor before kick-off\n  - team stats side by side\n  - game leaders, or season leaders before kick-off\n  - each team's last five results\n- Covers two-team leagues: football, NFL, NBA, NHL, MLB, college and rugby. Not every sport gets every section. Football has no win probability, for example.\n- Live matches refresh by themselves while the page is open. A page left open before kick-off switches to live when the match starts.\n- Works with a TV remote, and uses two columns on big screens.\n- Respects Hide scores: with it on, stats stay hidden until you choose to show them.\n\n📺 Simkl\n- Anime in Continue Watching now loads and plays. Since the last alpha, anime rows showed up without their details, and no sources were found when you pressed Play. Simkl lists anime without their IMDb ids, which details and sources need. Debrify now looks those up, so anime rows open, show their episodes and play.\n- Shows that share an id keep separate rows. For example, *JoJo* and *Steel Ball Run* no longer merge into one."
+        }
+      ]
+    },
+    {
       "name": "ICO",
       "bundleIdentifier": "com.defnf.icopc",
       "developerName": "nathanialf",
@@ -3246,6 +3271,31 @@
       ]
     },
     {
+      "name": "TVContainer",
+      "bundleIdentifier": "com.hubzzzgr.tvcontainer",
+      "developerName": "hubzzzgr",
+      "subtitle": "LiveContainer port to Apple TV/tvOS",
+      "localizedDescription": "LiveContainer port to Apple TV/tvOS",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.hubzzzgr.tvcontainer.png",
+      "version": "1.0.6",
+      "versionDate": "2026-11-11T23:09:41Z",
+      "downloadURL": "https://github.com/hubzzzgr/TVContainer/releases/download/1.0/TVContainer.ipa",
+      "size": 5323157,
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "7",
+          "buildNumber": "7",
+          "date": "2026-11-11T23:09:41Z",
+          "size": 5323157,
+          "sha256": "3afb362576b9d213dea35f389e9de82c26ca0aa9aa1278fd0f4495601853dc1b",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/hubzzzgr/TVContainer/releases/download/1.0/TVContainer.ipa",
+          "localizedDescription": "TVContainer 1.0 for Apple TV / tvOS.\n\nUnlimited sideloading on Apple TV!\n\nSideload onto apple tv using SideTVstore or the tool of your choice (https://github.com/hubzzzgr/SideStore-tvOS)\n\nSHA-256 (TVContainer.ipa): 3afb362576b9d213dea35f389e9de82c26ca0aa9aa1278fd0f4495601853dc1b"
+        }
+      ]
+    },
+    {
       "name": "EspressU",
       "bundleIdentifier": "dev.espressu.EspressU",
       "developerName": "EspressU",
@@ -3687,6 +3737,1247 @@
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.64/Decryptonite-0.8.64.ipa",
           "localizedDescription": "Decryptonite 0.8.64\n\n- Sign-in fixed — Apple changed sign-in on Dec 25 and new sign-ins were failing with \"Your account information was entered incorrectly\" even with the correct password. Fixed — update if you can't sign in.\n- Pairing, Tunnel & Wi-Fi redesigned — new cards with clear status and actions.\n- JIT — Open Tunnel button takes you straight to the Tunnel card.\n- Downloads & Decrypted — rows now show the app's real icon.\n- Helper — new icon, and while it works it now says to stay on that screen until it finishes.\n\nUnsigned IPA — sign it with your own certificate. Free, no VIP."
+        }
+      ]
+    },
+    {
+      "name": "TendieMaker",
+      "bundleIdentifier": "com.tendiemaker.app",
+      "developerName": "mikevillarroel",
+      "localizedDescription": "TendieMaker 1.1.2\n\nAnimated lock-screen wallpapers (tendies), created and flashed right from your iPhone.\n\nWhat's new\n\n- Pack 4 — 10 new tendies (Banana, Cyberpunk, Fogata, I_C_U, Internals, Kal-El, Matrix, Ronin, Spiderman, eyecu), now in their own pack in the Online Gallery, full quality.\n- Gallery + Online Gallery — your library and the premade packs in one place, with search and pack tabs.\n- Passcode Keys designer — photo per key, saved themes, export/import .passthm files.\n- Themes, Accent & Glass — recolor the whole app, glass appearance, bottom-bar styles with auto-hide.\n- Video picker — choose from Photos or Files.\n- App icons — 6 icons to pick from in Settings.\n- Tunnel wording updated: built-in tunnel, or use TunnelBox.\n\nFree. No accounts, no subscriptions. Requires iOS 17+.\n\nSign with BuildBox, ESign, SideStore or AltStore. The built-in tunnel needs a developer-certificate signature; other signatures can use TunnelBox.\n\n> Note: TendieMaker now uses the bundle ID com.tendiemaker.app, so 1.1.2 installs as a new app next to your previous TendieMaker instead of updating it in place. Your tendies stay in the old app — export/import them, then delete the old one.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.tendiemaker.app.png",
+      "version": "1.1.2",
+      "versionDate": "2026-12-22T17:15:41Z",
+      "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+      "size": 108613970,
+      "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "60",
+          "buildNumber": "60",
+          "date": "2026-12-22T17:15:41Z",
+          "size": 108613970,
+          "sha256": "74bf173f7676e9706fb1c54e7e18c6400a7f9bcfb43d25e70b160c893daae9c7",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+          "localizedDescription": "TendieMaker 1.1.2\n\nAnimated lock-screen wallpapers (tendies), created and flashed right from your iPhone.\n\nWhat's new\n\n- Pack 4 — 10 new tendies (Banana, Cyberpunk, Fogata, I_C_U, Internals, Kal-El, Matrix, Ronin, Spiderman, eyecu), now in their own pack in the Online Gallery, full quality.\n- Gallery + Online Gallery — your library and the premade packs in one place, with search and pack tabs.\n- Passcode Keys designer — photo per key, saved themes, export/import .passthm files.\n- Themes, Accent & Glass — recolor the whole app, glass appearance, bottom-bar styles with auto-hide.\n- Video picker — choose from Photos or Files.\n- App icons — 6 icons to pick from in Settings.\n- Tunnel wording updated: built-in tunnel, or use TunnelBox.\n\nFree. No accounts, no subscriptions. Requires iOS 17+.\n\nSign with BuildBox, ESign, SideStore or AltStore. The built-in tunnel needs a developer-certificate signature; other signatures can use TunnelBox.\n\n> Note: TendieMaker now uses the bundle ID com.tendiemaker.app, so 1.1.2 installs as a new app next to your previous TendieMaker instead of updating it in place. Your tendies stay in the old app — export/import them, then delete the old one."
+        }
+      ]
+    },
+    {
+      "name": "SM64CoopDX",
+      "bundleIdentifier": "com.sm64coopdx.ios",
+      "developerName": "LeoManrique",
+      "subtitle": "iOS and iPadOS port of sm64coopdx",
+      "localizedDescription": "iOS and iPadOS port of sm64coopdx",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.sm64coopdx.ios.png",
+      "version": "151.1.0",
+      "versionDate": "2026-09-19T22:59:03Z",
+      "downloadURL": "https://github.com/LeoManrique/sm64coopdx-ios/releases/download/v151.1.0/sm64coopdx.ipa",
+      "size": 9790397,
+      "versions": [
+        {
+          "version": "151.1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-09-19T22:59:03Z",
+          "size": 9790397,
+          "sha256": "7ac5ffc5aa96426ec9e5e33ace5e6e0cf3d8c139c9218d2c4c9196b17300e840",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/LeoManrique/sm64coopdx-ios/releases/download/v151.1.0/sm64coopdx.ipa",
+          "localizedDescription": "SM64CoopDX iOS Port - iOS 27, Keyboards and DynOS Folder\n\nChanges\n- Added support for iOS 27.\n- Fixed Bluetooth keyboards producing no input.\n- Added the DynOS folder support.\n\nInstallation\nSideload the IPA\nDownload the .ipa and sideload using AltStore, SideStore, or similar tools.\n\nRequirements\n- iOS 15.0+\n- ARM64 device (iPhone/iPad)\n- A base ROM is required for first launch"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Unleashed",
+      "bundleIdentifier": "com.devz.sonicunleashed",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "An iOS port of the Xbox 360 version of Sonic Unleashed created through the…",
+      "localizedDescription": "An iOS port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.sonicunleashed.png",
+      "version": "1.1.0",
+      "versionDate": "2026-10-12T19:57:45Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/UnleashedRecompilediOS/releases/download/v1.1.0/SonicUnleashed_iOS_v1.1.0.ipa",
+      "size": 55943360,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "1.1.0",
+          "buildNumber": "1.1.0",
+          "date": "2026-10-12T19:57:45Z",
+          "size": 55943360,
+          "sha256": "01922af57e83993baf45253ea4e7815b095ebee89b8e345aa1eb5a245a232c81",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/UnleashedRecompilediOS/releases/download/v1.1.0/SonicUnleashed_iOS_v1.1.0.ipa",
+          "localizedDescription": "Sonic Unleashed for iOS v1.1.0 — Native Mod Manager\n\nChangelog\n\n- Added a native startup mod manager with folder import through Files.\n- Enable or disable mods, reorder priority, and preserve selections across launches.\n- Check dependency IDs and minimum numeric versions before starting.\n- Toggle the built-in game codes from the manager.\n- Connect selections to the existing asset replacements, append archives, loose files, UMM merges, and mod save redirection.\n- Display unsupported DLL and custom HMM script requirements.\n- Confine mod include/save paths and reject symbolic links.\n- Compile the game Metal shader cache for iOS 15 with the iPhone SDK.\n- Target iOS 15 for bundled dependencies and use numeric bundle versions.\n- Add an IPA packaging helper for builds made with the Ninja preset.\n\nInstall and use\n\nDownload SonicUnleashed_iOS_v1.1.0.ipa and re-sign it with your sideloading tool before installation. This IPA has an ad-hoc signature and no Apple provisioning profile. Supply your own runtime game assets through Files.\n\nExtract an Unleashed Recompiled mod, launch the app, tap Import folder, and select the folder containing mod.ini. Enable it, set its priority, and tap Play. New imports start disabled. The first mod wins file replacement conflicts.\n\nCompatibility and validation\n\nARM64 iPhone/iPad build targeting iOS 15 or later. DLL plugins and arbitrary HMM scripts need individual iOS ports; this release does not promise compatibility with every mod. There is no online mo…\n\n完整更新说明：https://github.com/DevZer0D4Y/UnleashedRecompilediOS/releases/tag/v1.1.0"
+        }
+      ]
+    },
+    {
+      "name": "MuffinEMU 11.8",
+      "bundleIdentifier": "com.void.muffinemu",
+      "developerName": "MuffinEMU",
+      "subtitle": "MuffinEMU: Wii U emulator for iPhone and iPad, based on Cemu. Free and open…",
+      "localizedDescription": "MuffinEMU: Wii U emulator for iPhone and iPad, based on Cemu. Free and open source, with a Metal renderer and JIT support.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.void.muffinemu.png",
+      "version": "11.8",
+      "versionDate": "2026-11-21T02:18:24Z",
+      "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.8/MuffinEMU-fakesigned.ipa",
+      "size": 133502712,
+      "versions": [
+        {
+          "version": "11.8",
+          "buildVersion": "36",
+          "buildNumber": "36",
+          "date": "2026-11-21T02:18:24Z",
+          "size": 133502712,
+          "sha256": "44b73afd308ba1661c416dd664a1927d4831dccb5ed15c1eb4547c4ed3cfcc9e",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.8/MuffinEMU-fakesigned.ipa",
+          "localizedDescription": "What changed\n\n- Graphic packs and mods: the list no longer goes stale after adding, removing or renaming, big mod sets no longer stall the screen while conflicts are checked, and resumed downloads and odd rules.txt files are handled.\n- Graphic packs and mods got a big polish. Mods now have one load order you can drag to reorder (top wins), mods added from a game cover every region of it, Breath of the Wild .bnp mods show how their merge went and no longer report false conflicts, pages stop jumping back when you turn a pack off, results show as short messages at the bottom, and counts and wording match everywhere.\n- Mods: .bnp mods show where they really load, your mod order survives updating a mod, and a failed add no longer leaves half of it behind.\n- Mods: removing or restoring a mod with many options is much quicker.\n\nMuffinEMU, Wii U emulation for iPhone and iPad, built from commit 2b65cb36660bd915ea81d6cbeff0a0d7800694a9.\n\nMuffinEMU.ipa - SideStore / AltStore / LiveContainer. Unsigned; they re-sign\nwith your own Apple ID at install.\n\nMuffinEMU-fakesigned.ipa - TrollStore or jailbroken only, with the JIT\nentitlements embedded.\n\nThe recompiler needs a JIT enabler (StikJIT, SideStore, LiveContainer) and the\n\"Use the recompiler (JIT)\" switch in Settings; without both it runs the\ninterpreter. MuffinEMU.app.dSYM.zip is only needed to symbolicate a crash report.\n\nMuffinEMU is built on Cemu.\n\nFull changelog: https://github.com/MuffinEMU/Muffin-EMU/compare/v11.7...v11.8"
+        }
+      ]
+    },
+    {
+      "name": "MHGU Recomp",
+      "bundleIdentifier": "com.wisemanchris.mhgurecomp",
+      "developerName": "WiseManChris",
+      "localizedDescription": "Monster Hunter Generations Ultimate Recomp (iOS & iPadOS v1.0.0)\n\nWe are thrilled to present the initial public release of MHGU Recomp for iOS & iPadOS!\n\nThis project brings Capcom's beloved hunting action RPG Monster Hunter Generations Ultimate (Switch v1.4.0) natively to Apple Silicon devices (iPads and iPhones) using ahead-of-time static recompilation. The game runs natively on ARM64 with Apple Metal hardware acceleration via MoltenVK.\n\n---\n\n🚀 Key Highlights & Features\n\n- Native Execution (No JIT Required): \n  - Because all 32-bit Switch ARM instructions are statically recompiled ahead-of-time to native ARM64 code, the app does not need JIT compilers, developer tethering, or debuggers.\n  - Fully compatible with AltStore, Sideloadly, TrollStore, LiveContainer, and standard Apple developer signing.\n- Metal 3 Graphics via MoltenVK:\n  - Full Vulkan 1.2 implementation translating to Apple's Metal API.\n  - Locked 60 FPS at 1080p and higher Retina resolutions on M-series and modern A-series chips.\n- Controller & Keyboard Support:\n  - Full support for Bluetooth and USB gamepads via SDL3 (Nintendo Switch Pro Controller, Joy-Cons, PS5 DualSense, PS4 DualShock 4, Xbox Wireless, Backbone One, etc.).\n  - Hardware keyboard (Magic Keyboard / Smart Folio) support for controls and text input, with intelligent software keyboard suppression when opening overlays.\n- Embedded Mod Extraction (.zip & .7z):\n  - Automatic archive decompression on launch. Drop .zip or .7z archives straight into the mods/ directory via the iOS Files app.\n  - Integrated ANSI-C LZMA SDK decoder natively handles multi-hundred-megabyte archives like the MHGU HD Project (7,600+ textures) directly on device without requiring a PC.\n- Integrated Forge In-Game Overlay:\n  - Built-in Dear ImGui overlay (open with Insert on keyboard or configured shortcut).\n  - Live configuration for .nro code plugins (such as Damage Numbers and Key Quest Markers).\n  - Displays real-time status of all actively mounted RomFS asset mods and file replacement counts.\n- Cross-Save Compatibility:\n  - Drop your existing system and system_backup save files from Nintendo Switch, Ryujinx, or PC recomp into the save/save_0/ folder to continue your journey seamlessly.\n\n---\n\n📦 What's Included in This Release\n\n- MHGURecomp.ipa: The complete sideloadable iOS/iPadOS application bundle.\n\n---\n\n🛠️ Quick Setup Guide\n\n1. Sideload the IPA\n- Download MHGURecomp.ipa below.\n- Sideload it onto your device using your tool of choice (AltStore, Sideloadly, TrollStore, LiveContainer, etc.).\n\n2. Supply Your Game Files\n1. Open the game once on your device to generate its folder structure in the iOS Files app.\n2. In the Files app, open:\n   On My iPad (or On My iPhone) > MHGURecomp > data\n3. Place your legally dumped v1.4.0 game files inside:\n   - data/exefs/ (main, main.npdm, subsdk0, sdk, rtld)\n   - data/romfs/ (nativeNX/...)\n\n3. (Optional) Install Mods\n- Open MHGURecomp > mods in the Files app.\n- Drop your .zip or .7z archives (e.g. Main.7z and Monsters.7z from the MHGU HD Project, or damage-numbers-r27.zip) directly into mods/.\n- Launch the game—archives are automatically extracted, installed, and enabled!\n\n---\n\n👥 Credits & Acknowledgments\n\nThis project is built on the shoulders of giants. We express our deepest gratitude to all the talented developers, reverse engineers, and open-source projects that made this port possible:\n\nCore Project & Recompiler\n- morerokk (GitHub): Creator of the original PC MHGU Recomp project, static recompilation tools, A32/VFP/NEON lifters, generator, and runtime framework.\n- WiseManChris (GitHub): iOS and iPadOS port development, MoltenVK Metal pipeline integration, 4GB dynamic guest memory space reservation, in-app .7z and .zip mod archive extractors, touchscreen and software keyboard handling, and ongoing maintenance.\n- Upstream Recomp Contributors: Huss31 / Huss3A, Mathieu, Vuze, kzd, DMitsuki, Jose Ignacio Acin Pozo, Kat, and jhuz0.\n\nFoundation & Architecture Roots\n- Peiikai & LAS Recomp (GitHub): The foundational runtime kernel, IPC services, loader, guest dispatch, NVN graphics objects, and Maxwell shader translator adapted for 32-bit ARM.\n- The nxnative project (GitHub): Architecture, Switch system headers, front_ios, and software keyboard reference (swkbd.c).\n- The Ryujinx Team (ryujinx.org): Reverse-engineering research and code references for the Switch audio renderer (VoiceState, DataSourceHelper, reverb, aux buffers, I3DL2 reverb) and Maxwell instruction decoders (InstDecoders, InstXmad, InstHadd2).\n- The yuzu & Skyline Teams (GitHub): Switch IPC service documentation, REV4 audio splitters, and the base architecture for the Forge plugin system.\n- The libnx & Switchbrew Teams (GitHub): Definitions, system calls, IPC protocol layouts, and Nintendo Switch homebrew toolchains.\n- SciresM & The Atmosphère Team (GitHub): Cheat code parsing engine and RomFS virtual layering architecture.\n\nModding Ecosystem & Community\n- Fexty (GitHub) & jeffi2287: Creators of the Forge mod loader, guest code hook engine, and in-game Dear ImGui overlay.\n- Monkbreh (GitHub): Creator of the MHGU HD Project, providing the comprehensive ESRGAN remastered textures and UI assets.\n- PurplefinNeptuna: Creator of the indispensable Key Quest Markers mod.\n- Luckyguess: Creator of the MHGU Arc tools and editor.\n\nLibraries & Technology\n- The Khronos Group & The MoltenVK Team (GitHub): For the Vulkan 1.2 on Metal 3 translation layer enabling graphics acceleration on iOS.\n- libsdl-org (Sam Lantinga and contributors) (GitHub): For SDL3, providing iOS windowing, Metal view integration, and Bluetooth gamepad input.\n- Igor Pavlov & The 7-Zip Team (7-zip.org): For the official ANSI-C LZMA SDK decoder powering the in-app 7z archive extractor.\n- Rich Geldreich, Martin Raiber, Tenacious Software LLC, RAD Game Tools, Valve Software: For miniz, the lightweight lossless compression library.\n- Omar Cornut & Dear ImGui Contributors (GitHub): For the Dear ImGui in-game overlay.\n- Stephan Dilly (Git…",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.wisemanchris.mhgurecomp.png",
+      "version": "1.0.0",
+      "versionDate": "2026-10-29T23:12:23Z",
+      "downloadURL": "https://github.com/WiseManChris/MHGURecomp-iOS/releases/download/v1.0.0-ios/MHGURecomp.ipa",
+      "size": 36168167,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-10-29T23:12:23Z",
+          "size": 36168167,
+          "sha256": "3093e42f18d260c2975c7be0d93a01e23454fdedca59b300c299eda3131c5aae",
+          "downloadURL": "https://github.com/WiseManChris/MHGURecomp-iOS/releases/download/v1.0.0-ios/MHGURecomp.ipa",
+          "localizedDescription": "Monster Hunter Generations Ultimate Recomp (iOS & iPadOS v1.0.0)\n\nWe are thrilled to present the initial public release of MHGU Recomp for iOS & iPadOS!\n\nThis project brings Capcom's beloved hunting action RPG Monster Hunter Generations Ultimate (Switch v1.4.0) natively to Apple Silicon devices (iPads and iPhones) using ahead-of-time static recompilation. The game runs natively on ARM64 with Apple Metal hardware acceleration via MoltenVK.\n\n---\n\n🚀 Key Highlights & Features\n\n- Native Execution (No JIT Required): \n  - Because all 32-bit Switch ARM instructions are statically recompiled ahead-of-time to native ARM64 code, the app does not need JIT compilers, developer tethering, or debuggers.\n  - Fully compatible with AltStore, Sideloadly, TrollStore, LiveContainer, and standard Apple developer signing.\n- Metal 3 Graphics via MoltenVK:\n  - Full Vulkan 1.2 implementation translating to Apple's Metal API.\n  - Locked 60 FPS at 1080p and higher Retina resolutions on M-series and modern A-series chips.\n- Controller & Keyboard Support:\n  - Full support for Bluetooth and USB gamepads via SDL3 (Nintendo Switch Pro Controller, Joy-Cons, PS5 DualSense, PS4 DualShock 4, Xbox Wireless, Backbone One, etc.).\n  - Hardware keyboard (Magic Keyboard / Smart Folio) support for controls and text input, with intelligent software keyboard suppression when opening overlays.\n- Embedded Mod Extraction (.zip & .7z):\n  - Automatic archive decompression on launch. Drop .zip or .7z archives straight into the…\n\n完整更新说明：https://github.com/WiseManChris/MHGURecomp-iOS/releases/tag/v1.0.0-ios"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons Game",
+      "bundleIdentifier": "com.devz.simpsons",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "A recomp of the The Simpsons Game (2007) from the Xbox 360 using RexGlue for iOS",
+      "localizedDescription": "A recomp of the The Simpsons Game (2007) from the Xbox 360 using RexGlue for iOS",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.simpsons.png",
+      "version": "0.2.4",
+      "versionDate": "2026-10-08T17:06:44Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/TheSimpsonsGame-iOS/releases/download/v0.2.4/TheSimpsonsGame-v0.2.4.ipa",
+      "size": 30273313,
+      "versions": [
+        {
+          "version": "0.2.4",
+          "buildVersion": "6",
+          "buildNumber": "6",
+          "date": "2026-10-08T17:06:44Z",
+          "size": 30273313,
+          "sha256": "343aefc87a3e016f45af5ac0fbe3de1cd28e9786e4b31b45315fd0ef4603d0aa",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/TheSimpsonsGame-iOS/releases/download/v0.2.4/TheSimpsonsGame-v0.2.4.ipa",
+          "localizedDescription": "First release, the port has got enhanced improvements, that's why it's release got delayed."
+        }
+      ]
+    },
+    {
+      "name": "Simpsons Hit & Run",
+      "bundleIdentifier": "com.c4rlox.simpsons.ios",
+      "developerName": "creeper4004",
+      "subtitle": "Unofficial iOS port of The Simpsons: Hit & Run, adapted from the community…",
+      "localizedDescription": "Unofficial iOS port of The Simpsons: Hit & Run, adapted from the community Android port.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.c4rlox.simpsons.ios.png",
+      "version": "0.2",
+      "versionDate": "2026-10-12T01:46:25Z",
+      "downloadURL": "https://github.com/creeper4004/The-Simpsons-Hit-and-Run-iOS/releases/download/v0.2/Simpsons-Hit-and-Run-iOS-0.2.ipa",
+      "size": 12454045,
+      "versions": [
+        {
+          "version": "0.2",
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "date": "2026-10-12T01:46:25Z",
+          "size": 12454045,
+          "sha256": "62acaebf1dd613bc1a25c3c9c7a1a2905821c20aab1506633a4c782dc8f2c96a",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/creeper4004/The-Simpsons-Hit-and-Run-iOS/releases/download/v0.2/Simpsons-Hit-and-Run-iOS-0.2.ipa",
+          "localizedDescription": "Version 0.2 adds a native setup launcher and the first settings pass, plus the controller and New Game renderer fixes.\n\nWhat's new\n\n- Import your retail PC game folder through Files; check startup files and select Play.\n- Touch-button and pressed-button opacity sliders.\n- Controller visibility: Automatic, Always show or Always hide. Hidden controls also stop accepting touch input.\n- Horizontal/vertical touch-camera sensitivity and invert-Y preference.\n- Optional compact FPS and average frame-interval display.\n- Basic logging by default; opt into Detailed for performance samples and bounded traces.\n- Export a diagnostic report or clear logs with confirmation.\n- Back up and export existing save slots without replacing the originals.\n- Settings reset preserves saves, game data and custom button layouts.\n- App icon for iPhone/iPad.\n- Includes IndecentDad's physical-controller visibility fix and the MGL texture-deletion fix for the New Game/front-end crash.\n\nDownloads and installation\n\nSimpsons-Hit-and-Run-iOS-0.2.ipa is an unsigned arm64 iPhone/iPad build, version 0.2 (build 2), targeting iOS 15.0 or later. Sign it with your own Apple account using a compatible sideloading tool. This is not an App Store or universally signed IPA.\n\nNo retail game files are included. This is the PAL/EFIGS PC-data build. Import your own compatible installed retail PC game folder using the launcher, or transfer it into Documents/game through Files/Finder. Console ISOs and ZIP import are not supported…\n\n完整更新说明：https://github.com/creeper4004/The-Simpsons-Hit-and-Run-iOS/releases/tag/v0.2"
+        }
+      ]
+    },
+    {
+      "name": "ModShelf",
+      "bundleIdentifier": "com.shplash.modshelf",
+      "developerName": "shplash",
+      "subtitle": "Steam Workshop downloader for iOS",
+      "localizedDescription": "Steam Workshop downloader for iOS",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.shplash.modshelf.png",
+      "version": "1.1.3",
+      "versionDate": "2026-11-02T22:47:46Z",
+      "downloadURL": "https://github.com/shplash/ModShelf/releases/download/v1.1.3/ModShelf-v1.1.3.ipa",
+      "size": 5004856,
+      "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "304",
+          "buildNumber": "304",
+          "date": "2026-11-02T22:47:46Z",
+          "size": 5004856,
+          "sha256": "db08c6ea79be0616e98fbb943e68442690be6bdf5b1c205697db0675c455aa9f",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/shplash/ModShelf/releases/download/v1.1.3/ModShelf-v1.1.3.ipa",
+          "localizedDescription": "What’s New\n\nMods install with their folders intact again, and update checks are much quicker.  \n\nChanges \n- Mods unpack into their published folders again, and any that Files hid in its bin are put back \n- Checking for updates asks Steam once for the whole library, and validates the files in the same pass \n - Reinstall all, in the library menu, queues every mod you have added"
+        }
+      ]
+    },
+    {
+      "name": "77U",
+      "bundleIdentifier": "com.77emul.app",
+      "developerName": "77emul",
+      "subtitle": "77U is an open-source Wii U emulator for iPhone and iPad (iOS/iPadOS), based on…",
+      "localizedDescription": "77U is an open-source Wii U emulator for iPhone and iPad (iOS/iPadOS), based on Cemu, with native Metal graphics, optional JIT, frame generation and controller support.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.77emul.app.png",
+      "version": "0.1.0",
+      "versionDate": "2026-11-23T14:26:28Z",
+      "downloadURL": "https://github.com/77emul/77U-BETA/releases/download/v0.1.0-beta.3/77U-iOS-iPadOS-0.1.0-1056.ipa",
+      "size": 30225537,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1056",
+          "buildNumber": "1056",
+          "date": "2026-11-23T14:26:28Z",
+          "size": 30225537,
+          "sha256": "739e5275adad7c2f3dc1bfee870c985c2c1982aad91b2b43013f37e929a753c4",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/77emul/77U-BETA/releases/download/v0.1.0-beta.3/77U-iOS-iPadOS-0.1.0-1056.ipa",
+          "localizedDescription": "77U Beta 3 (build 1056) is a Cemu-based Wii U emulator for iPhone and iPad. It requires iOS or iPadOS 26 or later. We recommend a device with at least 8 GB of RAM.\n\nPerformance and fixes\n\n- Frame generation is much better in The Legend of Zelda: Breath of the Wild. It can display up to 120 FPS on high-end devices and reach 60 FPS on some mid-range devices. The original game targets 30 FPS. The higher figures include generated frames and vary by device, settings, and scene.\n- Games run better and crash less often, including Breath of the Wild on older supported devices with an A16 chip or newer.\n- Added an Exit game button.\n- Fixed a crash in Paper Mario: Color Splash and a glitch that made water appear white in Breath of the Wild.\n\nMake the menu yours\n\nChoose a photo or looping video from Photos or Files and import your own menu music in Theme & appearance. Browse your games as covers or a grid, and choose the folder 77U opens by default.\n\nSetup now opens full screen on iPhone and iPad, with Set up later in the top-left corner. On supported devices, you can download the optional cover-upscaling model from Setup or Settings → Graphics → Cover enhancement. 77U verifies the download and saves it locally. The IPA contains no model weights.\n\nInstall and play\n\n1. Download the IPA and sign it with your own Apple account using a compatible sideloading tool. Your signing method determines which helper extensions are available.\n2. Open Add games and choose an extracted Wii U game folde…\n\n完整更新说明：https://github.com/77emul/77U-BETA/releases/tag/v0.1.0-beta.3"
+        }
+      ]
+    },
+    {
+      "name": "NX Horizon",
+      "bundleIdentifier": "com.cesargarza.nxhorizon",
+      "developerName": "CesarGarza55",
+      "localizedDescription": "Full Changelog: https://github.com/CesarGarza55/NXHorizon/compare/v1.0.2...v1.0.3",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.cesargarza.nxhorizon.png",
+      "version": "1.0.3",
+      "versionDate": "2026-11-13T23:00:29Z",
+      "downloadURL": "https://github.com/CesarGarza55/NXHorizon/releases/download/v1.0.3/NXHorizon-unsigned.ipa",
+      "size": 14218232,
+      "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-13T23:00:29Z",
+          "size": 14218232,
+          "sha256": "c7e20067192ab99d7c0a87cd1c11bd61ff04079f908cbb4bcf705b9ad0426058",
+          "minOSVersion": "16.4",
+          "downloadURL": "https://github.com/CesarGarza55/NXHorizon/releases/download/v1.0.3/NXHorizon-unsigned.ipa",
+          "localizedDescription": "Full Changelog: https://github.com/CesarGarza55/NXHorizon/compare/v1.0.2...v1.0.3"
+        }
+      ]
+    },
+    {
+      "name": "MaxPS4",
+      "bundleIdentifier": "com.enermaxfr.maxps4",
+      "developerName": "MaxFRdev",
+      "subtitle": "Emulator PS4",
+      "localizedDescription": "Emulator PS4",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.enermaxfr.maxps4.png",
+      "version": "0.5.1",
+      "versionDate": "2026-11-16T10:05:10Z",
+      "downloadURL": "https://github.com/MaxFRdev/MaxPS4/releases/download/v0.5.2-beta/MaxPS4-FEXCore-SideStore.ipa",
+      "size": 6728350,
+      "versions": [
+        {
+          "version": "0.5.1",
+          "buildVersion": "1000187",
+          "buildNumber": "1000187",
+          "date": "2026-11-16T10:05:10Z",
+          "size": 6728350,
+          "sha256": "7399019711ff9808ed72a248cf6759f967d9230c19a6c5487a8779c58768294f",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/MaxFRdev/MaxPS4/releases/download/v0.5.2-beta/MaxPS4-FEXCore-SideStore.ipa",
+          "localizedDescription": "What's Changed\n* Rendu 3D : test de profondeur, dessins de profondeur seule et culling dans Metal by @MaxFRdev in https://github.com/MaxFRdev/MaxPS4/pull/284\n* Rendu 3D : cibles couleur 16 bits flottant et autres formats dans Metal by @MaxFRdev in https://github.com/MaxFRdev/MaxPS4/pull/285\n* diag: opt-in HLE and frame-interval timing for MK 55-60 FPS jitter (#293) by @MaxFRdev in https://github.com/MaxFRdev/MaxPS4/pull/294\n* diag: trace Metal frame pacing for Mortal Kombat by @MaxFRdev in https://github.com/MaxFRdev/MaxPS4/pull/295\n* Integration: MK Trilogy PRX loading and hybrid local multiplayer by @MaxFRdev in https://github.com/MaxFRdev/MaxPS4/pull/313\n* diag(fex): trace ExitFunctionLink to test JIT buffer reuse (H2/H3) — #296 by @MaxFRdev in https://github.com/MaxFRdev/MaxPS4/pull/305\n* ci: build FEXCore SideStore IPA after every main merge by @MaxFRdev in https://github.com/MaxFRdev/MaxPS4/pull/314\n\nFull Changelog: https://github.com/MaxFRdev/MaxPS4/compare/v0.5.1...v0.5.2-beta"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank (NTSC)",
+      "bundleIdentifier": "dev.openrac.rac1-ntsc",
+      "developerName": "SubhanHabib",
+      "localizedDescription": "Fixes the crash when picking your disc image with Choose disc image….\n\nRatchet & Clank (NTSC, SCUS_971.99) on iPhone and iPad, iOS 17 or newer. Bring your own disc: no game files are included. See the README to install it and add your game.\n\nThe IPA is experimental: sideload it with AltStore, SideStore or Sideloadly. Building it yourself is the tested way (port/ios/README.md).",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.openrac.rac1-ntsc.png",
+      "version": "1.0",
+      "versionDate": "2026-11-07T19:11:59Z",
+      "downloadURL": "https://github.com/SubhanHabib/OpenRAC-iOS/releases/download/v0.1.1/OpenRAC_rac1-ntsc_0.1.1_ios.ipa",
+      "size": 29137796,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-07T19:11:59Z",
+          "size": 29137796,
+          "sha256": "302d5b0583c80d01b8deb011b7b7ab3fcaed547a2604d936ed4b51e201682086",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/SubhanHabib/OpenRAC-iOS/releases/download/v0.1.1/OpenRAC_rac1-ntsc_0.1.1_ios.ipa",
+          "localizedDescription": "Fixes the crash when picking your disc image with Choose disc image….\n\nRatchet & Clank (NTSC, SCUS_971.99) on iPhone and iPad, iOS 17 or newer. Bring your own disc: no game files are included. See the README to install it and add your game.\n\nThe IPA is experimental: sideload it with AltStore, SideStore or Sideloadly. Building it yourself is the tested way (port/ios/README.md)."
+        }
+      ]
+    },
+    {
+      "name": "Mega Man 64",
+      "bundleIdentifier": "com.devz.megaman64",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unofficial Mega Man 64 Recompiled mobile port for Android and iOS, with…",
+      "localizedDescription": "Unofficial Mega Man 64 Recompiled mobile port for Android and iOS, with editable touch controls and controller support. Bring your own USA ROM.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.megaman64.png",
+      "version": "0.9.1",
+      "versionDate": "2026-10-13T17:45:33Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile/releases/download/v0.9.1-mobile.1/MegaMan64-iOS-v0.9.1-mobile.1.ipa",
+      "size": 15317212,
+      "versions": [
+        {
+          "version": "0.9.1",
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "date": "2026-10-13T17:45:33Z",
+          "size": 15317212,
+          "sha256": "d9b2044cdc5348d282a5b379d197313305157b512a93cf5ffbe1eea11a2ea287",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile/releases/download/v0.9.1-mobile.1/MegaMan64-iOS-v0.9.1-mobile.1.ipa",
+          "localizedDescription": "Android and iOS mobile builds of Mega Man 64: Recompiled.\n\n- Editable gameplay and menu touch pads: movement stick, N64 buttons, position/size/opacity/color controls, and GAME PAD / MENU PAD switching.\n- SDL USB/Bluetooth controller support and configurable bindings.\n- Mobile renderer fixes, Android Vulkan surface/descriptor handling, and iOS screenshot/notification size restoration.\n- Persistent USA FlashRAM saves, atomic replacement, backup writes, and background save flushing.\n- The supplied Mega Man 64 artwork is now the app icon on both platforms.\n- Both application IDs are com.devz.megaman64, matching the other ports' naming convention.\n\nDownloads: install the ARM64 APK on Android 8.0+ with a compatible Vulkan GPU. Sign the ARM64 IPA for your own iOS 16+ device using eSign or another signing tool. The IPA contains no personal certificate or provisioning profile. SHA256SUMS.txt covers both downloads.\n\nROM: supply your own Mega Man 64 USA ROM through the launcher. .z64, .v64, and .n64 byte orders are accepted. Japanese Rockman DASH gameplay is not supported by this USA recompilation; the loader reports that limitation. No ROM or save data is bundled.\n\nExisting saves: the new IDs create separate app storage. Back up the old app's config/saves folder before changing builds, preserve filenames, and keep the old app installed until the backup is safe. Storage locations and restoration limits are described in MOBILE.md. Saves are not automatically migrated between different ID…\n\n完整更新说明：https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile/releases/tag/v0.9.1-mobile.1"
+        }
+      ]
+    },
+    {
+      "name": "OpenTTDPad",
+      "bundleIdentifier": "com.chrissotraidis.openttdpad",
+      "developerName": "chrissotraidis",
+      "subtitle": "OpenTTD, native on iPad: touch-first construction, Pencil, trackpad and…",
+      "localizedDescription": "OpenTTD, native on iPad: touch-first construction, Pencil, trackpad and keyboard, desktop-compatible saves and free content. Unofficial port.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.chrissotraidis.openttdpad.png",
+      "version": "0.2.1",
+      "versionDate": "2026-11-27T00:52:21Z",
+      "downloadURL": "https://github.com/chrissotraidis/OpenTTDPad/releases/download/v0.2.1/OpenTTDPad-unsigned.ipa",
+      "size": 32851607,
+      "versions": [
+        {
+          "version": "0.2.1",
+          "buildVersion": "3",
+          "buildNumber": "3",
+          "date": "2026-11-27T00:52:21Z",
+          "size": 32851607,
+          "sha256": "37eaa10d3ee7ae10d43ef1e1c245f37fc8852b425f535e33a656dacfd63b8d89",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/chrissotraidis/OpenTTDPad/releases/download/v0.2.1/OpenTTDPad-unsigned.ipa",
+          "localizedDescription": "OpenTTDPad 0.2.1: right on a TV\n\nOpenTTDPad 0.2.1 fixes playing on a TV or monitor connected to an iPad.\n\nWhat's new\n\n- Right on a TV. When iPadOS shows OpenTTDPad on a TV or monitor (an extended display), the game now comes up the right way up and fills the screen; the iPad no longer limits it to landscape, which left it rotated or squeezed on the external screen (#13).\n\nInstall\n\n- Download OpenTTDPad-unsigned.ipa below and install it with a sideloading tool that signs it with your Apple ID, such as Sideloadly or AltStore, or sign it yourself with Xcode or devicectl. Install it over 0.2.0 with the same Apple ID; your saves stay.\n- Build it with PadMint on an Apple Silicon Mac with Xcode 26 or newer.\n- Build from source: see Get OpenTTDPad.\n\nRequires an iPad on iPadOS 17 or later. iPhone is not supported.\n\nWhat has been checked\n\n- A development-signed build of this commit on an iPad Pro 12.9-inch (6th generation) connected to a 1280×720 TV, November 2026: installed in place over the existing app with saves kept, opened from PadMint and played.\n- From a clean checkout: scripts/check-local.sh (hygiene, host tests, Simulator UI tests, device build), build-device.sh, package-ipa.sh, package-source-release.sh and verify-release.sh pass. The IPA has the same 198 entries as 0.2.0's.\n- PadMint's player check (Apple's Python, an empty PadMint folder) built the app from the release checkout. Every file below passes PadMint's content audit and the private release gate.\n\nFiles\n\n| File |…\n\n完整更新说明：https://github.com/chrissotraidis/OpenTTDPad/releases/tag/v0.2.1"
+        }
+      ]
+    },
+    {
+      "name": "Better xCloud",
+      "bundleIdentifier": "com.betterxcloud.ios",
+      "developerName": "yashjain8824",
+      "subtitle": "Better xCloud official release resources and web portal (Android, iOS, Web…",
+      "localizedDescription": "Better xCloud official release resources and web portal (Android, iOS, Web, Windows)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.betterxcloud.ios.png",
+      "version": "1.0",
+      "versionDate": "2026-10-28T07:29:17Z",
+      "downloadURL": "https://github.com/yashjain8824/better-xcloud/releases/download/v0.24.2/BetterXCloud_iOS.ipa",
+      "size": 1286097,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-10-28T07:29:17Z",
+          "size": 1286097,
+          "sha256": "74175db269210374fb759bb231f49577fc73eade65d0c924c9f404601007615c",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/yashjain8824/better-xcloud/releases/download/v0.24.2/BetterXCloud_iOS.ipa",
+          "localizedDescription": "﻿## Better xCloud v0.24.2 — Official Release\n\nEnhanced client packages for Xbox Cloud Gaming across Android, iOS, and Web.\n\n📦 Release Assets\n- Android APK: BetterXCloud_v0.24.2_Fixed.apk (7.07 MB)\n  - 1440p / 1080p high bitrate unlock & low latency WebRTC engine\n- iOS / iPadOS IPA: BetterXCloud_iOS.ipa (1.28 MB)\n  - Native iOS application package with controller vibration/haptics dylib\n  - Compatible with AltStore, SideStore, Sideloadly, TrollStore, and Scarlet\n- Browser Userscript: \better-xcloud-optimized.user.js (475 KB)\n  - Optimized extension script for Tampermonkey / Violentmonkey on Chrome, Edge, Safari, Kiwi Browser\n\n---\n🌐 Live Web Portal & Sideloading Instructions: https://yashjain8824.github.io/better-xcloud/"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Generations",
+      "bundleIdentifier": "com.devz.sonicgenerations",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Sonic Generations (Xbox 360) recompiled for iPhone and iPad: 60 FPS, touch…",
+      "localizedDescription": "Sonic Generations (Xbox 360) recompiled for iPhone and iPad: 60 FPS, touch controls, HedgeModManager mods",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.sonicgenerations.png",
+      "version": "1.0.0",
+      "versionDate": "2026-10-25T10:57:01Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/SonicGenerations-iOS/releases/download/v1.0.0/Sonic-Generations-iOS.ipa",
+      "size": 43488206,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "14",
+          "buildNumber": "14",
+          "date": "2026-10-25T10:57:01Z",
+          "size": 43488206,
+          "sha256": "95191959ad44ade508e7f3d0017976f95cf1a4d44ce8e60c29fe5dcbf59f6220",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/SonicGenerations-iOS/releases/download/v1.0.0/Sonic-Generations-iOS.ipa",
+          "localizedDescription": "Sonic Generations (Xbox 360) for iPhone and iPad.\n\n- Unsigned IPA: install it with AltStore, SideStore, Sideloadly, ESign or TrollStore.\n- No game content is included: give the app your own disc image (Choose ISO) or extracted disc files (Files → Sonic Generations → game/).\n- 60 FPS, on-screen touch controls with a layout editor, controller support.\n- HedgeModManager mods: tap MODS in game. Windows DLL/code and PC-only shaders/Havok files are skipped; the rest of a mod loads.\n- iOS 15 or later.\n\nSee the README for setup and settings."
+        }
+      ]
+    },
+    {
+      "name": "Driv3r: Definitive Edition",
+      "bundleIdentifier": "com.bc.driv3rios",
+      "developerName": "b4ttycre4se",
+      "subtitle": "An unofficial iOS port of DRIV3R (PC), bringing the classic open-world driving…",
+      "localizedDescription": "An unofficial iOS port of DRIV3R (PC), bringing the classic open-world driving and action game to iPhone and iPad, complete with custom touch controls, a full-screen city map and a native-style interface.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.bc.driv3rios.png",
+      "version": "1.0.1",
+      "versionDate": "2026-12-22T21:04:12Z",
+      "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+      "size": 227307424,
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1051",
+          "buildNumber": "1051",
+          "date": "2026-12-22T21:04:12Z",
+          "size": 227307424,
+          "sha256": "32dac09cbf72a80685c0a03c05fbf571d36327d5d107e139f9dce8ce2d986099",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+          "localizedDescription": "A small update to the unofficial iPhone and iPad port of DRIV3R (PC), improving the touch controls in story mode. No game files are included.\n\nWhat's in 1.0.1\n\n- Story mission controls: missions that begin on foot now start with the on-foot layout instead of the driving layout.\n- After cutscenes: the controls no longer switch to driving while Tanner is on foot.\n- Cleaner opening cutscene: only the settings, OK and skip buttons are shown.\n\nBefore you install\n\n- Install over your current version. Do not delete the app first, or you will lose your installed game and saves.\n- Needs iOS 18 or later and JIT enabled.\n- New players need their own disc image (ISO) of the European PC release (patched re-release), about 9 GB free and internet for the first install. Other releases are untested.\n\nNotes\n\n- Tested on an iPhone 14 Pro Max only.\n- Later cutscenes may still show the menu buttons.\n- If the controls don't match, get out of the car and back in.\n- Quitting loses unsaved progress.\n- The map has no player marker.\n- Occasional frame drops can happen.\n\nFull instructions and credits"
+        }
+      ]
+    },
+    {
+      "name": "Caterpillar",
+      "bundleIdentifier": "com.sytsu.caterpillar",
+      "developerName": "sytsu",
+      "subtitle": "Native Windows 11 ARM64 on iOS (iPhone Duo) with direct ARM64 JIT, 4KB ASID…",
+      "localizedDescription": "Native Windows 11 ARM64 on iOS (iPhone Duo) with direct ARM64 JIT, 4KB ASID MMU, UEFI/ACPI/NVMe/xHCI/NetKVM, and Surface Laptop Ultra clamshell UI",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.sytsu.caterpillar.png",
+      "version": "1.1",
+      "versionDate": "2026-11-13T12:26:27Z",
+      "downloadURL": "https://github.com/sytsu/Caterpillar/releases/download/v1.1/Caterpillar.ipa",
+      "size": 2277193,
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "3",
+          "buildNumber": "3",
+          "date": "2026-11-13T12:26:27Z",
+          "size": 2277193,
+          "sha256": "68fa1f5fcf0c51579a640c792c787349e10ecc7c00d78d80740b9614bb8369a0",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/sytsu/Caterpillar/releases/download/v1.1/Caterpillar.ipa",
+          "localizedDescription": "Full Changelog: https://github.com/sytsu/Caterpillar/compare/v1.0...v1.1"
+        }
+      ]
+    },
+    {
+      "name": "Dartotsu",
+      "bundleIdentifier": "ani.aayush262.dartotsu",
+      "developerName": "grayankit",
+      "localizedDescription": "Alpha release for ec78b99\n\n● ci: fix commit range between builds with artifact search and release tag fallback [build.all] ~Ankit Grai ֍\n● ci: support direct per-architecture APK download links in Discord ~Ankit Grai ֍\n● chore: bump nix channels.json ~github-actions[bot] ֍",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/ani.aayush262.dartotsu.png",
+      "version": "1.2.1",
+      "versionDate": "2026-11-22T18:20:31Z",
+      "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/ec78b99/Dartotsu-iOS-main.ipa",
+      "size": 87334687,
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "1.2.1",
+          "buildNumber": "1.2.1",
+          "date": "2026-11-22T18:20:31Z",
+          "size": 87334687,
+          "sha256": "ceb6c1533dc095b61ef979c713dd2e7f88434d8b2a4f079610c526d03d939801",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/ec78b99/Dartotsu-iOS-main.ipa",
+          "localizedDescription": "Alpha release for ec78b99\n\n● ci: fix commit range between builds with artifact search and release tag fallback [build.all] ~Ankit Grai ֍\n● ci: support direct per-architecture APK download links in Discord ~Ankit Grai ֍\n● chore: bump nix channels.json ~github-actions[bot] ֍"
+        }
+      ]
+    },
+    {
+      "name": "Ounce",
+      "bundleIdentifier": "dev.ounce-nx.app",
+      "developerName": "Amar-D3V",
+      "subtitle": "Build Switch game ports for iOS on the iPhone itself and play them directly",
+      "localizedDescription": "Build Switch game ports for iOS on the iPhone itself and play them directly",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.ounce-nx.app.png",
+      "version": "0.3",
+      "versionDate": "2026-12-10T19:30:39Z",
+      "downloadURL": "https://github.com/Amar-D3V/Ounce/releases/download/v0.3-alpha/Ounce-v0.3.ipa",
+      "size": 186721922,
+      "versions": [
+        {
+          "version": "0.3",
+          "buildVersion": "9",
+          "buildNumber": "9",
+          "date": "2026-12-10T19:30:39Z",
+          "size": 186721922,
+          "sha256": "831d5b5e936c151197cc76ed3bd466a699f280370ebd5cc2df929349f3466a4c",
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/Amar-D3V/Ounce/releases/download/v0.3-alpha/Ounce-v0.3.ipa",
+          "localizedDescription": "Ounce is still an alpha. Keep your game dumps and keys backed up somewhere else.\n\nNew\n\n- Games from a folder: a second picker opens a folder: one that holds the game's NSP/XCI with its update and DLC, a game dumped as files (base/, updates/, dlc/), or a NUP. A dump or a NUP needs no prod.keys.\n- Import a built game: a game Ounce built on another iPhone or iPad can be imported (its .app from Files › Ounce › Applications, zipped or not, or an IPA). Ounce signs it again for this device; saves stay on the other one.\n- Games that compile shaders while they run (for example Bloodstained: Curse of the Moon) now build on the iPhone: start the game once, then build it again, and Ounce adds the shaders the game saved.\n\nFixed\n\n- \"slice is not valid mach-o file\" for libcapstone.so: some sideloading apps broke a link inside the IPA.\n- Builds stopping at \"iOS shaders\" because the shader translator did not match nxnative's version.\n- Builds from a dump folder stopping at \"pack\" (cp missing) and with \"RomFS changed while packing\".\n- \"No certificate could be made: the Apple ID has its maximum\": Ounce now lists every certificate of the Apple ID, keeps the ones it is signed with, and offers to take its certificate over from SideStore or AltStore when no other can be revoked.\n\nUpdated\n\n- nxnative updated: new ports and fixes, among them Skyrim Anniversary Edition (Switch 2), Kunitsu-Gami, EA SPORTS FC 26, Tony Hawk's Pro Skater 1 + 2, Castlevania Dominus Collection, LIMBO and more. See the game…\n\n完整更新说明：https://github.com/Amar-D3V/Ounce/releases/tag/v0.3-alpha"
+        }
+      ]
+    },
+    {
+      "name": "Arcveil",
+      "bundleIdentifier": "com.arcveil.app",
+      "developerName": "ITZproVenom",
+      "subtitle": "A native Xbox Cloud Gaming frontend. Liquid Glass, controller-first gameplay…",
+      "localizedDescription": "A native Xbox Cloud Gaming frontend. Liquid Glass, controller-first gameplay, and your cloud library in one sleek experience.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.arcveil.app.png",
+      "version": "3.0.52",
+      "versionDate": "2026-12-30T21:06:22Z",
+      "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261230-2105-b7a5db5/Arcveil-unsigned.ipa",
+      "size": 35898596,
+      "versions": [
+        {
+          "version": "3.0.52",
+          "buildVersion": "1063",
+          "buildNumber": "1063",
+          "date": "2026-12-30T21:06:22Z",
+          "size": 35898596,
+          "sha256": "006995b7f266dba12d445374ac0faa12004f8a6c69fa3cb232caa7513637feb8",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261230-2105-b7a5db5/Arcveil-unsigned.ipa",
+          "localizedDescription": "Microsoft email and password sign-in for iPhone and iPad  \n\nChoose Continue with Microsoft to open Microsoft’s hosted email form. If offered, choose Sign-in options → Use your password. Microsoft handles the password and any extra verification. Arcveil continues to Xbox to confirm access. More options keeps direct Xbox sign-in, passkey pairing and private pairing available.\n\nKnown limitation  \nThis build has no registered Microsoft client for Xbox console transfer. A game that requires this authorization at ReadyToConnect will still stop before playback. Signing in again or changing your password cannot resolve that. Arcveil releases the reservation and avoids repeated retries. Games use native WebRTC and Metal.\n\nDownload Arcveil-unsigned.ipa and sign it before installation. Automated tests use simulated accounts. Live Microsoft login and gameplay still need device verification.\n\nBuild and test results · Native player details · #103\n\nIPA SHA-256 006995b7f266dba12d445374ac0faa12004f8a6c69fa3cb232caa7513637feb8"
+        }
+      ]
+    },
+    {
+      "name": "Minecraft Hynis",
+      "bundleIdentifier": "com.mojang.minecraftpe.hynis",
+      "developerName": "mcpebd",
+      "subtitle": "real and true",
+      "localizedDescription": "real and true",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.mojang.minecraftpe.hynis.png",
+      "version": "26.71",
+      "versionDate": "2026-12-26T08:39:25Z",
+      "downloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.71/Minecraft-Hynis%2BHyniSwizzleFPS-26.71.ipa",
+      "size": 392029992,
+      "versions": [
+        {
+          "version": "26.71",
+          "buildVersion": "26.71",
+          "buildNumber": "26.71",
+          "date": "2026-12-26T08:39:25Z",
+          "size": 392029992,
+          "sha256": "4a18564866d5630d0194bfd6bfc40cae5cbe66523aff305339979ab0b7f87e2f",
+          "minOSVersion": "10",
+          "downloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.71/Minecraft-Hynis%2BHyniSwizzleFPS-26.71.ipa",
+          "localizedDescription": "Technical details (click to reveal)\n\n- HynisLoader + HyniSign @ 1425aa5\n- HyniSwizzleFPS @ 253a5c5\n- Removed background music except ambient sounds\n- Info.plist modifications:\n  - CADisableMinimumFrameDurationOnPhone set to true\n  - LSSupportsGameMode set to true\n  - UISupportedDevices removed\n  - CFBundleIdentifier, CFBundleName, CFBundleDisplayName changed accordingly\n \n\nSHA256:\n\n4a18564866d5630d0194bfd6bfc40cae5cbe66523aff305339979ab0b7f87e2f\n\nFile provided by Kyo"
+        }
+      ]
+    },
+    {
+      "name": "Layers",
+      "bundleIdentifier": "com.mikevillarroel.layers",
+      "developerName": "mikevillarroel",
+      "subtitle": "Layers — Home screen overlay app for iOS. Bake icon effects, dock tints, and…",
+      "localizedDescription": "Layers — Home screen overlay app for iOS. Bake icon effects, dock tints, and top bar styles into your wallpaper.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.mikevillarroel.layers.png",
+      "version": "1.0.7",
+      "versionDate": "2026-11-28T15:34:07Z",
+      "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+      "size": 4141702,
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "6",
+          "buildNumber": "6",
+          "date": "2026-11-28T15:34:07Z",
+          "size": 4141702,
+          "sha256": "7af95573a1c187e164d2983b7c54cf4bf1b25e2b865795e662c08c1d91613342",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+          "localizedDescription": "Maintenance update."
+        }
+      ]
+    },
+    {
+      "name": "Votol Loli",
+      "bundleIdentifier": "com.example.votolloli",
+      "developerName": "lolikawai210",
+      "subtitle": "VotolLoli - BLE & SPP Tuning Tool for Votol Controller (Android & IOS App).",
+      "localizedDescription": "VotolLoli - BLE & SPP Tuning Tool for Votol Controller (Android & IOS App).",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.example.votolloli.png",
+      "version": "1.0",
+      "versionDate": "2026-12-28T15:23:54Z",
+      "downloadURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
+      "size": 1749845,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-28T15:23:54Z",
+          "size": 1749845,
+          "sha256": "d31a1ae1f5a61a9fa6ded0e15ae55bb58ee32e2e22cec3362004b8c5d32a0850",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
+          "localizedDescription": "fix lại giao diện"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero III",
+      "bundleIdentifier": "com.bc.gh3ios",
+      "developerName": "b4ttycre4se",
+      "subtitle": "Unofficial iPhone and iPad port of Guitar Hero III: Legends of Rock (PC, USA)…",
+      "localizedDescription": "Unofficial iPhone and iPad port of Guitar Hero III: Legends of Rock (PC, USA) with portrait menus, touch controls, a song browser, online and a native app shell. Plays from your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.bc.gh3ios.png",
+      "version": "1.0.2",
+      "versionDate": "2026-12-18T23:50:38Z",
+      "downloadURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa",
+      "size": 1800808,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "1.0.2",
+          "buildNumber": "1.0.2",
+          "date": "2026-12-18T23:50:38Z",
+          "size": 1800808,
+          "sha256": "6b8240054c51a53cff9777bad2f10e46a9a7097e2fbe46091f2a6ecd29a681fd",
+          "minOSVersion": "14.0",
+          "downloadURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa",
+          "localizedDescription": "Update to the unofficial iPhone and iPad port. This version has a NEW bundle ID, so it installs as a separate app and does not replace your old copy. This is the last time the bundle ID changes: from now on, updates install over your existing copy and your saved game folder and settings are normally kept.\n\nMoving over:\n\n- Install v1.0.2, choose your game folder again, and check it works. Then delete the old copy.\n- Your game progress, settings and downloaded songs are stored inside the old app and do not transfer automatically.\n\nNew:\n\n- Song browser: on the Downloaded Songs tab of the set list, tap FIND MORE SONGS to search and download community guitar charts, which are converted to play in Guitar Hero III. One source is built in by default. It is not available in Career mode.\n- Downloaded Songs: songs you download appear in the set list under Downloaded Songs and play with no internet. You can delete them from the browser.\n- Custom sources: open SOURCE in the browser to change the search and download addresses, so you can use your own site for your own songs.\n\nFixed:\n\n- Loading more songs in the browser no longer jumps back to the top of the list.\n- The port credit on the main menu is now centred at the bottom in landscape, matching portrait.\n- A few small bug fixes and tidy-ups.\n\nNotes:\n\n- You need your own copy of Guitar Hero III (PC, USA). No game files are included.\n- Songs are made and uploaded by the community on other sites. None are included in the app.\n- Downloaded…\n\n完整更新说明：https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/tag/v1.0.2"
+        }
+      ]
+    },
+    {
+      "name": "ETPad",
+      "bundleIdentifier": "com.chrissotraidis.etpad",
+      "developerName": "chrissotraidis",
+      "subtitle": "Wolfenstein: Enemy Territory, native on iPad and Apple silicon Mac: touch and…",
+      "localizedDescription": "Wolfenstein: Enemy Territory, native on iPad and Apple silicon Mac: touch and controller play, live ET: Legacy servers, offline bots and free in-app game data. Unofficial port.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.chrissotraidis.etpad.png",
+      "version": "0.1.1",
+      "versionDate": "2026-11-27T00:23:44Z",
+      "downloadURL": "https://github.com/chrissotraidis/etpad/releases/download/v0.1.1/ETPad-unsigned.ipa",
+      "size": 47353169,
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "buildNumber": "2",
+          "date": "2026-11-27T00:23:44Z",
+          "size": 47353169,
+          "sha256": "27a2ea69ada90d2e5d154fa4eae393d2e9986f44e65b229733fdd7e00b66b1e1",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/chrissotraidis/etpad/releases/download/v0.1.1/ETPad-unsigned.ipa",
+          "localizedDescription": "ETPad 0.1.1\n\nETPad 0.1.1 fixes playing on a TV or monitor connected to an iPad. Wolfenstein: Enemy Territory on iPad, built on ET: Legacy 2.86.2; still a preview.\n\nWhat's new\n\n- Right on a TV. When iPadOS shows ETPad on a TV or monitor (an extended display), the game now comes up the right way up and fills the screen; the iPad no longer limits it to landscape, which left it rotated or squeezed on the external screen (#4).\n- No black screen on a TV. Going full screen used to switch the display's mode, which iPadOS refuses for an external display, so the TV stayed black. ETPad now keeps full screen without switching the screen's mode.\n\nInstall\n\nDownload ETPad-unsigned.ipa and sign it with your own Apple ID using Sideloadly, AltStore or Xcode, or build your own copy with PadMint. Requires iPadOS 16 or later. Bundle ID com.chrissotraidis.etpad, version 0.1.1 (2). Install it over 0.1.0 with the same Apple ID; your game data and settings stay.\n\nChecked\n\n- A development-signed build of this commit on an iPad Pro 12.9-inch (6th generation) connected to a 1280×720 TV, November 2026: installed in place over the existing app with data kept, opened from PadMint and played.\n- PadMint player check (Apple Python 3.9, empty PadMint folder, fresh clone): passed. The IPA, recipe and SHA256SUMS pass padmint audit and the private release gate, and the IPA passes ETPad's package audit. It has the same 3,274 entries as 0.1.0's.\n\nSource and licenses\n\nETPad is GPLv3-or-later, like ET: Legacy. The co…\n\n完整更新说明：https://github.com/chrissotraidis/etpad/releases/tag/v0.1.1"
+        }
+      ]
+    },
+    {
+      "name": "Sonic (2006)",
+      "bundleIdentifier": "com.devz.sonic2006",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "An unofficial iOS port of the Xbox 360 version of Sonic the Hedgehog (2006)…",
+      "localizedDescription": "An unofficial iOS port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.sonic2006.png",
+      "version": "1.0.0",
+      "versionDate": "2026-10-16T17:57:34Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/MarathonRecompilediOS/releases/download/ios-2026-10-16-c/Sonic06-iOS.ipa",
+      "size": 35806088,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1.0.11",
+          "buildNumber": "1.0.11",
+          "date": "2026-10-16T17:57:34Z",
+          "size": 35806088,
+          "sha256": "a4eaa970bee587ffa1ca4dbbe9752b80cb4d9f638cecad4c855a6f91a0a5d522",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/MarathonRecompilediOS/releases/download/ios-2026-10-16-c/Sonic06-iOS.ipa",
+          "localizedDescription": "Build 1.0.11. Install over the existing Sonic (2006) app and keep the bundle ID com.devz.sonic2006. The IPA is unsigned and contains no game files or patches.\n\nSonic '06 Mod Manager patches (.mlua)\nThe mod manager has a new Patches section for patches written for the Sonic '06 Mod Manager, such as Knuxfan24/Sonic-06-Mod-Manager-Patches.\n\n1. Download that repository as a ZIP and extract it in Files.\n2. In the mod manager, tap Import folder and select the extracted folder.\n3. Tap the patches you want, then tap Play.\n\nPatches run at launch on top of your mods. The installed game is never modified. Edited files go to mod-cache/patches and are reused until you change the selection.\n\nWhat works: patches that edit archives, packages (.pkg) or files, and patches that change *data* in the executable. 39 of the 150 patches in Knuxfan24's collection run, for example Disable Fog, Disable Character Stumble, Disable Hint Rings, Disable Music, E3 Timers, Correct Sonic Jump Animation and Opposite Button Prompts. Another 17 already exist as built-in codes.\n\nWhat doesn't (yet):\n- Patches that rewrite game code (82 in that collection) can't run, because the game's code is recompiled ahead of time. Each shows the address it would change, and can be ported as a built-in code.\n- Patches that edit Lua scripts as text (29 of them) need decompiled scripts. The game ships compiled ones.\n\nBoth kinds stay listed with the reason, instead of failing silently.\n\nValidation\nThe ASan/UBSan mod suite passes. I…\n\n完整更新说明：https://github.com/DevZer0D4Y/MarathonRecompilediOS/releases/tag/ios-2026-10-16-c"
+        }
+      ]
+    },
+    {
+      "name": "UT3",
+      "bundleIdentifier": "com.devz.ut3",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unreal Tournament 3 (Xbox 360) recompiled for iPhone and iPad. Bring your own…",
+      "localizedDescription": "Unreal Tournament 3 (Xbox 360) recompiled for iPhone and iPad. Bring your own disc.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.ut3.png",
+      "version": "0.1.0",
+      "versionDate": "2026-10-23T15:22:08Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/UT3-iOS/releases/download/v0.1.0/UT3-iOS.ipa",
+      "size": 28522420,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "17",
+          "buildNumber": "17",
+          "date": "2026-10-23T15:22:08Z",
+          "size": 28522420,
+          "sha256": "1140f82eea83e8595bdb96dda0fe997d4a0a91dbee14d7b9acabd64e487b4feb",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/UT3-iOS/releases/download/v0.1.0/UT3-iOS.ipa",
+          "localizedDescription": "First release of Unreal Tournament 3 for iPhone and iPad.\n\nNo game content is included: you need your own Xbox 360 copy of Unreal Tournament 3.\n\nHow to play\n\n1. Download UT3-iOS.ipa below.\n2. Install it with AltStore, SideStore, Sideloadly, ESign or TrollStore (the IPA is unsigned; the tool signs it).\n3. Dump your own Unreal Tournament 3 disc to an ISO/XISO and put it in the Files app.\n4. Open UT3, tap Choose ISO and pick the image. It is checked, then copied into the app (a few minutes).\n5. Play with a Bluetooth controller (Xbox, PlayStation, MFi) or the on-screen controls, which hide while a controller is connected.\n\nRequirements\n\n- iPhone or iPad with an A15 Bionic or newer, iOS 15 or later.\n- The region-free Xbox 360 disc (English, French, German, Spanish, Italian). Other releases with a different game executable are detected and refused.\n- Free space for the disc image.\n\nNotes\n\n- Up to 60 FPS, with a steady 30 FPS fallback when the device cannot keep up (a warm phone, heavy scenes).\n- The first matches can stutter while effects are prepared for the GPU; later sessions are smoother.\n- Settings are in ut3.toml in the app's folder in Files. See the README for details.\n\nSHA-256 of UT3-iOS.ipa: 1140f82eea83e8595bdb96dda0fe997d4a0a91dbee14d7b9acabd64e487b4feb"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Mortal Kombat 3",
+      "bundleIdentifier": "com.devz.umk3",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "localizedDescription": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.umk3.png",
+      "version": "0.4.2",
+      "versionDate": "2026-10-19T18:51:27Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/UMK3-0.4.2-unsigned.ipa",
+      "size": 3937224,
+      "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "42",
+          "buildNumber": "42",
+          "date": "2026-10-19T18:51:27Z",
+          "size": 3937224,
+          "sha256": "a61990f324590ea83cd5ce08310cab663744c5cd8bd755edf0512722ffc91762",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/UMK3-0.4.2-unsigned.ipa",
+          "localizedDescription": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip and matching nbashowt.chd; game data is not included.\n\nShowtime iPhone changes:\n- Move emulation off the UI thread and pace it using a monotonic deadline.\n- Batch two signature-checked MIPS polling/copy loops while preserving guest cycles, RAM semantics and interrupt boundaries.\n- Bound queued audio latency; fade starvation/recovery and transition across dropped audio to reduce crackles.\n- Reduce CRT drawable workload under thermal pressure. CRT remains on by default and can be toggled.\n\nIncludes all pending source changes for the other four ports, including their rendering, camera, CRT and version-resource updates.\n\nDownloads:\n- SSF2T 0.4.2, UMK3 0.4.2, Slam n Jam 96 0.4.2, THPS2 0.4.3, NBA Showtime 0.4.6 unsigned iOS IPAs.\n- NativePorts-Windows-x64.zip contains all five Windows builds and required DLLs.\n- SHA256SUMS.txt provides download checksums. IPAs require signing before installation.\n\nValidation: iOS and Windows builds passed; 15,000 randomized MIPS-loop comparisons passed with sanitizers; audio, worker-thread, game import, rendering and camera regression tests passed. The latest separate Showtime iPhone test build was reported to run well by the device owner. Sustained coverage of every scene and physical four-player testing remain pending. Showtime arcade widescreen projection is not implemented; native arcade proportions are ret…\n\n完整更新说明：https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk’s Pro Skater 2",
+      "bundleIdentifier": "com.devz.thps2",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "localizedDescription": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.thps2.png",
+      "version": "0.4.3",
+      "versionDate": "2026-10-19T18:51:27Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/THPS2-0.4.3-unsigned.ipa",
+      "size": 6263639,
+      "versions": [
+        {
+          "version": "0.4.3",
+          "buildVersion": "43",
+          "buildNumber": "43",
+          "date": "2026-10-19T18:51:27Z",
+          "size": 6263639,
+          "sha256": "c7f44e609f698531e304170dc5a4bd5309bd1b42d6ed3dc2bd33310280ead300",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/THPS2-0.4.3-unsigned.ipa",
+          "localizedDescription": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip and matching nbashowt.chd; game data is not included.\n\nShowtime iPhone changes:\n- Move emulation off the UI thread and pace it using a monotonic deadline.\n- Batch two signature-checked MIPS polling/copy loops while preserving guest cycles, RAM semantics and interrupt boundaries.\n- Bound queued audio latency; fade starvation/recovery and transition across dropped audio to reduce crackles.\n- Reduce CRT drawable workload under thermal pressure. CRT remains on by default and can be toggled.\n\nIncludes all pending source changes for the other four ports, including their rendering, camera, CRT and version-resource updates.\n\nDownloads:\n- SSF2T 0.4.2, UMK3 0.4.2, Slam n Jam 96 0.4.2, THPS2 0.4.3, NBA Showtime 0.4.6 unsigned iOS IPAs.\n- NativePorts-Windows-x64.zip contains all five Windows builds and required DLLs.\n- SHA256SUMS.txt provides download checksums. IPAs require signing before installation.\n\nValidation: iOS and Windows builds passed; 15,000 randomized MIPS-loop comparisons passed with sanitizers; audio, worker-thread, game import, rendering and camera regression tests passed. The latest separate Showtime iPhone test build was reported to run well by the device owner. Sustained coverage of every scene and physical four-player testing remain pending. Showtime arcade widescreen projection is not implemented; native arcade proportions are ret…\n\n完整更新说明：https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6"
+        }
+      ]
+    },
+    {
+      "name": "Slam’n’Jam 96",
+      "bundleIdentifier": "com.devz.slamjam96",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "localizedDescription": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.slamjam96.png",
+      "version": "0.4.2",
+      "versionDate": "2026-10-19T18:51:27Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/SlamJam96-0.4.2-unsigned.ipa",
+      "size": 3077706,
+      "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "42",
+          "buildNumber": "42",
+          "date": "2026-10-19T18:51:27Z",
+          "size": 3077706,
+          "sha256": "8e3e27e9152d5eee381db7fe5dffcf9f69dfadbfd583c467d7545a053b35ac3b",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/SlamJam96-0.4.2-unsigned.ipa",
+          "localizedDescription": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip and matching nbashowt.chd; game data is not included.\n\nShowtime iPhone changes:\n- Move emulation off the UI thread and pace it using a monotonic deadline.\n- Batch two signature-checked MIPS polling/copy loops while preserving guest cycles, RAM semantics and interrupt boundaries.\n- Bound queued audio latency; fade starvation/recovery and transition across dropped audio to reduce crackles.\n- Reduce CRT drawable workload under thermal pressure. CRT remains on by default and can be toggled.\n\nIncludes all pending source changes for the other four ports, including their rendering, camera, CRT and version-resource updates.\n\nDownloads:\n- SSF2T 0.4.2, UMK3 0.4.2, Slam n Jam 96 0.4.2, THPS2 0.4.3, NBA Showtime 0.4.6 unsigned iOS IPAs.\n- NativePorts-Windows-x64.zip contains all five Windows builds and required DLLs.\n- SHA256SUMS.txt provides download checksums. IPAs require signing before installation.\n\nValidation: iOS and Windows builds passed; 15,000 randomized MIPS-loop comparisons passed with sanitizers; audio, worker-thread, game import, rendering and camera regression tests passed. The latest separate Showtime iPhone test build was reported to run well by the device owner. Sustained coverage of every scene and physical four-player testing remain pending. Showtime arcade widescreen projection is not implemented; native arcade proportions are ret…\n\n完整更新说明：https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6"
+        }
+      ]
+    },
+    {
+      "name": "Super Street Fighter II Turbo",
+      "bundleIdentifier": "com.devz.ssf2t",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "localizedDescription": "Native iOS and Windows ports of SSF2T, UMK3, Slam 'n Jam 96 and THPS2",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.ssf2t.png",
+      "version": "0.4.2",
+      "versionDate": "2026-10-19T18:51:27Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/SSF2T-0.4.2-unsigned.ipa",
+      "size": 5183412,
+      "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "42",
+          "buildNumber": "42",
+          "date": "2026-10-19T18:51:27Z",
+          "size": 5183412,
+          "sha256": "e8db00036930d08fbc09643ac9683258f6faa4aca41a96c58536d7cb82b09341",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/SSF2T-0.4.2-unsigned.ipa",
+          "localizedDescription": "NBA Showtime now uses the arcade/MAME edition on iOS and Windows, replacing the previous PlayStation edition. Import your own nbashowt.zip and matching nbashowt.chd; game data is not included.\n\nShowtime iPhone changes:\n- Move emulation off the UI thread and pace it using a monotonic deadline.\n- Batch two signature-checked MIPS polling/copy loops while preserving guest cycles, RAM semantics and interrupt boundaries.\n- Bound queued audio latency; fade starvation/recovery and transition across dropped audio to reduce crackles.\n- Reduce CRT drawable workload under thermal pressure. CRT remains on by default and can be toggled.\n\nIncludes all pending source changes for the other four ports, including their rendering, camera, CRT and version-resource updates.\n\nDownloads:\n- SSF2T 0.4.2, UMK3 0.4.2, Slam n Jam 96 0.4.2, THPS2 0.4.3, NBA Showtime 0.4.6 unsigned iOS IPAs.\n- NativePorts-Windows-x64.zip contains all five Windows builds and required DLLs.\n- SHA256SUMS.txt provides download checksums. IPAs require signing before installation.\n\nValidation: iOS and Windows builds passed; 15,000 randomized MIPS-loop comparisons passed with sanitizers; audio, worker-thread, game import, rendering and camera regression tests passed. The latest separate Showtime iPhone test build was reported to run well by the device owner. Sustained coverage of every scene and physical four-player testing remain pending. Showtime arcade widescreen projection is not implemented; native arcade proportions are ret…\n\n完整更新说明：https://github.com/DevZer0D4Y/NativePorts/releases/tag/v0.4.6"
+        }
+      ]
+    },
+    {
+      "name": "Postal 2",
+      "bundleIdentifier": "com.postal2.ios",
+      "developerName": "erdogan-k",
+      "subtitle": "Unofficial native POSTAL 2 port for iOS (iPhone and iPad), built with Rust…",
+      "localizedDescription": "Unofficial native POSTAL 2 port for iOS (iPhone and iPad), built with Rust, Bevy and Metal.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.postal2.ios.png",
+      "version": "0.1.0",
+      "versionDate": "2026-12-26T00:40:57Z",
+      "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v31/Postal2-iOS-v31-unsigned.ipa",
+      "size": 37795418,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-26T00:40:57Z",
+          "size": 37795418,
+          "sha256": "05e4db316809fcf2483584f90c79d6c0fe36f4ca89c22a198c07626a7a776482",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v31/Postal2-iOS-v31-unsigned.ipa",
+          "localizedDescription": "External keyboard and game controller support. Unsigned IPA. Physical device testing pending."
+        }
+      ]
+    },
+    {
+      "name": "Gwent",
+      "bundleIdentifier": "io.github.grechucia.gwentreimagined",
+      "developerName": "grechucia",
+      "subtitle": "Native port of gwent from Witcher 3 for Mac OS/iOS. Redesigned and reimagined",
+      "localizedDescription": "Native port of gwent from Witcher 3 for Mac OS/iOS. Redesigned and reimagined",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/io.github.grechucia.gwentreimagined.png",
+      "version": "1.0.1",
+      "versionDate": "2026-11-15T10:37:44Z",
+      "downloadURL": "https://github.com/grechucia/gwent-reimagined/releases/download/v1.0.1/GwentReimagined-1.0.1-iOS.ipa",
+      "size": 344589937,
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-15T10:37:44Z",
+          "size": 344589937,
+          "sha256": "015032f75b0151fddc937bc70b483a75383e649d41fbd6dd9ec87c60ed1e0eb9",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/grechucia/gwent-reimagined/releases/download/v1.0.1/GwentReimagined-1.0.1-iOS.ipa",
+          "localizedDescription": "Gwent Reimagined 1.0.1\n\n> This is an unofficial fan work and is not approved/endorsed by CD PROJEKT RED.\n\nDownloads\n- macOS (Apple Silicon, arm64): GwentReimagined-1.0.1-macos-arm64.zip – unzip and move GwentReimagined.app to Applications. The app is ad-hoc signed, so on first launch allow it in System Settings → Privacy & Security.\n- iOS / iPadOS: GwentReimagined-1.0.1-iOS.ipa – unsigned; install it with AltStore + LiveContainer (see the README).\n\nWhat's new\n- iOS: the game fills the whole screen by default (16:9 with black bars is available in Options)\n- iOS: larger, easier to read card descriptions on iPhone\n- iOS: fixed taps being applied to the previous touch position\n- Global AI difficulty (Easy / Normal / Hard) for games outside the career\n- Career balance: stronger starter deck, no spies in regular opponents' decks\n- Frame limit options 30 / 40 / 60 FPS; smoother frame pacing on macOS\n- Code cleanup: readable names, documented code, split into focused files\n- New UI strings translated into all 11 languages\n\nAndroid: GwentReimagined-1.0.1-android.apk (Android 8.0+, OpenGL ES 3.0). Performance mode for older devices in Options."
+        }
+      ]
+    },
+    {
+      "name": "Dishonored",
+      "bundleIdentifier": "dev.dios.dishonored",
+      "developerName": "ometavr",
+      "subtitle": "Dishonored (2012) on iPhone from your own copy of the PC game: static…",
+      "localizedDescription": "Dishonored (2012) on iPhone from your own copy of the PC game: static recompiler + Win32 runtime + Direct3D 9 to Metal. Unofficial fan project; no game code or data included.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.dios.dishonored.png",
+      "version": "0.1",
+      "versionDate": "2026-11-26T20:55:32Z",
+      "downloadURL": "https://github.com/OMetaVR/DiOShonored/releases/download/v0.1.0-beta.3/DiOShonored-shell.ipa",
+      "size": 1517824,
+      "versions": [
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-26T20:55:32Z",
+          "size": 1517824,
+          "sha256": "328bbc67b6b8be9887d156099aba3bc55a88afb003a637957b6d1ec3ef7760b0",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/OMetaVR/DiOShonored/releases/download/v0.1.0-beta.3/DiOShonored-shell.ipa",
+          "localizedDescription": "Beta: early testing. Expect bugs, stutter and missing features; see the README's *Status* and *Known issues*.\n\nDiOShonored-shell.ipa is the app shell: the runtime, the Metal renderer and the import screen, with no game code or\ndata inside. On its own it shows the \"import your game files\" screen. To play, build the playable app from your own copy\nof Dishonored (Steam, PC) as described in the README under *Build the playable app*. Nothing from the game is distributed here.\n\nThis is an unofficial fan project, not affiliated with or endorsed by Arkane Studios, Bethesda Softworks or ZeniMax Media."
+        }
+      ]
+    },
+    {
+      "name": "Ymir",
+      "bundleIdentifier": "io.github.jmillz269.ymir",
+      "developerName": "JMillz269",
+      "subtitle": "Sega Saturn emulator for iOS (Metal)",
+      "localizedDescription": "Sega Saturn emulator for iOS (Metal)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/io.github.jmillz269.ymir.png",
+      "version": "0.4.2",
+      "versionDate": "2026-12-06T20:52:11Z",
+      "downloadURL": "https://github.com/JMillz269/Ymir-iOS/releases/download/v0.4.3/ymir-ios-arm64-3fefa614.ipa",
+      "size": 10768794,
+      "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "0.4.2",
+          "buildNumber": "0.4.2",
+          "date": "2026-12-06T20:52:11Z",
+          "size": 10768794,
+          "sha256": "6fc82df9a8cbe51ebda4322c7c80d1e0166837e9e3fbc0be0219e3ecb4c25631",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/JMillz269/Ymir-iOS/releases/download/v0.4.3/ymir-ios-arm64-3fefa614.ipa",
+          "localizedDescription": "This update brings Ymir-iOS up to date with the latest upstream Ymir changes. It adds a BIOS chooser and some iOS fixes. The biggest change: 27 more games now boot, including ones that used to get stuck on a black screen.\n\nNew on iOS\n\n- Choose between several BIOS images. If your BIOS folder has more than one image, the BIOS card in Settings becomes a menu. You can pick Automatic (chosen by the game's region) or a specific image; each is listed with its version and date. Changing the BIOS restarts the system, and you're asked first if a game is running.\n- Delete a BIOS from the same menu, with a confirmation. If you delete the one in use, another is loaded.\n- Fixed BIOS import failing with \"IPL ROM size mismatch… got 0 bytes\" when your settings pointed to a BIOS file that isn't there (for example, a config copied from another computer).\n- The BIOS card and banner now handle long file names without overlapping.\n\nGame fixes from upstream Ymir\n\nThese games now boot. Each was previously stuck on a black screen at startup:\n\n- Another Memories\n- Device Reign\n- Eternal Melody\n- Game de Seishun\n- Ginga Eiyuu Densetsu Plus\n- Highschool Terra Story\n- Ishin no Arashi\n- Kamen Rider - Sakusen File 1\n- Machi (Demo)\n- Magical Drop III - Toretate Zoukan-gou! (Demo), also on Flash SegaSaturn Vol. 17\n- Murakoshi Seikai no Bakuchou Nihon Rettou\n- Ninja Jajamaru-kun - Onigiri Ninpouchou Gold (Demo)\n- Photo Genic\n- Roommate - Ryouko in Summer Vacation\n- SD Gundam G Century S\n- Shutsudou! Miniskir…\n\n完整更新说明：https://github.com/JMillz269/Ymir-iOS/releases/tag/v0.4.3"
+        }
+      ]
+    },
+    {
+      "name": "TrollSign",
+      "bundleIdentifier": "com.trollsign.app",
+      "developerName": "nayefss16",
+      "localizedDescription": "TrollSign（com.trollsign.app）",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.trollsign.app.png",
+      "version": "1.0",
+      "versionDate": "2026-12-21T10:34:48Z",
+      "downloadURL": "https://github.com/nayefss16/TrollSign/releases/download/latest/TrollSign.ipa",
+      "size": 7237103,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-21T10:34:48Z",
+          "size": 7237103,
+          "sha256": "b7fe9205a977c8db076f1d92867dd9eda03a822afbeb26a33126da2545eb4a43",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/nayefss16/TrollSign/releases/download/latest/TrollSign.ipa"
+        }
+      ]
+    },
+    {
+      "name": "KeyReach",
+      "bundleIdentifier": "dev.keyreach.beta",
+      "developerName": "ahalotaibi",
+      "subtitle": "Official KeyReach iPhone keyboard downloads (Arabic and English).",
+      "localizedDescription": "Official KeyReach iPhone keyboard downloads (Arabic and English).",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/dev.keyreach.beta.png",
+      "version": "1.0.6",
+      "versionDate": "2026-12-25T16:12:18Z",
+      "downloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.6/KeyReach-1.0.6-unsigned.ipa",
+      "size": 2834445,
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "5",
+          "buildNumber": "5",
+          "date": "2026-12-25T16:12:18Z",
+          "size": 2834445,
+          "sha256": "50123663f2fe7e6b70129b27774b5957a67bce675f2c23a1bf36366e8eace771",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.6/KeyReach-1.0.6-unsigned.ipa",
+          "localizedDescription": "What's New\n- Swipe right to reveal Favorite or left to reveal Remove, then tap the action. Undo accidental removals.\n- Organized Favorites: saved items stay inside their folders without duplicates in the general list.\n- Search clipboard history, Favorites and folders; text and link filters appear only in search.\n- Optional automatic iPhone clipboard import when opening KeyReach’s clipboard (requires Full Access and Clipboard History).\n- Arabic and English stickers that follow the keyboard language, plus improved symbols.\n- Existing clipboard history and Favorites are preserved.\n\nشنو الجديد\n- اسحب لليمين لإظهار النجمة ولليسار لإظهار الإزالة، ثم اضغط على الخيار. تقدر تتراجع عن الحذف.\n- العناصر المحفوظة بالمجلدات تبقى داخل مجلداتها بدون تكرار بالقائمة العامة.\n- بحث في الحافظة والمفضلة والمجلدات، وفلاتر الروابط والنصوص تظهر داخل البحث فقط.\n- استيراد النص المنسوخ من الآيفون اختياري عند فتح الحافظة، ويتطلب الوصول الكامل وسجل الحافظة.\n- ستيكرات عربية وإنجليزية حسب لغة الكيبورد وتحسين الرموز.\n- الحفاظ على الحافظة والمفضلة الحالية.\n\nUpdate: Sign using the same identity and bundle ID, then install over your existing copy."
+        }
+      ]
+    },
+    {
+      "name": "SAVEFORGE",
+      "bundleIdentifier": "com.infifunk.SAVEFORGE",
+      "developerName": "infifunk",
+      "subtitle": "SAVEFORGE is the first official On Device Save Editor for iOS and iPadOS",
+      "localizedDescription": "SAVEFORGE is the first official On Device Save Editor for iOS and iPadOS",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.infifunk.SAVEFORGE.png",
+      "version": "1.0.7",
+      "versionDate": "2026-12-14T03:02:08Z",
+      "downloadURL": "https://github.com/infifunk/SAVEFORGE/releases/download/v1.0.7/SAVEFORGE-1.0.7.ipa",
+      "size": 5439450,
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-14T03:02:08Z",
+          "size": 5439450,
+          "sha256": "4bfd8aaf7e13da807623829cd3dec2fdf46e181278c48c87b6530278d3f9ad6b",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/infifunk/SAVEFORGE/releases/download/v1.0.7/SAVEFORGE-1.0.7.ipa",
+          "localizedDescription": "SAVEFORGE Update\n\nFixes\n* Fallout Shelter\n> * Export spd.dat was accidentally removed from UI during last update. This fixes that."
+        }
+      ]
+    },
+    {
+      "name": "BrogueCE",
+      "bundleIdentifier": "com.broguece.ios-zh",
+      "developerName": "asac123",
+      "subtitle": "Brogue CE 1.15.1 iPhone 中文版：完整中文翻译 + 中英对照，自签安装。",
+      "localizedDescription": "Brogue CE 1.15.1 iPhone 中文版：完整中文翻译 + 中英对照，自签安装。",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.broguece.ios-zh.png",
+      "version": "1.15.1",
+      "versionDate": "2026-12-26T03:15:39Z",
+      "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+      "size": 1502380,
+      "versions": [
+        {
+          "version": "1.15.1",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-26T03:15:39Z",
+          "size": 1502380,
+          "sha256": "6f2fae4c7149025751ffb9db7c33a3bdbf30fe2bb99afb2699d523d118a2b9f6",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "localizedDescription": "修复\n\n- 双语名溢出：怪物名采用「English 中文」双语形式后长度翻倍，修复由此导致的名称溢出。\n- 尸体名缓冲区：尸体名缓冲区由 30 字节扩至 128 字节，并以 snprintf 做边界限制。\n- 消息缓冲区：消息缓冲区由 256 字节扩至 1024 字节，避免长消息溢出。\n\n附件为未签名 IPA（BrogueCE-1.16-zh-ios-unsigned.ipa），需自行签名后安装。"
+        }
+      ]
+    },
+    {
+      "name": "Beat Saber",
+      "bundleIdentifier": "com.devz.beatsaber",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unofficial non-VR port of Beat Saber 1.29.1 for iPhone and iPad, with touch…",
+      "localizedDescription": "Unofficial non-VR port of Beat Saber 1.29.1 for iPhone and iPad, with touch controls and custom songs. Built from your own Steam copy; no game files included.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.beatsaber.png",
+      "version": "1.29.1",
+      "versionDate": "2026-11-14T12:59:15Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/BeatSaber-iOS/releases/download/v1.0.0/BeatSaber.ipa",
+      "size": 24245891,
+      "versions": [
+        {
+          "version": "1.29.1",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-11-14T12:59:15Z",
+          "size": 24245891,
+          "sha256": "3bbeaa64a4556ffbb441f055414972adad391b699e4dcb5896a74aa37a2674dc",
+          "minOSVersion": "12.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/BeatSaber-iOS/releases/download/v1.0.0/BeatSaber.ipa",
+          "localizedDescription": "First release of the unofficial, non-VR iPhone and iPad port of Beat Saber 1.29.1.\n\nThis app contains no game files. It needs your own copy of Beat Saber 1.29.1 from Steam, converted on a Mac with tools/import_game.sh and copied to the device as the GameData folder. See the README for the steps.\n\n- Touch controls (swipe to swing the sabers), a fixed menu camera, custom songs with an in-game BeatSaver browser\n- The game's code runs from your files in the HybridCLR interpreter; Unity's engine runs natively\n- Install BeatSaber.ipa with your sideloading tool (AltStore, SideStore, ...)\n\nThe app contains runtime parts of Unity 2019.4.28f1 and HybridCLR (MIT); see Credits in the README. Unofficial fan project, not affiliated with Beat Games, Meta or Unity. Use at your own risk."
+        }
+      ]
+    },
+    {
+      "name": "Free Riders",
+      "bundleIdentifier": "com.devz.freeridersrecompiled",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Sonic Free Riders (Xbox 360) recompiled for iPhone and iPad, with touch, tilt…",
+      "localizedDescription": "Sonic Free Riders (Xbox 360) recompiled for iPhone and iPad, with touch, tilt and controller support. Bring your own disc.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.freeridersrecompiled.png",
+      "version": "1.0.0",
+      "versionDate": "2026-10-24T14:41:25Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/SonicFreeRiders-iOS/releases/download/v1.0.0/SonicFreeRiders-iOS-1.0.0.ipa",
+      "size": 28855977,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "21",
+          "buildNumber": "21",
+          "date": "2026-10-24T14:41:25Z",
+          "size": 28855977,
+          "sha256": "b64947df0aadc9aa00322ae74039f045f07c11a848feab44bde4380e4335da6d",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/SonicFreeRiders-iOS/releases/download/v1.0.0/SonicFreeRiders-iOS-1.0.0.ipa",
+          "localizedDescription": "The first release of Sonic Free Riders for iPhone and iPad.\n\nNo game content is included. You need your own *Sonic Free Riders (USA, Europe)* Xbox 360 disc image or the disc's files.\n\nInstall\n\n1. Install SonicFreeRiders-iOS-1.0.0.ipa with AltStore, SideStore, Sideloadly, ESign or TrollStore.\n2. Copy your disc image or folder to the device, open the app, choose Install from a disc image or folder, and pick it.\n3. Press Start game.\n\nNeeds an A15 Bionic or newer and iOS 15 or later. See the README for controls and settings.\n\nWhat's in it\n\n- Full races at 60 fps on recent iPhones; on slower devices races keep real time by drawing fewer frames.\n- Touch controls for every race action (left stick, A/B/X/Y, LB/RB, RT, right stick, START), tilt to steer, and MFi, Xbox and PlayStation controllers.\n- The race map lines up with the racers on wide phone screens.\n- Racers no longer fall short on Dolphin Resort's big jump or fall out of Metropolis Speedway when frames are skipped.\n- The launcher scrolls with a swipe and keeps its layout after switching apps.\n\nBased on Free Riders Recompiled by YuutaTsubasa.\n\nSHA-256 of the IPA: b64947df0aadc9aa00322ae74039f045f07c11a848feab44bde4380e4335da6d"
+        }
+      ]
+    },
+    {
+      "name": "LEGO Marvel",
+      "bundleIdentifier": "org.legomarvelrecomp.ios",
+      "developerName": "nayefss16",
+      "localizedDescription": "What's New in v2.0\n\n- Thermal & GPU Optimization: Tuned Direct Metal flags (readback_resolve=false, gamma_render_target_as_unorm16=false, metal_presenter_force_10bpc=false, submit_on_primary_buffer_end=false, alu_round_toward_zero=false, texture_border_color_frac=false, metal_allow_tearing=false), reduced CPU spin-wait wakeups by 5×, and tightened texture cache limits (256/512 MB) for noticeably cooler gameplay and better stability.\n- Smart Thermal Control & Apple MetalFX: Added live adaptive thermal pacing (NSProcessInfo.thermalState), Apple MetalFX spatial upscaling, and one-tap Cool 30 / Balanced 60 / 120 FPS presets in Settings.\n- Fixed True Fullscreen (HOR+ 3D Camera): Hooked NuCameraBuildProjection and NuMtxSetPerspective so 3D gameplay renders with natural non-stretched proportions, wider horizontal FOV, and zero edge pop-in.\n- Touch Controls & Built-In Importer: Added LEGO button Haptics, live Opacity and Size sliders, and built-in Import ISO / Import Folder buttons on startup.\n\n---\n\nما الجديد في v2.0\n\n- حل الحرارة وزيادة الأداء والاستقرار: تحسين إعدادات Direct Metal وتقليل ضغط المعالج بأكثر من 5 أضعاف وتقليل استهلاك الذاكرة البصرية للنصف لتجربة أبرد وأكثر ثباتاً.\n- حماية الحرارة الذكية + Apple MetalFX + أوضاع جاهزة: تهدئة تلقائية ذكية عند ارتفاع الحرارة، رفع دقة MetalFX، وأوضاع أداء جاهزة بضغطة زر (بارد 30 / متوازن 60 / أداء 120).\n- إصلاح الفل سكرين الحقيقي (بدون ستريتش في اللعب الـ 3D): ضبط كاميرا اللعب الـ 3D ومجال الرؤية لملء شاشة الآيفون بأبعاد طبيعية 100% وزاوية رؤية أوسع بدون أي مطّ.\n- تطوير أزرار اللمس واستيراد اللعبة: إضافة اهتزاز (Haptics) وسلايدر شفافية وحجم الأزرار مباشرة من الإعدادات، مع أزرار استيراد ISO / مجلد معرّب من داخل التطبيق.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.legomarvelrecomp.ios.png",
+      "version": "0.1.0",
+      "versionDate": "2026-12-17T20:38:00Z",
+      "downloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
+      "size": 42123837,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "buildNumber": "1",
+          "date": "2026-12-17T20:38:00Z",
+          "size": 42123837,
+          "sha256": "8ffbe03a3f52088a178d5519972ff4407f297acb6bd83ee23263ad6641cb80b5",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
+          "localizedDescription": "What's New in v2.0\n\n- Thermal & GPU Optimization: Tuned Direct Metal flags (readback_resolve=false, gamma_render_target_as_unorm16=false, metal_presenter_force_10bpc=false, submit_on_primary_buffer_end=false, alu_round_toward_zero=false, texture_border_color_frac=false, metal_allow_tearing=false), reduced CPU spin-wait wakeups by 5×, and tightened texture cache limits (256/512 MB) for noticeably cooler gameplay and better stability.\n- Smart Thermal Control & Apple MetalFX: Added live adaptive thermal pacing (NSProcessInfo.thermalState), Apple MetalFX spatial upscaling, and one-tap Cool 30 / Balanced 60 / 120 FPS presets in Settings.\n- Fixed True Fullscreen (HOR+ 3D Camera): Hooked NuCameraBuildProjection and NuMtxSetPerspective so 3D gameplay renders with natural non-stretched proportions, wider horizontal FOV, and zero edge pop-in.\n- Touch Controls & Built-In Importer: Added LEGO button Haptics, live Opacity and Size sliders, and built-in Import ISO / Import Folder buttons on startup.\n\n---\n\nما الجديد في v2.0\n\n- حل الحرارة وزيادة الأداء والاستقرار: تحسين إعدادات Direct Metal وتقليل ضغط المعالج بأكثر من 5 أضعاف وتقليل استهلاك الذاكرة البصرية للنصف لتجربة أبرد وأكثر ثباتاً.\n- حماية الحرارة الذكية + Apple MetalFX + أوضاع جاهزة: تهدئة تلقائية ذكية عند ارتفاع الحرارة، رفع دقة MetalFX، وأوضاع أداء جاهزة بضغطة زر (بارد 30 / متوازن 60 / أداء 120).\n- إصلاح الفل سكرين الحقيقي (بدون ستريتش في اللعب الـ 3D): ضبط كاميرا اللعب الـ 3D ومجال الرؤية لملء شاشة الآيفون بأبعاد طبيعية 100% وزاوية…\n\n完整更新说明：https://github.com/nayefss16/LegoMarveliOS/releases/tag/2.0"
+        }
+      ]
+    },
+    {
+      "name": "UT2004",
+      "bundleIdentifier": "com.devz.ut04",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unreal Tournament 2004 running natively on iPhone/iPad (OldUnreal patch 3374…",
+      "localizedDescription": "Unreal Tournament 2004 running natively on iPhone/iPad (OldUnreal patch 3374, no emulation)",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.ut04.png",
+      "version": "0.1.0",
+      "versionDate": "2026-11-14T13:43:31Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
+      "size": 47939681,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "7",
+          "buildNumber": "7",
+          "date": "2026-11-14T13:43:31Z",
+          "size": 47939681,
+          "sha256": "d3a870fb7f65cbd7b26abbfaff9f0f799d39994277d08f6e426cf94552f90c7f",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
+          "localizedDescription": "Unreal Tournament 2004 running natively on iPhone/iPad, built from OldUnreal's patch 3374.\n\nInstall: sideload UT2004-iOS-0.1.0-7.ipa (it is ad-hoc signed; re-sign with your own certificate).\n\nGame data is not included. Copy Animations, KarmaData, Maps, Music, Sounds, StaticMeshes and Textures (Help and Speech optional) into Files > On My iPhone > UT2004 > UT2004. Do not copy the original System folder.\n\nChanges in this build:\n- Fixed the crash when joining online servers (voice chat opened the microphone without permission; voice chat is now off)\n- Full-screen rendering at 2/3 of native resolution, with the whole frame visible\n- Track Stats enabled by default (most servers require it) and internet net speed raised to 20000 (online frame rate is no longer held near 60)\n- Metal pipeline cache moved out of the read-only app bundle (fixed map-load crashes)\n- New app icon; bundle ID is now com.devz.ut04 (installs as a new app; copy the game data again)"
+        }
+      ]
+    },
+    {
+      "name": "OpenJK SP",
+      "bundleIdentifier": "org.openjk.ios.sp",
+      "developerName": "Nodman",
+      "subtitle": "Community effort to maintain and improve Jedi Academy (SP & MP) + Jedi Outcast…",
+      "localizedDescription": "Community effort to maintain and improve Jedi Academy (SP & MP) + Jedi Outcast (SP only) released by Raven Software",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.openjk.ios.sp.png",
+      "version": "0.2.0",
+      "versionDate": "2026-10-29T21:33:47Z",
+      "downloadURL": "https://github.com/Nodman/OpenJK-iOS/releases/download/ios-v0.2.0/OpenJK-SP-0.2.0.ipa",
+      "size": 5565206,
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "4876",
+          "buildNumber": "4876",
+          "date": "2026-10-29T21:33:47Z",
+          "size": 5565206,
+          "sha256": "44d9e98a7451d9ce960d92c8c1ce95c0214e789722938f010401486cfe4b37f9",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/Nodman/OpenJK-iOS/releases/download/ios-v0.2.0/OpenJK-SP-0.2.0.ipa",
+          "localizedDescription": "OpenJK for iOS and iPadOS: Jedi Academy single player (OpenJK SP) and multiplayer (OpenJK MP). You need your own copy of the game files.\n\nWhat's new in 0.2.0\n\n- Camera button under Lock: switch between first and third person with one tap.\n- Haptic click on touch buttons (iPhone). Turn it off in Lock → Haptics, or with in_touchHaptics 0.\n- Settings panel: drag its tab bar to move it anywhere; the spot is saved. Done is a button at the bottom of the panel. New Haptics tab.\n- Weapon and Force arrows accept taps a little outside their drawn edge.\n- iPhone defaults: third-person camera sits further back (cg_thirdPersonRange 130), the weapon model is smaller and further away (cg_fovViewmodel 100, cg_gunX 5). iPad keeps the engine values.\n- Upgrading from 0.1.0: values still at the old default move to the new iPhone defaults once, on first launch. Values you changed are kept. Your button layout is kept; Camera is placed clear of moved buttons.\n\nInstall\n\n1. Install SideStore or AltStore, then add this source: https://raw.githubusercontent.com/Nodman/OpenJK-iOS/ios/altstore/source.json\n2. Or download the IPA below and sign it with Sideloadly, Impactor or Xcode.\n3. Launch the app once, then copy assets0.pk3 to assets3.pk3 from your game's GameData/base into the app's base folder in Files.\n\nRequirements: iOS or iPadOS 17.0 or later, A12 chip or newer. SHA256SUMS lists the checksums of the IPAs.\n\nFull guide: https://github.com/Nodman/OpenJK-iOS/blob/ios/docs/ios.md\nDeveloper notes: https…\n\n完整更新说明：https://github.com/Nodman/OpenJK-iOS/releases/tag/ios-v0.2.0"
+        }
+      ]
+    },
+    {
+      "name": "Skate 2",
+      "bundleIdentifier": "com.devz.skate2",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Skate 2 (Xbox 360) recompiled for iPhone and iPad. Bring your own disc.",
+      "localizedDescription": "Skate 2 (Xbox 360) recompiled for iPhone and iPad. Bring your own disc.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.skate2.png",
+      "version": "1.0.0",
+      "versionDate": "2026-10-24T11:29:29Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/Skate2-iOS/releases/download/v1.0.0/Skate2-iOS.ipa",
+      "size": 29098040,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "5",
+          "buildNumber": "5",
+          "date": "2026-10-24T11:29:29Z",
+          "size": 29098040,
+          "sha256": "ce56ddba3e471f41a2d5d0b99956aacc3c5f8caa733aa5ddbc2c8f3d634c5d93",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/Skate2-iOS/releases/download/v1.0.0/Skate2-iOS.ipa",
+          "localizedDescription": "*Skate 2* (Xbox 360) for iPhone and iPad.\n\nNo game content is included. Copy your own extracted disc into the app's game folder, or pick a disc image with Choose ISO. See the README for the supported disc and the setup.\n\n- Install Skate2-iOS.ipa with AltStore, SideStore, Sideloadly, ESign or TrollStore; the IPA is unsigned and the tool signs it.\n- Runs at the console's 30 FPS on an A15 or newer.\n- On-screen gamepad with a Flick-It right stick, hidden while a controller is connected.\n\nSHA-256: ce56ddba3e471f41a2d5d0b99956aacc3c5f8caa733aa5ddbc2c8f3d634c5d93"
+        }
+      ]
+    },
+    {
+      "name": "Sonic and the Secret Rings Remake",
+      "bundleIdentifier": "com.devz.projectreignition",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "The Sonic and the Secret Rings fan-remake.",
+      "localizedDescription": "The Sonic and the Secret Rings fan-remake.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.projectreignition.png",
+      "version": "1.0.9",
+      "versionDate": "2026-10-16T14:17:17Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/ProjectReignition-iOS/releases/download/1.0.9/ProjectReignition-iOS.ipa",
+      "size": 1944594351,
+      "versions": [
+        {
+          "version": "1.0.9",
+          "buildVersion": "5",
+          "buildNumber": "5",
+          "date": "2026-10-16T14:17:17Z",
+          "size": 1944594351,
+          "sha256": "9959b3fe8b58fcf5c95945e25fa2706c71ff26038e1bdd7add7365d62b31b142",
+          "minOSVersion": "15.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/ProjectReignition-iOS/releases/download/1.0.9/ProjectReignition-iOS.ipa",
+          "localizedDescription": "1.0.9 (build 5)\n\n- The homing attack's aura no longer stays on Sonic. Godot's Mobile renderer ignores the fade the game uses for it; the port now fades such objects itself, which also fixes item box glows, fire souls, debris, the Evil Foundry golem's core and Pirate Storm's lightning.\n- No more black patches where Lost Prologue's Wonderblocks appear: the Mobile renderer halved multiply-blended effects, which now draw as on PC there and in later stages.\n- Cutscenes that showed only subtitles and sound play their video again (the one after the first stage, Events 4 to 9, the openings, the endings and the developer intro).\n\n1.0.9 (build 4)\n\nFirst iOS release, built from Project Reignition 1.0.9 (dev/v1.0.x at e13abfa).\n\n- On-screen touch controls that act as an Xbox controller; controller support.\n- Cutscenes as Ogg Theora.\n- Up to 120 FPS on ProMotion screens; lighter iOS defaults for reflections and soft shadows.\n- Menus take input: scenes are exported as text, which keeps their lists of buttons and videos.\n- Saves work and stay in the app's Documents folder across updates; deleting a save removes it.\n- Lost Prologue's bloom works on the Mobile renderer.\n- No more errors logged every frame in levels, a source of stutter.\n- Garbage collections run during loading screens instead of gameplay.\n- Frame-time log and test modes for benchmarks and saves.\n\nKnown issues: the first visit to an area can stutter while shaders compile, and Party mode's local network play is untested.\n\nInsta…\n\n完整更新说明：https://github.com/DevZer0D4Y/ProjectReignition-iOS/releases/tag/1.0.9"
+        }
+      ]
+    },
+    {
+      "name": "NBA Hangtime",
+      "bundleIdentifier": "com.devz.nbahangtime",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "NBA Hangtime (Midway arcade, 1996) for iPhone, iPad and Windows: true…",
+      "localizedDescription": "NBA Hangtime (Midway arcade, 1996) for iPhone, iPad and Windows: true widescreen, big head modes, touch and Xbox/PlayStation controller support. Bring your own ROMs.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.devz.nbahangtime.png",
+      "version": "0.4.4",
+      "versionDate": "2026-10-13T05:39:25Z",
+      "downloadURL": "https://github.com/DevZer0D4Y/NBAHangtime-iOS/releases/download/v0.4.4/NBA-Hangtime-iOS.ipa",
+      "size": 5910890,
+      "versions": [
+        {
+          "version": "0.4.4",
+          "buildVersion": "9",
+          "buildNumber": "9",
+          "date": "2026-10-13T05:39:25Z",
+          "size": 5910890,
+          "sha256": "34886a02ca4202477c536f4fa7a7d12bab9a860190fd2a3079a665c662b30cbd",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/DevZer0D4Y/NBAHangtime-iOS/releases/download/v0.4.4/NBA-Hangtime-iOS.ipa",
+          "localizedDescription": "NBA Hangtime 0.4.4\n\niOS build 9 · Windows x64 · iOS 16 or later\n\nChanges\n\n- Match CRT curvature to the corrected ports: CURVATURE 1.0 with a 40% blend toward the flat image.\n- Remove frame-artwork overscan and prevent outermost pixels from smearing beyond the curved screen.\n- Fade the tube boundary into black with a 1.5-pixel edge mask.\n- Generate the iOS and Windows CRT shaders from the same math.\n\nDownloads\n\n- NBA-Hangtime-iOS.ipa — unsigned; sign with your sideloading tool.\n- NBA-Hangtime-Windows-x64.zip\n- NBA-Hangtime-0.4.4-source.zip — matching port and patched core source.\n\nCompanion SHA-256 checksums are included. Game ROMs are not included; the complete L1.1 arcade set is required. See SOURCE.md for source and license notices.\n\nValidation\n\nGeometry regression checks cover the curvature values, symmetry, all four borders and edge fade. Windows and iOS release builds passed. OpenGL and Metal GPU tests passed shader compilation, rendering passes, black corners, image orientation, toggles and resizing. Package integrity and privacy checks passed before publication.\n\nGPU tests ran on the Mac host. Visual confirmation on physical iOS and Windows devices remains pending."
+        }
+      ]
+    },
+    {
+      "name": "Driver: Parallel Lines",
+      "bundleIdentifier": "com.bc.driverplios",
+      "developerName": "b4ttycre4se",
+      "subtitle": "An unofficial iOS port of Driver: Parallel Lines (PC), bringing the classic…",
+      "localizedDescription": "An unofficial iOS port of Driver: Parallel Lines (PC), bringing the classic open-world driving and action game to iPhone and iPad, complete with custom touch controls, a full-screen widescreen picture and a native-style interface.",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.bc.driverplios.png",
+      "version": "1.0.0",
+      "versionDate": "2026-12-28T12:13:01Z",
+      "downloadURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
+      "size": 255159762,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "4",
+          "buildNumber": "4",
+          "date": "2026-12-28T12:13:01Z",
+          "size": 255159762,
+          "sha256": "b0c7488293085910c52a545d80ca280b800274bef26630c2040798d593e17430",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
+          "localizedDescription": "The first public release of Driver: Parallel Lines for iOS, an unofficial port of the PC game for iPhone and iPad.\n\nWhat's in it\n\n- Controls that change by themselves between driving, on foot, menus, the map and cutscenes.\n- Full-screen picture, with the game and its menus filling the whole phone.\n- Simple installer: pick your GOG setup files or an installed game folder, and the app does the rest.\n- Its own settings: camera speed, Standard or Sharp picture, 30 or 60 FPS.\n\nWhat you need\n\n- iOS 18 or later, with JIT enabled.\n- Your own PC copy of the game. The GOG version is recommended. No game files are included.\n- About 5.5 GB of free storage, on top of the setup files.\n\nInstalling\n\n1. Sign and install the IPA with your usual sideloading tool.\n2. Open the app with JIT enabled.\n3. Tap Choose setup files and select the setup .exe and all its .bin files together, or tap Choose a folder.\n\nThe README has the full guide.\n\nKnown issues\n\n- Only tested on an iPhone 14 Pro Max, with the GOG version.\n- Short hitches can happen while the city loads. Turning Anti-aliasing off in the game's Video options helps keep the frame rate steady.\n- The change from 1978 to 2006 has not been tested yet. Save before you reach it.\n- Disc images (ISO) are not supported yet."
+        }
+      ]
+    },
+    {
+      "name": "iFly EMU",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "JoeMatt",
+      "subtitle": "iFly EMU releases",
+      "localizedDescription": "iFly EMU releases",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.joemattiello.iFly.png",
+      "version": "1.0.0",
+      "versionDate": "2026-12-30T11:10:48Z",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
+      "size": 111828768,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1798628220",
+          "buildNumber": "1798628220",
+          "date": "2026-12-30T11:10:48Z",
+          "size": 111828768,
+          "sha256": "0f935f69b3e3753f6bfb699a8b293f7deb6746d0b439ca94ce65d0f55183f562",
+          "minOSVersion": "17.4",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
+          "localizedDescription": "iFly EMU 1.0.0 (build 1798628220)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798628220 (63cf7a4f5, changes since 66f044363)\n\n- fix: retry paused bezel previews after Metal surface layout\n- Route directional focus explicitly between Reset, Cancel and Save\n- Give standalone shader borders a Metal surface without a vector document\n- Exercise the catalog callback with a preset bundled on Apple TV\n- Show Apple TV pause picker names beside their current values\n- Focus Zoom on panel entry and include the entire stepper row in vertical navigation\n- Register bundled uBorder presets with the shared TV catalog\n- Synchronize focus ownership across remote callbacks and Menu delivery\n- release: update altstore.json\n- Refresh Apple TV processing rows on the first frame and shader changes\n- Honor Screen Effects on standalone uBorder TVs and keep the frame\n- Return fractional step values directly\n- Keep the adjustment binding valid during dismissal and move focus between rows\n- Step by whole ticks with a single Apple TV adjustment target\n- Separate Apple TV adjustment drafts from automatic bezel placement\n- Share focusable TV bezel options between Video settin…\n\n完整更新说明：https://github.com/JoeMatt/iFly-releases/releases/tag/v1.0.0%2B1798628220"
         }
       ]
     }
