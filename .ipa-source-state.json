@@ -3901,15 +3901,15 @@
     },
     "repo:touchfriend/bilibilimapp": {
       "assets": {
-        "766741606": {
+        "983391661": {
           "bundleIdentifier": "tv.danmaku.bilianime",
           "version": "8.89.0",
           "buildVersion": "88900100",
           "displayName": "哔哩哔哩",
           "minOSVersion": "13.0",
-          "size": 283797631,
-          "sha256": "9e69852d4850b355e63eedd6bc30a43ed57c990f5ec3ecfab22f12a6889e52c3",
-          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
+          "size": 280133757,
+          "sha256": "bcc957e3f990f28415842505aab6c2ba7c63d120266bc166428cad14c526e910",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/4.0.0/BiliBiliMApp_8.89.0.v4.0.0.ipa",
           "entitlements": [
             "get-task-allow"
           ],
@@ -3932,13 +3932,13 @@
             "NSUserTrackingUsageDescription": "NSUserTrackingUsageDescription"
           },
           "iconAsset": "AppIcon",
-          "tag": "3.2.0",
-          "assetName": "BiliBiliMApp_8.89.0.v3.2.0.ipa",
-          "assetId": "766741606",
-          "updatedAt": "2026-11-19T07:45:29Z",
-          "date": "2026-11-19T07:47:01Z",
-          "notes": "功能\n- 重构插件设置页面，从b站设置页面右上角的「插件」按钮进入\n- 增加搜索选项\n- 增加直播间观看人数选项\n- 增加直播收入面板选项\n- 增加[首页-标签]选项\n- 移除[我的-联系客服]\n- 移除[搜索-热搜]\n- 移除[直播-运营添加的广告，比如仰望汽车直播]\n- 移除[首页-推荐-图文]\n- 移除[首页-推荐-漫画卡片]",
-          "releaseURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/tag/3.2.0"
+          "tag": "4.0.0",
+          "assetName": "BiliBiliMApp_8.89.0.v4.0.0.ipa",
+          "assetId": "983391661",
+          "updatedAt": "2027-01-01T11:31:27Z",
+          "date": "2027-01-01T08:04:34Z",
+          "notes": "功能\n- 适配9.24.0版本\n- 移除活动版块，比如跨年晚会\n- 8.89.0版本适配三倍速\n\n修复\n- 修复[未登录-点击我的]闪退问题",
+          "releaseURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/tag/4.0.0"
         }
       },
       "versions": [],
@@ -3951,7 +3951,7 @@
         "license": "MIT"
       },
       "order": [
-        "766741606"
+        "983391661"
       ],
       "bundleIdentifier": "tv.danmaku.bilianime",
       "displayName": "哔哩哔哩",
@@ -4115,23 +4115,23 @@
     },
     "repo:hugeblack/getmoreram": {
       "assets": {
-        "801231015": {
+        "982354471": {
           "bundleIdentifier": "com.aigch.nmsl",
           "version": "1.0",
           "buildVersion": "1",
           "displayName": "Get More Ram",
           "minOSVersion": "16.0",
-          "size": 2449921,
-          "sha256": "69e0c9f2f302be9555c9f30a0c4cd1d367bf930d6743f3b138e6d6723192b903",
+          "size": 2483990,
+          "sha256": "6f8182a1038d4259b7ac151687909b9179b8ca0d484a0596f3aad494a21a4fd0",
           "downloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "",
           "tag": "nightly",
           "assetName": "GetMoreRam.ipa",
-          "assetId": "801231015",
-          "updatedAt": "2026-11-27T16:35:49Z",
-          "date": "2026-11-27T16:35:48Z",
+          "assetId": "982354471",
+          "updatedAt": "2027-01-01T07:03:11Z",
+          "date": "2027-01-01T07:03:10Z",
           "notes": "This is a nightly release created automatically with GitHub Actions workflow.",
           "releaseURL": "https://github.com/hugeBlack/GetMoreRam/releases/tag/nightly"
         }
@@ -4146,7 +4146,7 @@
         "license": ""
       },
       "order": [
-        "801231015"
+        "982354471"
       ],
       "bundleIdentifier": "com.aigch.nmsl",
       "displayName": "Get More Ram",
@@ -4164,27 +4164,27 @@
     },
     "repo:kolbicz/cyanide-terminus": {
       "assets": {
-        "980214966": {
+        "984516623": {
           "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-          "version": "2.0.13",
-          "buildVersion": "2000013",
+          "version": "2.0.14",
+          "buildVersion": "2000014",
           "displayName": "Cyanide Terminus",
           "minOSVersion": "17.0",
-          "size": 8439070,
-          "sha256": "3c4c3ba8dadf483a9a5e65798b5eddae4c1ae73933a0aa385630f45ee77a5c1c",
-          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "size": 8547986,
+          "sha256": "dc21c17a4b01de11296b4d63cf165155b61221ac59691a61e19ae6ba85f09546",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocationWhenInUseUsageDescription": "Cyanide uses your location to show local weather in NiceBar Lite."
           },
           "iconAsset": "AppIcon",
-          "tag": "beta-11",
-          "assetName": "Cyanide-2.0.13-beta11.ipa",
-          "assetId": "980214966",
-          "updatedAt": "2026-12-31T21:05:55Z",
-          "date": "2026-12-31T21:05:56Z",
-          "notes": "Cyanide Terminus — Beta 11\n\n> ⚠️ Still an early beta. On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 11 can bring your icons back when a respring or restart has moved them. The new Disable Today View tweak removes the widgets page on the left, the iPad Dock and Hide Page Dots have new options, and Cylinder works on both screens of the iPhone Duo.\n\nThe app shows this beta as version 2.0.13. Beta 10 was 2.0.12.\n\nBefore you update: close Cyanide, restart your device, then install Beta 11 over Beta 10. Install it normally, not in LiveContainer. Your settings stay. If you skip the restart, respring once after the update, otherwise Double-Tap to Lock can't be changed or removed.\n\nOn iOS 17.0 – 18.7.1 or 26.0 – 26.0.1? Use Cyanide 1.x instead. Don't install Beta 11 there: it replaces Cyanide 1.x and only shows you where to get it.\n\nDon't update to iOS 27.3 or newer. Apple patched Terminus in this version. Cyanide only runs on iOS 27.0 to 27.2.1.\n\nNew\n\n- Icon Layout Backup: saves where your icons are, including pages, folders, widgets and the Dock. After one run it saves again each time you open an app or lock the device, even with Cyanide closed. If your icons have moved after a respring or restart, run Cyanide before you apply anything else. It asks whether to restore the saved layout or keep the current one. The layout from before a restore is kept too, so you can go back. Saving stops with a respring or restart and starts again with the next run. Restoring is confirmed on the iPhone 17 Pro Max with 27.0.1.\n- iPad Dock has options: show 1 to 8 recent apps, or turn the recent apps or the App Library button off. This is for the iPad Dock tweak on iPhones and doesn't change the Dock of an iPad. Not confirmed on a device yet.\n- Hide Page Dots can keep the empty slider on screen, so you can see where it is and don't tap it by accident. The option is off at first. Confirmed on the iPhone 17 Pro Max with 27.0.1.\n- Disable Today View: removes the page with widgets to the left of your first Home Screen page. Your widgets are kept, and the Lock Screen isn't changed. Turn it off or respring to bring the page back. If the Today View slides over the Home Screen on your device instead of being a page, Cyanide can't remove it and says so. From #394. Confirmed on the iPhone 17 Pro Max with 27.0.1, also together with Cylinder.\n- Hotspot TTL / Hop Limit (experimental, in Settings): sets the default IPv4 TTL and IPv6 hop limit of the iPhone's own traffic to 63, or back to 64. It doesn't change traffic from devices that use your hotspot, and it doesn't lift any limits of your plan. Launch Options can set 63 with every run; that is off at first. If Cyanide can't find both values on your iOS build, it changes nothing. A restart brings the usual values back. From #342. This version of it isn't confirmed on a device yet.\n\nRemoved\n\n- Arrange Pages in SBCustomizer, which filled each page with a fixed number of icons. It was only there because Cyanide couldn't restore your icon layout. Icon Layout Backup now does that.\n\nFixed\n\n- Cylinder: an icon you moved to another page now gets the effect too. Confirmed on the iPhone 17 Pro Max with 27.0.1.\n- Cylinder on the iPhone Duo: the effects now work on the inner screen, however many pages you have, and both halves move with every swipe (#305, #393). For both orientations, turn the open phone once after you apply Cylinder, while Cyanide is still connected. The contributor confirmed this on an iPhone Duo with 27.2.1.\n- SBCustomizer on the iPhone Duo: the Home Screen grid now applies to both screens, not just the outer one (#158, #405). We couldn't test this ourselves.\n- The bar with your pending changes was missing in portrait when Cyanide ran with the older iOS design, which some signing tools turn on (#331). Tested in the iPhone SE simulator.\n\nSupported devices\n\nThe same as in Beta 10. Both the model and the exact iOS build must match. The support matrix lists every device and build. Any combination not shown there as Supported or Experimental can't run tweaks. In Experimental mode, a run may fail or restart the device.\n\nKnown problems\n\n- iPhone 13 on 27.2.1: a second run without closing Cyanide can hang at \"Opening Duo SpringBoard session\" (#399).\n- Tendies Wallpapers may not show up after you apply them (#299).\n- iPhone 14 Pro and 14 Pro Max: a run can stop when Cyanide connects to the Home Screen, with \"guard exception fields were not monotonic\" in the log (#28, #317). Restart the iPhone and try again.\n- iPad Pro 11-inch, M2, Wi-Fi (iPad14,3) on 27.0 (24A437): Cyanide can restart the iPad when it tries to get kernel access (#378). Please don't run it there for now.\n- iPhone 11 on 27.2.1: one user got kernel access with Beta 9, but no Home Screen tweak would start (#372).\n- iPhone 14 on 27.2.1: App Switcher Grid leaves the App Switcher empty (#123).\n- Don't close or leave Cyanide during a run, a respring or while a tool is working. Wait for the result first. In LiveContainer, closing it can restart your iPhone even after a run (#142).\n- jinsb: Cyanide can't connect to the Home Screen while jinsb is connected, or after it was. Close jinsb, respring, then run Cyanide.\n- QuickLoader and repo scripts with timers need Cyanide open in the background. Turn them off before you close it. LiveWP, QuickLoader and repo scripts are off on iOS betas and on the iPhone 13 Pro with 27.0.1.\n- LiveWP: your normal wallpaper can show for a moment in Today View, in folders and when you swipe down in an app (#367).\n- Circle Icons: if Clock gets its usual shape back, run Cyanide again.\n- Not available on iOS 27 yet: SpringBoard Tools, Location Simulator, and Force Quit in the Process Viewer.\n- Font Overwrite: if the Home Screen keeps crashing with a new font, force-restart t…",
-          "releaseURL": "https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-11"
+          "tag": "beta-12",
+          "assetName": "Cyanide-2.0.14-beta12.ipa",
+          "assetId": "984516623",
+          "updatedAt": "2027-01-01T15:47:52Z",
+          "date": "2027-01-01T15:47:53Z",
+          "notes": "Cyanide Terminus — Beta 12\n\n> ⚠️ Still an early beta. On iOS 27, a tweak run can crash or restart your device. Most tweaks last until the next respring or reboot, but tools that change files or settings, such as Block Updates, Supervision and MobileGestalt, stay on until you undo them. Back up anything important first.\n\nBeta 12 brings Control Center buttons that work without opening Cyanide, 120 Hz in apps and on the Home Screen, folders without glass, a Dock in your own color, and a rotation lock for landscape. Changing a tweak's options no longer means turning it off and on again. On iOS 27 betas and builds we don't list, Cyanide can now work out what it needs by itself.\n\nThe app shows this beta as version 2.0.14. Beta 11 was 2.0.13.\n\nBefore you update: close Cyanide, restart your device, then install Beta 12 over Beta 11. Install it normally, not in LiveContainer. Your settings stay.\n\nIf you use Cyanide's Control Center buttons: the old ones are gone. Turn on CC Toggles, run Cyanide once, then add the new buttons in Control Center.\n\nOn iOS 17.0 – 18.7.1 or 26.0 – 26.0.1? Use Cyanide 1.x instead. Don't install Beta 12 there: it replaces Cyanide 1.x and only shows you where to get it.\n\nDon't update to iOS 27.3 or newer. Apple patched Terminus in this version. Cyanide only runs on iOS 27.0 to 27.2.1.\n\nNew\n\n- CC Toggles: three Control Center buttons that turn Location Services on or off, respring, or reboot. They work at once, even with Cyanide closed. Respring and reboot don't ask first. After each respring or restart, run Cyanide once before you use them again. All three are confirmed on the iPhone 17 Pro Max with 27.0.1.\n- Force 120 Hz: asks for 120 Hz whenever something moves, in apps and, if you turn it on, on the Home Screen. Close open apps once, because apps only get it when they start. iOS can still choose a lower rate, for example in Low Power Mode or when the iPhone is hot. It uses more battery; we haven't measured how much. Only offered on devices with a 120 Hz screen. Confirmed on the iPhone 17 Pro Max with 27.0.1.\n- Clear Backgrounds: removes the glass behind closed folders, open folders or both. It replaces SpringBoard Tools. Tested in the iOS 26 simulator, not confirmed on iOS 27 yet.\n- Spotlight Dismiss: when you open something from Spotlight and go home within a few seconds, you land on the Home Screen instead of the search. iPhone only. Confirmed on the iPhone 17 Pro Max with 27.0.1.\n- Landscape Lock: keeps apps in landscape, with the top of the device to the left or right. Control Center can only lock an iPhone in portrait. Apps without a landscape layout stay upright, as does the Home Screen on most iPhones. The lock stays after a respring or restart until you turn it off, here or in Control Center. You find it in Settings → One-Time Changes (#226). Tested in the iOS 26 simulator, not confirmed on iOS 27 yet.\n- PlsDontCrack (iPhone Duo only): your icons follow the hinge while you fold or open the phone. There are eight effects, which can replace the fold effect of iOS or play together with it. From #405. The contributor ran an earlier build on an iPhone Duo with 27.2.1; this version is only tested in the simulator.\n\nImproved\n\n- Changing options: if you change an option of an applied tweak, Cyanide puts it in the queue again, and the tweak stays on until the run. You can also choose Apply Again for one tweak, or Re-apply All in Packages, which first shows what would run (#414).\n- Hide Dock Background can show a color of your own instead, solid or see-through. The option is off at first. Tested in the iOS 26 simulator, not confirmed on iOS 27 yet.\n- Icon Layout Backup can export the saved layout as a file and import one. Importing doesn't move any icons yet: the next run asks whether to restore the imported layout. If other tweaks are active, respring before that run. The file lists your apps, folders and widgets, so think about who you share it with (#250). Not confirmed on a device yet.\n- Home Layout Extras: badges now grow and shrink with your icons. To set their size yourself, separately for the Home Screen and the Dock, turn off Badges match icon scale (#416). The iPhone 17 Pro Max with 27.0.1 accepted the matching size; how it looks there isn't confirmed yet. Your own sizes are only tested in the iOS 26 simulator.\n- Circle Icons: choose where icons are round: on the Home Screen, in the Dock, in open folders and in the App Library (#415). Not confirmed on a device yet.\n- iPad Dock: set its distance from the bottom of the screen (#413). This is for the iPad Dock tweak on iPhones. Not confirmed on a device yet.\n- Powercuff is now a tool of its own in Settings → System. Choose a level, then tap Apply Powercuff or Turn Off Powercuff. It can't run together with Home Screen tweaks, so it's no longer in Packages and no longer causes a warning after other runs (#349). It stays on until you turn it off or restart. Not confirmed on a device yet.\n- System Info no longer asks for kernel access when you open it. It asks only when you tap Read Battery Info and the battery can't be read without it.\n- CarPlay without Siri keeps CarPlay running after you disconnect, so the next connections should work too, until you restart the iPhone. Not tested in a car yet. If the message about Siri comes back, lift it again.\n\nRemoved\n\n- The old Control Center buttons that opened Cyanide. CC Toggles replaces location, respring and reboot. Their Shortcuts actions still work, and the CarPlay button stays.\n- SpringBoard Tools. It wasn't available on iOS 27. Use Clear Backgrounds for folders and Hide Dock Background for the Dock. There is no replacement for its Control Center, notification and App Switcher options. To change Liquid Glass more broadly, see WorkGlass, a separate project.\n\nFixed\n\n- Cylinder on the iPhone Duo: one run is now enough for both orientations, so you no longer have to turn the open phone. 3D effects stay behind the blur when you swipe to the App Library, and widgets should no…",
+          "releaseURL": "https://github.com/kolbicz/Cyanide-terminus/releases/tag/beta-12"
         }
       },
       "versions": [],
@@ -4197,7 +4197,7 @@
         "license": "AGPL-3.0"
       },
       "order": [
-        "980214966"
+        "984516623"
       ],
       "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "displayName": "Cyanide Terminus",
@@ -4233,15 +4233,15 @@
     },
     "repo:pxx917144686/app": {
       "assets": {
-        "978591755": {
+        "982489568": {
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.3.9",
+          "version": "3.4.0",
           "buildVersion": "1",
           "displayName": "APP",
           "minOSVersion": "17.0",
-          "size": 69424428,
-          "sha256": "62156bf7d1ad5a7a9750c7836738757fb3d9fe74339416ad58e2ba6cbd63ad60",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69461021,
+          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
           "entitlements": [],
           "privacy": {
             "NSCameraUsageDescription": "需要访问相机以扫描二维码下载应用。",
@@ -4249,13 +4249,13 @@
             "NSLocalNetworkUsageDescription": "需要访问本地网络以启动临时服务器，用于安装下载的应用程序。"
           },
           "iconAsset": "AppIcon",
-          "tag": "3.3.9",
-          "assetName": "APP_3.3.9.ipa",
-          "assetId": "978591755",
-          "updatedAt": "2026-12-31T14:49:41Z",
-          "date": "2026-12-31T08:32:46Z",
-          "notes": "js\n\n1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件",
-          "releaseURL": "https://github.com/pxx917144686/APP/releases/tag/3.3.9"
+          "tag": "3.4.0",
+          "assetName": "APP_3.4.0.ipa",
+          "assetId": "982489568",
+          "updatedAt": "2027-01-01T07:39:37Z",
+          "date": "2027-01-01T07:40:02Z",
+          "notes": "js\n\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
+          "releaseURL": "https://github.com/pxx917144686/APP/releases/tag/3.4.0"
         }
       },
       "versions": [],
@@ -4268,7 +4268,7 @@
         "license": ""
       },
       "order": [
-        "978591755"
+        "982489568"
       ],
       "bundleIdentifier": "com.pxx917144686.App",
       "displayName": "APP",
@@ -4540,27 +4540,27 @@
     },
     "repo:infinityf4p/tiebapure-ios": {
       "assets": {
-        "974514365": {
+        "984311704": {
           "bundleIdentifier": "dev.infinityf4p.tiebapure",
-          "version": "1.5.1",
-          "buildVersion": "65",
+          "version": "1.5.2",
+          "buildVersion": "66",
           "displayName": "TiebaPure",
           "minOSVersion": "16.4",
-          "size": 9595357,
-          "sha256": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4",
-          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9727719,
+          "sha256": "3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
           "entitlements": [],
           "privacy": {
             "NSPhotoLibraryAddUsageDescription": "用于将您选择的贴吧原图保存到系统照片。"
           },
           "iconAsset": "AppIcon",
-          "tag": "v1.5.1",
-          "assetName": "TiebaPure-v1.5.1-unsigned.ipa",
-          "assetId": "974514365",
-          "updatedAt": "2026-12-30T22:47:46Z",
-          "date": "2026-12-30T22:47:47Z",
-          "notes": "这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 TiebaPure-v1.5.1-unsigned.ipa 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4。\n\n版本说明和测试范围 · 全部代码变更",
-          "releaseURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1"
+          "tag": "v1.5.2",
+          "assetName": "TiebaPure-v1.5.2-unsigned.ipa",
+          "assetId": "984311704",
+          "updatedAt": "2027-01-01T15:01:20Z",
+          "date": "2027-01-01T15:01:21Z",
+          "notes": "我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 IamNewHands 提交的 #102 和 #103，也感谢 #104 和 #105 的反馈。\n\n安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 TiebaPure-v1.5.2-unsigned.ipa 后需自行签名。构建号 66，使用 Xcode 27.3 构建。\n\n发帖、回帖和删除等操作使用非官方接口，可能存在账号风险。此次线上验证仅涉及读取，写操作使用离线测试数据。\n\nSHA-256 为 3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2。\n\n全部代码变更",
+          "releaseURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2"
         }
       },
       "versions": [],
@@ -4573,7 +4573,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "974514365"
+        "984311704"
       ],
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "displayName": "TiebaPure",
@@ -4711,27 +4711,27 @@
     },
     "repo:34306/jinsb": {
       "assets": {
-        "981955729": {
+        "982797844": {
           "bundleIdentifier": "com.34306.jinsb",
-          "version": "2.4.0",
+          "version": "2.6.0",
           "buildVersion": "1",
           "displayName": "jinsb",
           "minOSVersion": "26.5",
-          "size": 3972490,
-          "sha256": "c850be9cc788a9c546617b4cb1cf87bcbd6570f1fc2ab3fd8288dc79fdf87d1a",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 4102203,
+          "sha256": "b9745340e27287ef60cd2ee33fe0049e6d7ce77d8aedac6798bd087a0dce7824",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "Reads a source of tweaks from a computer on your network."
           },
           "iconAsset": "AppIcon",
-          "tag": "2.4.0",
+          "tag": "2.6.0",
           "assetName": "jinsb.ipa",
-          "assetId": "981955729",
-          "updatedAt": "2027-01-01T05:08:16Z",
-          "date": "2027-01-01T05:08:17Z",
-          "notes": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n- LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\n\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\n\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\n\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool.",
-          "releaseURL": "https://github.com/34306/jinsb/releases/tag/2.4.0"
+          "assetId": "982797844",
+          "updatedAt": "2027-01-01T09:00:07Z",
+          "date": "2027-01-01T09:00:08Z",
+          "notes": "- Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n- Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n- Long lists load their icons in the background and read installed tweaks less often.\n- A source whose repo.json has a mistake now says what is wrong and where.\n\nTested on iPhone Duo, iOS 27.1: a source with 450 tweaks (160 KB and 23 MB lists), installing from it, the three searches, injection.\nNot tested: other devices.",
+          "releaseURL": "https://github.com/34306/jinsb/releases/tag/2.6.0"
         }
       },
       "versions": [],
@@ -4744,7 +4744,7 @@
         "license": ""
       },
       "order": [
-        "981955729"
+        "982797844"
       ],
       "bundleIdentifier": "com.34306.jinsb",
       "displayName": "jinsb",
@@ -4898,30 +4898,30 @@
     },
     "repo:impin2rex/laya": {
       "assets": {
-        "905574062": {
+        "983154989": {
           "bundleIdentifier": "com.music.laya",
-          "version": "1.10.1",
-          "buildVersion": "41",
+          "version": "1.10.2",
+          "buildVersion": "42",
           "displayName": "Laya",
           "minOSVersion": "16.0",
-          "size": 58150512,
-          "sha256": "1cb0b34a1b77f0cf02bb5ca98fac04b057bb88348ef44c54f86a2ed01aea9112",
-          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.1/Laya-1.10.1-ios.ipa",
+          "size": 58505987,
+          "sha256": "44e6a11469d8a740008d564e76bb395cc1f024fd9eadaa679eea0a29ba82e9f1",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.10.2/Laya-1.10.2-ios.ipa",
           "entitlements": [],
           "privacy": {
-            "NSLocalNetworkUsageDescription": "Laya finds Chromecasts and Google Cast speakers on your Wi-Fi so you can play music on them.",
+            "NSLocalNetworkUsageDescription": "Laya finds Chromecasts, Google Cast speakers and your other Laya devices on your Wi-Fi so you can play music on them.",
             "NSMicrophoneUsageDescription": "Laya listens through the microphone when you search by voice or recognize a song playing nearby.",
             "NSPhotoLibraryAddUsageDescription": "Laya saves your Replay and lyrics cards to your photo library when you tap Save.",
             "NSSpeechRecognitionUsageDescription": "Laya turns what you say into a search for songs, artists, albums and playlists."
           },
           "iconAsset": "AppIcon",
-          "tag": "v1.10.1",
-          "assetName": "Laya-1.10.1-ios.ipa",
-          "assetId": "905574062",
-          "updatedAt": "2026-12-19T10:54:07Z",
-          "date": "2026-12-19T09:49:34Z",
-          "notes": "What's Changed\n\n🌟 Highlights\n\n- Local Music on iPhone (iOS): Play audio files from Files > On My iPhone > Laya, bring songs in with the new Import music picker, or pick one folder (Downloads, say) in Settings. Local songs play from the phone and can go in playlists kept on the device.\n- Playlists on your device (All platforms): Make a playlist that lives on the phone or computer, with no account needed. Add local files or YouTube Music songs to it, and rename or delete it from its menu.\n- YouTube Premium audio (All platforms): A new Settings switch (off by default) asks YouTube for Premium's higher-quality formats: Opus at about 256 kbps or AAC 256. A free account with it on still plays the usual formats.\n- Lyrics stay with your downloads (Android, iOS & desktop): A download now carries the lyrics from the source you picked in the player, written into the file along with title, artist, album and cover. A downloaded song shows its own lyrics first. Pick another source and those replace them, offline too. Your picked source per song is now remembered across restarts.\n- Song info for downloads and local files (Android, iOS & desktop): Song info no longer says \"unavailable\" for downloaded or local songs. It shows the file's tags, format and size, with new Genre and File rows.\n- A smarter Preview (Android & iOS): The feed learns your taste from your playlists, liked songs and listening history. A surprise from the charts or a genre lands every 5–8 songs, and you can double-tap a video to like it..\n\n🤖 Android\n\n- Added App volume for DACs without volume control under Direct USB (off by default). A DAC with no volume control of its own stays on Direct USB, and Laya turns it down instead. At full volume the audio is untouched and stays bit-exact (#107).\n- New playlists can now be kept on This device, as on iOS. It's picked by default when you're signed out of YouTube Music.\n- Local files can be added to playlists on the device from their menu.\n- The lock screen's clock, lyrics and song details now have a soft shadow, so they stay readable over a white cover.\n- With Liquid Glass off in a light theme, the mini player and nav bar now have a visible edge against a white page.\n- The glass nav bar stands out from the page again in the dark theme.\n- A Tidal or Qobuz song whose session runs out mid-song now carries on from its YouTube copy instead of being skipped.\n- A lossless swap mid-song now waits for a server that can keep up, and drops a slow one early instead of after 25 seconds.\n\n📱 iOS\n\n- Added Local Music, an Import music picker and a music folder setting (see Highlights).\n- Added the Export compatible downloads switch. When on, new downloads are saved as \"Artist - Title\" in the Files app under On My iPhone > Laya.\n- Downloads now carry title, artist, album, cover and lyrics in the file, as on Android.\n- Local Music files are treated like downloads: no quality upgrade, no Revert to original, and they aren't cast.\n- Fixed every song failing after one slow HiRes FLAC until the app was restarted. Slow FLAC starts now fall back to the next source.\n- A source that fails to play now falls to the next-ranked one (JioSaavn, say) before YouTube.\n- YouTube Premium audio plays on iPhone too, and downloads with it are saved as MP4.\n- Fixed the cover art landing off screen in right-to-left languages such as Hebrew. Playback controls and the seek bar now stay left to right in every language.\n- Add songs on a device playlist now adds them to that playlist, instead of sending them to YouTube Music.\n- Add songs now appears in card menus.\n\n🖥️ Desktop (Windows, macOS & Linux)\n\n- Downloads now carry title, artist, album, cover and lyrics in the file.\n- Music videos stop decoding when no window shows them (minimized or in the tray), saving about 170 MB and most of the CPU with a 4K video.\n- Lower memory use when idle.\n- Playlists on the device can be renamed and deleted, and local files can be added to them.\n- Back now returns to an artist or genre page where you left it, instead of reloading it from the top.\n\n📺 Android TV\n\n- Back keeps a covered page's place, and an artist's bio stays expanded.\n- A Tidal or Qobuz song whose session runs out mid-song now carries on from its YouTube copy.\n- Added the YouTube Premium audio switch.\n\n✨ Preview (Android & iOS)\n\n- Double-tap to like: double-tap a Preview video to like the song, with a heart that pops where you tapped. The heart button still unlikes, and a single tap still pauses.\n- The feed now learns from your YouTube and Spotify playlists, liked songs and listening history, and mixes styles across each batch. What it learned resets when you sign out.\n- A surprise pick, the top song from a chart or genre, lands every 5–8 songs. Holding on one brings the next sooner; skipping pushes it back.\n- New discoveries start around song 12 instead of after song 19.\n- Opening an artist from Preview and going back returns you to the same song.\n- Hide tabs from the nav bar: Appearance settings can now hide Preview, Explore and Radio from the nav bar. A hidden Preview stops loading songs ahead.\n\n🧭 Navigation (All platforms)\n\n- Listen again on Home (#104): Home now shows Listen again (Replay Mix) and Forgotten favorites right away, instead of only after scrolling to the end.\n- Back keeps your place (#106): going back no longer resets Settings to the top, closes an artist's Show all grid, or snaps shelf rows back to their start. Works on Android, iOS, desktop and TV.\n\n🎵 Playlists (All platforms)\n\n- Add songs on a Spotify playlist now searches Spotify, so the song you pick is the song that's added.\n- Sorting by date keeps songs you just added at the top under newest first.\n- The Save to choice in the new-playlist form wraps onto a second line when it doesn't fit.\n- A playlist page's title updates as soon as you rename it.\n- Fixed Add songs from a Spotify playlist's long-press in the Library on Android opening an empty page.\n\n🐛 Fixes\n\n- Spotify Canvas no longer stays missing for a song aft…",
-          "releaseURL": "https://github.com/impin2rex/Laya/releases/tag/v1.10.1"
+          "tag": "v1.10.2",
+          "assetName": "Laya-1.10.2-ios.ipa",
+          "assetId": "983154989",
+          "updatedAt": "2027-01-01T10:31:56Z",
+          "date": "2027-01-01T09:36:46Z",
+          "notes": "What's Changed\n\n🌟 Highlights\n\n- Laya Connect (All platforms): Move your music between phone, computer and TV on the same Wi-Fi. Pair once with a 6-digit code, then pick the device from the audio output list. Playback carries on from the same spot. iPhones can send music but can't receive it yet (#126).\n- Play all on Home (All platforms): Play a whole Home shelf in order with one tap.\n- Customisable navigation bar (Android & iOS): Show icons only, and choose whether the glass bar shrinks as you scroll, stays expanded or stays small.\n- See why a song isn't lossless (Android & desktop): The audio pipeline shows when Laya is still looking for a lossless copy, and the reason if it can't get one (#147).\n- Playlist from a folder (Android, iOS & desktop): Create a playlist from a folder of local music (#132).\n- macOS media controls: Control Center, the lock screen, media keys and headphone buttons now control Laya.\n- Korean (Android, iOS & TV): Joins desktop, which already had it (#137).\n\n⚠️ Discord sign-in has changed\n\n- Signing in with a Discord account token has been removed on every platform. Saved tokens are deleted when you update.\n- Android now uses Discord's official SDK and needs the Discord app installed. Presence is off by default, so turn it on again in Settings (#125).\n\n✨ New\n\n🤖 Android\n\n- Lock screen player: Keep the screen on while music plays, and show Spotify Canvas full screen. Both are off by default. Canvas needs a Spotify sign-in.\n- vivo and OPPO build: Laya-1.10.2-island-universal.apk is made to show Laya in Origin Island and Fluid Cloud. It installs as a separate app with its own sign-in, and can't be installed alongside NetEase Cloud Music. It hasn't been tested on a vivo or OPPO phone yet, so please tell us how it goes (#111).\n\n🖥️ Desktop\n\n- Interface scale: 75% to 175%, under Settings > Appearance or with Ctrl/Command and +, − or 0 (#75, #138).\n- Search regular YouTube: Find and play the exact upload you pick. Off by default, under Advanced options (#130).\n- Proxy and WireGuard: Send only Laya's YouTube traffic through an HTTP CONNECT proxy or a WireGuard profile (#124, #129).\n- Lossless verification in Laya (Windows): Verify Tidal and Qobuz in a Laya window instead of your browser. Off by default, under Settings > Playback > Sources (#131).\n- Revert to original and Upgrade quality are now in the playing song's row menu (#75).\n\n🏠 Home, playlists and appearance\n\n- The Preview card shows the next three songs. Tap a cover to start there (Android & iOS).\n- Spotify rows on Home now vary, and refresh after half an hour away or on a new day.\n- Home page titles scroll away, and artwork reaches the top of the screen.\n- Add public Spotify playlists to your Spotify library from their page (Android & iOS).\n- Turn off cover colours on album and playlist pages (Android, iOS & TV) (#119).\n- Use square video thumbnails (Android, iOS & desktop) (#109).\n\n🐛 Fixes\n\nPlayback and quality\n\n- A quality upgrade no longer restarts the song (#134).\n- A stream that stops early is retried instead of playing silence (#135).\n- \"Upgrading quality\" stays visible until the better copy starts or the search ends.\n- Lossless copies are no longer refused because a source lists the wrong length.\n- Tidal and Qobuz sessions drop less often. They renew hourly while Laya is open, and on TV also while it's closed.\n- Short addon outages no longer make Laya miss a song (#145).\n- Stations and party queues no longer repeat a song as a second upload. Covers, remixes and live versions are kept (#142).\n- Songs, artists and Canvas match better across languages (#122).\n- Music videos you've played before start faster after a restart.\n\nDesktop\n\n- Songs that fail to start show a retry button and keep your position (#146).\n- Crossfades no longer drop the next song's quality upgrade (#146).\n- Playback buffers briefly after a stall instead of playing in bursts (#113).\n- Opening Laya twice shows the running window instead of hanging.\n- Fixed a crash when hovering over the queue's \"add all\" button (#114).\n- Lyrics are smoother, with less redundant drawing (#123).\n- Laya starts in your saved or system language (#122).\n- Old installers are cleaned up, and interrupted updates can be retried (#144).\n\nLibrary and interface\n\n- Removing songs from Spotify playlists works again (#116).\n- The + button no longer stays greyed out on some YouTube Music playlists.\n- The Library updates as soon as you save or remove a playlist (Android & iOS).\n- Podcast pages list their episodes (#118).\n- Leaving a full-screen video no longer leaves the player stuck in landscape (Android & iOS).\n- Menus are solid when Reduce dynamic blur is on (#121), and TV dialogs follow Reduce Transparency.\n- Playback buttons are centred when the volume bar is hidden (#117).\n- Downloaded models can be deleted as soon as they finish (#141).\n- Restored lyrics choices are no longer overwritten (#143).\n- Added missing Traditional Chinese text (Android).\n\n💬 Community\n\n- Thanks to @seo-rii for #122, #123, #124, #129, #130, #131, #138 and #141–#147.\n- Join us on Reddit: r/LayaMusic\n\nFull Changelog: v1.10.1...v1.10.2",
+          "releaseURL": "https://github.com/impin2rex/Laya/releases/tag/v1.10.2"
         }
       },
       "versions": [],
@@ -4934,7 +4934,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "905574062"
+        "983154989"
       ],
       "bundleIdentifier": "com.music.laya",
       "displayName": "Laya",
@@ -4943,7 +4943,7 @@
       ],
       "entitlementsSource": "repo:iosApp/iosApp/iosApp.entitlements",
       "privacy": {
-        "NSLocalNetworkUsageDescription": "Laya finds Chromecasts and Google Cast speakers on your Wi-Fi so you can play music on them.",
+        "NSLocalNetworkUsageDescription": "Laya finds Chromecasts, Google Cast speakers and your other Laya devices on your Wi-Fi so you can play music on them.",
         "NSMicrophoneUsageDescription": "Laya listens through the microphone when you search by voice or recognize a song playing nearby.",
         "NSPhotoLibraryAddUsageDescription": "Laya saves your Replay and lyrics cards to your photo library when you tap Save.",
         "NSSpeechRecognitionUsageDescription": "Laya turns what you say into a search for songs, artists, albums and playlists."
@@ -4963,15 +4963,15 @@
     },
     "repo:mirazbakis/altload": {
       "assets": {
-        "966743337": {
+        "984567903": {
           "bundleIdentifier": "com.mirazbakis.altload",
-          "version": "3.3.0",
-          "buildVersion": "32",
+          "version": "3.4.0",
+          "buildVersion": "33",
           "displayName": "AltLoad",
           "minOSVersion": "17.4",
-          "size": 25553481,
-          "sha256": "7037cf1f5863fe31ffbf00015084cc1ceb0d90a796f8358e406a39c691d663be",
-          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.3.0/AltLoad.ipa",
+          "size": 26269612,
+          "sha256": "2a2e06794b279237d0368e4883e53c1374332044fb82f06ce62f912c178e1c8e",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.4.0/AltLoad.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "AltLoad uses your local network to discover devices and complete pairing.",
@@ -4979,13 +4979,13 @@
             "NSLocationWhenInUseUsageDescription": "AltLoad can use location to keep running in the background while you complete pairing in Settings."
           },
           "iconAsset": "AltLoad",
-          "tag": "v3.3.0",
+          "tag": "v3.4.0",
           "assetName": "AltLoad.ipa",
-          "assetId": "966743337",
-          "updatedAt": "2026-12-29T18:24:21Z",
-          "date": "2026-12-29T18:24:22Z",
-          "notes": "AltLoad 3.3.0\n\nAltLoad stays signed in, Sources got better, and there are 35 new languages.\n\nNew\n- Staying signed in. AltLoad keeps Apple's token after a sign-in, so installs, refreshes and updates don't need a new sign-in until the token ends or Apple refuses it. You sign in once after this update. Signing out deletes it (#64).\n- Codes by phone call. Apple can call one of your numbers and read the code out.\n- Client Config. Settings › Anisette › Client Config sets what AltLoad tells Apple about the device it signs in from. It reads and writes SideStore's file.\n- JIT for apps inside LiveContainer. Tools › JIT lists them and opens them directly.\n- Betas in Sources. Test versions have their own section and are never offered as an update.\n- 35 new languages, 80 in all, including Bulgarian, Croatian, Georgian, Nepali, Serbian, Slovak and Welsh. Native speakers haven't read the new ones yet.\n\nFixed\n- Apple ID sign-in stops at the first refused password instead of trying another server, so an Apple ID is less likely to be locked (#68).\n- Two sign-ins no longer run at the same time, so it's clear which one a code is for.\n- When Apple won't send a text, you can still get the code another way.\n- A source that doesn't answer keeps its apps in the list, with the date they were last read.\n- Very long sources only build the rows on screen.\n- An app can be refreshed after its IPA was deleted, when it only needs a new profile.\n- The expiry reminder has a short title, with the app, the date and the days left in the text (#66).\n- Many corrections in the older languages.\n\nChanged\n- AltLoad no longer pauses sign-ins for 15 minutes (#63, #67). After a refusal, automatic refresh leaves that Apple ID alone until a refresh you start yourself works.\n- Automatic goes on to every anisette server that may work, not only three. A server you pick in Settings is the only one used.\n- A new build of the same version counts as an update, for apps installed from a source with this version or later.\n- Reset Anisette Data signs you out.",
-          "releaseURL": "https://github.com/mirazbakis/AltLoad/releases/tag/v3.3.0"
+          "assetId": "984567903",
+          "updatedAt": "2027-01-01T15:59:28Z",
+          "date": "2027-01-01T15:31:57Z",
+          "notes": "AltLoad 3.4.0\n\nApple ID sign-in works again, and there are new tools for logs, crashes and older versions.\n\nIf 3.3.0 can't sign in to install this update: open Settings › Anisette › Client Config there, set the serial number to C02000010000, save, and try again. Clear it after the update.\n\nNew\n- Live Logs. Tools › Live Logs shows what an app writes while it runs. You can search, show only errors, and share the lines.\n- Crash Reports. Tools › Crash Reports lists the apps that crashed, says why in plain words, and lets you share the report.\n- History. Tools › History keeps the versions you installed. You can install one again while AltLoad or a source still has it.\n- This iPhone. Battery health and charge cycles, free storage, and a restart.\n- Progress for each app while apps are refreshed, right in the list (#73).\n- Skip This Update, in an app's menu, until there's a newer one.\n- URL schemes and extensions. Customize can add URL schemes to an app, and extensions from a .zip or .deb.\n- Search and sort in Your Apps, once there are more than five.\n- A bell for each source turns its update notifications on or off.\n- No VPN at home, for routers set up to send 10.7.0.1 back to the iPhone. It's in Settings › Connection Details.\n- Discord is in About.\n\nFixed\n- Apple ID sign-in no longer stops at error -20970. Apple stopped accepting the serial number AltLoad used, so each sign-in now has its own (#76).\n- An app downloaded from a source no longer loses its IPA before it's installed (#71).\n- \"Certificate revoked\" goes away after an app is signed again (#71).\n- AltLoad closes by itself when it updates or refreshes itself, instead of stopping at 70% (#71).\n- Cancel works in every step of an install (#72).\n- Downloading an app no longer deletes the IPA of another app whose name starts the same way.\n\nChanged\n- An app signed with a revoked certificate says so, and isn't sent to the iPhone a second time (#75).\n- AltLoad warns you before you install an older version over a newer one from a source.\n- Pairing files go to the right place in more apps.",
+          "releaseURL": "https://github.com/mirazbakis/AltLoad/releases/tag/v3.4.0"
         }
       },
       "versions": [],
@@ -4998,7 +4998,7 @@
         "license": "NOASSERTION"
       },
       "order": [
-        "966743337"
+        "984567903"
       ],
       "bundleIdentifier": "com.mirazbakis.altload",
       "displayName": "AltLoad",
@@ -5274,15 +5274,15 @@
     },
     "repo:goldenshq/goldennugget-mobile": {
       "assets": {
-        "961485954": {
+        "983777821": {
           "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
-          "version": "10.2",
-          "buildVersion": "15",
+          "version": "10.3",
+          "buildVersion": "17",
           "displayName": "GoldenNugget",
           "minOSVersion": "26.0",
-          "size": 10914474,
-          "sha256": "66c2c6840d76d404905d05c0b351d5ace09db0593fef723a32db745bc709a1b9",
-          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+          "size": 10788516,
+          "sha256": "2ed389cf90b09bb743e9fbd330a6ad1411e905969f05ecb0f0acbf2a8d742d6f",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "GoldenNugget publishes an iOS 27 wireless pairing service on the local network so this iPhone can pair with itself and generate its own pairing file without a computer.",
@@ -5292,13 +5292,13 @@
             "NSPhotoLibraryUsageDescription": "GoldenNugget backs up your photos and videos into this app's container so they can be restored after a reset."
           },
           "iconAsset": "AppIcon",
-          "tag": "10.2",
+          "tag": "10.3",
           "assetName": "GoldenNuggetMobile.ipa",
-          "assetId": "961485954",
-          "updatedAt": "2026-12-28T23:24:49Z",
-          "date": "2026-12-28T23:24:59Z",
-          "notes": "GoldenNugget Mobile 10.2\nGeneral\n- Add more daemons\n- Unlock GIF preview limits on wallpaper downloader page\nFixes\n- Prevet possible segfault crashes on home page\n- Fix PHPhotosErroDomain -1",
-          "releaseURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/10.2"
+          "assetId": "983777821",
+          "updatedAt": "2027-01-01T13:02:13Z",
+          "date": "2027-01-01T13:03:25Z",
+          "notes": "GoldenNugget Mobile 10.3\nHappy new year!\nGeneral\n- Rename Crash Reporter into Error Reporter\n- Remove AFC media backup/restore (Deprecated in 9.7.12)\n- Drop xtool suport for building\n- Remove Presets Version 1 and 2 support (Deprecated in 10.0)\n- Stop creating Last Apply and Rollback presets\n- Add \"Remove All Media from phone\" after backup done (opt in)\n- Make media backup run parallel with protective\n- Prevent segfaults in simpleidevice C code\n- Remove backupd daemon\n- Remove not working tweaks\nBug Fixes\n- Stop error reporter from counting everything as critical error",
+          "releaseURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/tag/10.3"
         }
       },
       "versions": [],
@@ -5311,7 +5311,7 @@
         "license": "AGPL-3.0"
       },
       "order": [
-        "961485954"
+        "983777821"
       ],
       "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
       "displayName": "GoldenNugget",
@@ -8227,28 +8227,28 @@
     },
     "repo:ephone-ios/ephone": {
       "assets": {
-        "978710574": {
+        "985458201": {
           "bundleIdentifier": "com.ephone.app",
-          "version": "2.2.11",
-          "buildVersion": "78",
+          "version": "2.2.15",
+          "buildVersion": "82",
           "displayName": "ePhone",
           "minOSVersion": "15.0",
-          "size": 89265108,
-          "sha256": "ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
+          "size": 89284335,
+          "sha256": "cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "ePhone uses the local network for its guest downloads and device tools.",
             "NSMicrophoneUsageDescription": "ePhone uses the microphone for apps running inside its emulated phone screen."
           },
           "iconAsset": "AppIcon",
-          "tag": "v2.2.11-build.78",
-          "assetName": "ePhone-2.2.11-adhoc.ipa",
-          "assetId": "978710574",
-          "updatedAt": "2026-12-31T15:15:28Z",
-          "date": "2026-12-31T15:15:30Z",
-          "notes": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.11, build 78.\n\n- File: ePhone-2.2.11-adhoc.ipa (89,265,108 bytes)\n- SHA-256: ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6\n- Needs: iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\nWhat is new in 2.2.11\n\nVersion 2.2.11 adds memory, large-write and iOS 27 repeat-boot fixes for the problems that stopped large GSIs (ColorOS 16) and Xubit on new iPhones.\n\n- More memory on iOS 27. ePhone now asks for Apple's Increased Memory Limit permission (com.apple.developer.kernel.increased-memory-limit). Without it, iOS 27 gives a sideloaded app only about 3.3 GB, even on an iPhone 18 Pro, and iOS ended ePhone with no error when a large GSI used up that budget. With the permission, iOS gives ePhone about 6–8 GB. Xcode with a Personal Team, AltStore, current SideStore builds and iloader grant it on free Apple IDs. A signing tool that cannot grant it drops the permission, and ePhone still installs with the old limit.\n- Steady large writes. The ZIP and gzip unpackers, the firmware copy and the Android sparse image converter now flush to disk every 64 MB instead of keeping gigabytes of dirty data in memory. Large images unpack and copy without using up the app memory budget.\n- Real engine errors. When QEMU stops with a code, the card now shows QEMU's own last error message after the code, and the full text goes to qemu-stderr.log in the phone folder. Before, QEMU's message was lost and the card only said “QEMU exited with code 1.”\n- Boots on iOS 27. iOS 27 refuses to load engine copies from the app's data folder, so the temporary copies no longer load there. The IPA now carries five signed copies of each ARM64 engine instead of three: one app launch gives 5 boots with JIT off, or 5 JIT boots plus 5 interpreter fallback boots with JIT on. When the copies are used, the card now says to close ePhone fully from the app switcher, open it again and tap Boot. The IPA is about 25 MB larger.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit aaba50a (run).",
-          "releaseURL": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.11-build.78"
+          "tag": "v2.2.15-build.82",
+          "assetName": "ePhone-2.2.15-adhoc.ipa",
+          "assetId": "985458201",
+          "updatedAt": "2027-01-01T19:23:17Z",
+          "date": "2027-01-01T19:16:46Z",
+          "notes": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.15, build 82.\n\n- File: ePhone-2.2.15-adhoc.ipa (89,284,335 bytes)\n- SHA-256: cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb\n- Needs: iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\nWhat is new in 2.2.15\n\nVersion 2.2.15 makes downloads continue through short network drops and busy server moments, and retries a failed download by itself.\n\n- Automatic download retry. A long download from a public mirror can stop with a lost connection or a temporary HTTP 500 error from the server. Before, ePhone stopped and started again from zero on the next try. Now ePhone retries the same download up to four times, after 2, 4, 6 and 8 seconds. When the server supports it, the download continues from the bytes already saved instead of starting over.\n- Clear result when a retry cannot help. When a link is wrong, a web page is returned, or the file is empty, setup still stops with the same clear message. Only temporary network and server errors are retried.\n- What to do. Install 2.2.15. Your installed phones stay as they are. Tap Download on any tile and keep ePhone open while setup runs.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit 5cabdfb (run).",
+          "releaseURL": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.15-build.82"
         }
       },
       "versions": [],
@@ -8261,7 +8261,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "978710574"
+        "985458201"
       ],
       "bundleIdentifier": "com.ephone.app",
       "displayName": "ePhone",
@@ -13154,12 +13154,12 @@
       "versions": [
         {
           "bundleIdentifier": "net.atlasclient.ios.atlaspe",
-          "version": "3.1.0",
-          "buildVersion": "18",
+          "version": "3.2.1",
+          "buildVersion": "23",
           "displayName": "Atlas Launcher",
           "minOSVersion": "16.1",
-          "size": 23238614,
-          "sha256": "34ceba085d110816c3aaca806e517503f8e503dc2381de75eebc0584e90050cb",
+          "size": 24277531,
+          "sha256": "58574055f4aa84d9946bdf02a8dd70247e5d8d70e273b065e19fbe60e054bea2",
           "downloadURL": "https://cdn.atlasclient.net/ios/launcher/latest",
           "entitlements": [],
           "privacy": {
@@ -13171,15 +13171,15 @@
             "NSPhotoLibraryUsageDescription": "Used to read and write Minecraft images."
           },
           "iconAsset": "AppIcon",
-          "date": "2026-12-17T20:35:33Z",
+          "date": "2027-01-01T09:55:47Z",
           "notes": ""
         }
       ],
       "current": {
-        "etag": "W/\"16297d6-1a285b79e90\"",
-        "lastModified": "Thu, 17 Dec 2026 20:35:33 GMT",
-        "length": "23238614",
-        "sha256": "34ceba085d110816c3aaca806e517503f8e503dc2381de75eebc0584e90050cb"
+        "etag": "W/\"172721b-1a2d0ad48d3\"",
+        "lastModified": "Fri, 01 Jan 2027 09:55:47 GMT",
+        "length": "24277531",
+        "sha256": "58574055f4aa84d9946bdf02a8dd70247e5d8d70e273b065e19fbe60e054bea2"
       },
       "bundleIdentifier": "net.atlasclient.ios.atlaspe",
       "displayName": "Atlas Launcher",
@@ -13673,8 +13673,8 @@
         }
       ],
       "current": {
-        "etag": "\"dnzhfiffbaps-xarsg\"",
-        "lastModified": "Fri, 01 Jan 2027 04:26:07 GMT",
+        "etag": "\"dnzsn51sng8w-xarsg\"",
+        "lastModified": "Fri, 01 Jan 2027 13:13:17 GMT",
         "length": "55929904",
         "sha256": "125d04684b1e15f5a562f5a4bfa18d79451af22bec475034df2c7c8538b2283f"
       },
@@ -13942,25 +13942,25 @@
     },
     "repo:celia-sh/hana": {
       "assets": {
-        "979780190": {
+        "983252361": {
           "bundleIdentifier": "sh.celia.hana",
-          "version": "1.2.0",
-          "buildVersion": "84",
+          "version": "1.2.1",
+          "buildVersion": "93",
           "displayName": "Hana",
           "minOSVersion": "26.0",
-          "size": 8292933,
-          "sha256": "c43b8952c84ba5ffbb18de7a75e4f8fe91ad5d4d67ea131fda18c29647a77e95",
-          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
+          "size": 8292014,
+          "sha256": "8c8ab4aaf8190c8bf78a2fb83153b56f298d7e442fd464c3221d1e15a613882f",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "AppIcon",
-          "tag": "v1.2.0",
-          "assetName": "Hana-iOS-1.2.0-84-unsigned.ipa",
-          "assetId": "979780190",
-          "updatedAt": "2026-12-31T19:15:53Z",
-          "date": "2026-12-31T19:15:54Z",
-          "notes": "What's Changed 🧐\n\n新增\n\n- 支持 iPhone Duo，内屏和外屏分别排版，展开后视频详情页分为两栏显示。\n- macOS 的主导航移至窗口顶部的标签栏，设置窗口改为固定侧边栏。\n- 锁定屏幕和控制中心的「正在播放」会显示视频标题、作者和封面。\n\n改进\n\n- 轻点详情页的下载按钮现在会直接按「下载偏好」中的清晰度下载，长按可选择其他清晰度。\n- 在宽屏上，首页各分区只显示完整的行，可通过「查看全部」浏览其余视频。\n- 视频卡片更加简洁，并适配屏幕圆角和侧边栏。\n- 切换布局时，视频详情页会保留播放器和评论。\n- 视频开始播放前会持续显示封面。\n- 多选视频时，网格布局和滚动位置保持不变；订阅页的选择操作移至工具栏。\n- macOS 版跟随系统强调色，表单采用系统原生布局，并重新设计了搜索筛选窗口。\n- 排序菜单改用系统选择器，删除和退出登录等操作的确认改为居中提示框。\n- 移除了「我的」页面的计数和重复入口。\n- 合并了重复的设置项，从视频页点击标签或作者不再写入搜索历史。\n\n修复\n\n- 修复了在 iPhone Duo 外屏全屏播放后展开，内屏卡在竖屏的问题。\n- 修复了登录后「网络与站点」页面无响应的问题。\n- 修复了刷新过程中离开页面时提示「cancelled」的问题。\n- 修复了双栏布局中滚动条位置不正确的问题。\n\n变更\n\n- 现在仅支持通过网页登录。\n\n说明\n\n新年快乐～\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\nbash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：添加到侧载工具 ↗️",
-          "releaseURL": "https://github.com/celia-sh/hana/releases/tag/v1.2.0"
+          "tag": "v1.2.1",
+          "assetName": "Hana-iOS-1.2.1-93-unsigned.ipa",
+          "assetId": "983252361",
+          "updatedAt": "2027-01-01T10:56:09Z",
+          "date": "2027-01-01T10:56:20Z",
+          "notes": "What's Changed 🧐\n\n修复\n\n- 修复了更新 App 后，已下载的视频在下载列表中闪现一下又消失的问题。\n- 修复了竖版视频全屏时被强制转为横屏的问题；现在会等读到视频尺寸后再判断，接近方形的视频不再旋转。\n- 修复了滑动订阅作者时卡顿的问题。\n- 修复了首页横幅在小屏 iPhone 上明明有空间、文字却被缩小的问题。\n- 修复了视频页「系列影片」中当前视频外多套一层卡片、封面高低不一的问题。\n- 修复了「网络与站点」中代理端口号被加上千位分隔符的问题。\n\n改进\n\n- 网页解析移至后台进行，加载页面时界面不再卡顿。\n- 停留在首页顶部时，横幅不再被顶部模糊遮挡。\n- 已看标记改为一个对勾。\n- 「网络与站点」中的各项使用各自的图标。\n\n变更\n\n- 封面的已看标记默认关闭，可在「设置 → 播放」中打开「显示已看标记」。\n\n说明\n\n如果更新后下载列表变空，视频文件并没有丢失，更新到此版本后会重新显示。\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\nbash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：添加到侧载工具 ↗️",
+          "releaseURL": "https://github.com/celia-sh/hana/releases/tag/v1.2.1"
         }
       },
       "versions": [],
@@ -13973,7 +13973,7 @@
         "license": "AGPL-3.0"
       },
       "order": [
-        "979780190"
+        "983252361"
       ],
       "bundleIdentifier": "sh.celia.hana",
       "displayName": "Hana",
@@ -15098,15 +15098,15 @@
     },
     "repo:frizzlem/sideinstaller": {
       "assets": {
-        "966604917": {
+        "983447270": {
           "bundleIdentifier": "com.frizzlem.sideinstaller",
-          "version": "2.7.4",
+          "version": "2.7.5",
           "buildVersion": "1",
           "displayName": "SideInstaller",
           "minOSVersion": "17.4",
-          "size": 14075619,
-          "sha256": "27d1360461cbf82eaf48c993b5a9d64e0399c73b4730e856cd207c9f26acc5ed",
-          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.4/SideInstaller.ipa",
+          "size": 14078940,
+          "sha256": "b3e4b9a24efa431b00b3444f933cf92e305aa914f27949f3f7d74a859a0e4fbb",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.5/SideInstaller.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "SideInstaller advertises an on-device pairing service so this iPhone can pair with it, and connects to the local lockdown daemon to install apps.",
@@ -15114,13 +15114,13 @@
             "NSLocationWhenInUseUsageDescription": "SideInstaller can use location to keep running while you approve pairing in Settings."
           },
           "iconAsset": "AppIcon",
-          "tag": "v2.7.4",
+          "tag": "v2.7.5",
           "assetName": "SideInstaller.ipa",
-          "assetId": "966604917",
-          "updatedAt": "2026-12-29T17:56:22Z",
-          "date": "2026-12-29T17:56:23Z",
-          "notes": "v2.7.4: Very large sources no longer hang Sources\n\nFixed\n- A very large source no longer hangs Sources (#280). With a source of some 11,000 apps the page built a row for every app at once and decoded every icon at full size, so iOS closed SideInstaller a few seconds after the page was opened, every time, and the source could not be removed. The list now builds only the rows on screen, icons are decoded at the size they are drawn, off the main thread, and the list of apps is sorted once per change, not on every redraw.",
-          "releaseURL": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.4"
+          "assetId": "983447270",
+          "updatedAt": "2027-01-01T11:43:38Z",
+          "date": "2027-01-01T11:43:39Z",
+          "notes": "v2.7.5: Sign-in gets past Apple's error -20970\n\nFixed\n- Sign-in gets past Apple's error -20970, \"Your account information was entered incorrectly\". Since 1 January 2027 Apple refuses the serial number SideInstaller 2.7.3 and 2.7.4 signed in with, whatever the address, so your account and your password are fine. SideInstaller now uses another one, as iLoader 2.4.9 does. Apple may ask for a verification code again.\n- SideStore gets the new number too. Installing it again with SideInstaller replaces the old one, also in a SideStore you've already opened.\n- With the old number typed by hand in Settings › Anisette Server › Client config, the error now points there.\n\nUpdating from 2.7.2, 2.7.3 or 2.7.4\nThese versions can't sign in to sign their own update until you change the number by hand: open Settings › Anisette Server › Client config, enter C02000010000 as the serial number, save, and sign in again. Or install 2.7.5 from sideinstaller.net.\n\nThanks to @Maotechh for the fix (#297).",
+          "releaseURL": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.5"
         }
       },
       "versions": [],
@@ -15133,7 +15133,7 @@
         "license": "NOASSERTION"
       },
       "order": [
-        "966604917"
+        "983447270"
       ],
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "displayName": "SideInstaller",
@@ -15268,28 +15268,28 @@
     },
     "repo:mikasa-san/samae": {
       "assets": {
-        "978751057": {
+        "984625543": {
           "bundleIdentifier": "com.hitori.samae",
-          "version": "3.9.3",
-          "buildVersion": "38",
+          "version": "3.9.9",
+          "buildVersion": "44",
           "displayName": "Samae",
           "minOSVersion": "26.0",
-          "size": 21661201,
-          "sha256": "c3a85b1f6e0c9d0d9b2480b4b2181b148a2b309d428dc0e15263613e4a108660",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "size": 22845097,
+          "sha256": "5d126db552dffd20205147643e65db067cbe5b98ee1ed5dcf86b538aeca3c420",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
           "entitlements": [],
           "privacy": {
             "NSPhotoLibraryAddUsageDescription": "Save wallpaper snapshots to your photo library.",
             "NSPhotoLibraryUsageDescription": "Choose a photo for a custom icon or Wallet card."
           },
           "iconAsset": "AppIcon",
-          "tag": "3.9.3",
-          "assetName": "Samae_3.9.3.ipa",
-          "assetId": "978751057",
-          "updatedAt": "2026-12-31T15:23:49Z",
-          "date": "2026-12-31T15:19:43Z",
-          "notes": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- New compiled tweaks. Add RealActionButton (one and two Action-button presses, with separate app/shortcut targets), ClipLog (copied-text/image history opened from the keyboard or the Action button) and Themes (SnowBoard/Anemone icon themes from Documents/Themes). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- Atria, 2nd and NetHUD. Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; NetHUD applies the last colour of a quick burst instead of the first.\n- Injection on a different shared-cache address. App targets that map the system libraries elsewhere (WeChat on A15 and later) now get relocated shared-cache pointers in both directions, and app injection finds their system libraries. The 27.0.1 lock swap checks the known stack depth first, cutting the time the task lock is held. Early 27.0 beta ANE errors reported as Program load failure (0x10004) are accepted as the pinned post-store reject.\n- Lower battery use. The call pump waits on the result word for the target's wake-up instead of polling every 0.5 ms, with fallback if wake-ups fail. Tweak and JavaScript timers rest while the display is off. The keep-alive assertion asks RunningBoard for stronger termination resistance and a jetsam priority.\n- Model-copy cleanup. Remember models loaded or compiled with an ANE statistics mask and purge their copies through the ANE client after the kernel session. The native Log tab gains a trash button that asks iOS to run its dangling-model cleanup, warns that it can take minutes, and logs free space at one, three, five and ten minutes. iOS keeps copies younger than a day.\n- Runtime Settings. The native Log tab gains a gear button with Inject when runtime opens and Return to Home Screen; failed or partially installed runs still wait for an explicit Inject. The idle-timer override now lasts only while injection runs or while a keep-alive is absent.\n- Not ported. JinSB's standalone app-wide auto-injection and background Shortcuts Inject action. Samae's native runtime is an explicit per-run choice and must release its Terminus session first; there is no always-native app shell. The runtime settings cover the safe per-runtime part.\n- Terminus on iPhone 11 (iPhone12,1) / iOS 27.0.1 (24A446). The exact kernel derives redirected A13 planes (reads 237/238, writes 93/94), but the native H12 read model is baked for the legacy planes. The redirect target now uses the generic read graph, the H12 one-map zero graph, the H12 compiler-clone transport and max-write completion acceptance, with the exact-write caller procedure at plane 163. This was the missing path: without the clone transport the max-write model failed with ANE error 53 (\"no memory\"), so the acknowledgement cache never redirected. It now reaches a live KRW session and the Terminus sandbox tokens on a physical iPhone 11. A failed start reports the engine's actual error instead of only the generic kernelcache/network suggestion.\n- Chinese Font Overwrite restored. PingFangUI-names.json (232 face name sets) is now a bundled app resource. It was missing from the 3.8.8 and 3.9.1 IPAs, so Chinese conversion always stopped before writing. Preparation now reports a specific missing, unreadable or invalid resource error, and the build verifies the resource inside the archived IPA before upload.\n- Kept from 3.9.2. The Icon Themes lookup now includes /Applications and /System/Applications, /Applications uses the sealed-volume in-place writer, failed icons do not abort a batch, the final alert lists every failure, and CoreUI icon-engine errors are English.\n- Validation: added JinSB 2.1.2, compiled-tweak, model-cleanup, A13 redirect and release-metadata checks. Terminus kernel access on iPhone 11 / 24A446 was validated on a physical device (KRW ready, kernel header read and Terminus sandbox tokens consumed). The rest of the release has compile and static checks only.\n\nBuild\n\n- Version 3.9.3 (38), arm64e.\n\n3.9.2\n\nIcon Themes: reach non-removable system apps and finish a batch after one icon is skipped.\n\n- Settings and other /Applications apps. The real-icon engine only searched /private/var/containers/Bundle/Application. Settings (com.apple.Preferences, Preferences.app) is a non-removable system app in /Applications, so the batch failed at 23/37 and never reached the remaining icons. App lookup now searches the container roots first and then /Applications and /System/Applications for Assets.car, bundle paths and icon loading. A container copy still wins when both exist.\n- The batch continues. A failed icon no longer aborts the rest of the batch. Each failure is logged and reported, progress uses the real position, successful icons stay recorded, and a partial batch still offers Refresh SpringBoard. The final alert shows the applied count plus every failed app.\n- Clearer errors. The CoreUI icon engine's failure details are now English instead of a mix of English titles and Chinese detail.\n- System writes. /Applications is treated as sealed system-volume storage, so the real-icon writer uses the kernel in-place mapping. If a rebuilt Assets.car is larger than the original file, that app is reported as failed and the batch continues.\n- Validation: new icon-batch coverage; compile and static checks only, with no physical device available.\n\nBuild\n\n- Version 3.9.2 (37), arm64e.\n\nDownload\n\n- Samae_3.9.3.ipa (21661201 bytes)\n- SHA-256: c3a85b1f6e0c9d0d9b2480b4b2181b148a2b309d428dc0e15263613e4a10866…",
-          "releaseURL": "https://github.com/Mikasa-san/Samae/releases/tag/3.9.3"
+          "tag": "3.9.9",
+          "assetName": "Samae_3.9.9.ipa",
+          "assetId": "984625543",
+          "updatedAt": "2027-01-01T16:12:15Z",
+          "date": "2027-01-01T16:08:35Z",
+          "notes": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.\n\n- Cylinder records a page faster. The recorder now uses 512 sampling steps and a 0.5-point fit tolerance (previously 1024 steps and 0.3 points). In the Simulator benchmark of all 71 effects on a 393×760 page with 24 icons, recording all effects took 1.296 s instead of 0.666 s and averaged 617.3 keyframes instead of 720.5. Only recording was timed; SpringBoard installation was not.\n- Cylinder does not re-record identical pages. A page whose icons already fill the full layout reuses that recording, so a full grid no longer runs every script a second time for the page. Identical page layouts still share one recording as before.\n- Cylinder caching. A per-process cache holds up to 32 recordings or 24,000 keyframes, keyed by effects, geometry (including looseness), icon frames, onIcons, and the sampling constants. It covers both Home Screens, repeated Apply after Remove, and pages with different icon sets. The cache keeps a private copy and returns fresh keyframe animation objects; page-crossing mutations by one caller cannot affect another. Only successful recordings are stored.\n- Cylinder retry preserved. The existing looseness retry still re-records with four times the tolerance when a Home Screen would exceed the keyframe budget.\n- Terminus warm-up is idempotent. terminus_warm_kernel_backend() checks whether the backend is ready before and after taking its lock and returns immediately when it is. It no longer calls offsets_init() itself; every iOS 27 acquisition path still calls it. The full kexploit_opa334() path still handles a backend that is not ready.\n- Terminus warms from cached access. Starting Terminus while boot tokens are already active now warms the kernel backend immediately. ensureAccessReady() also warms through the shared helper after new access and on its ready fast path, which covers foreground recovery after the background lifecycle released the carrier. Only one warm-up runs at a time.\n- Guarded background warm-up. A failed automatic warm has a 30-second cooldown so tool navigation cannot retry the ANE chain on every tap. Test Access, Run Terminus and return from Samae's respring clear the cooldown. A18, A18 Pro and M4 still require a manual start, Samae Native mode never auto-warms, and an active kernel/live session is skipped.\n- Respring waits for a running warm-up. If a background warm is in flight when respring is requested, Samae waits for it to finish and then runs the normal kernel/socket-carrier release before restarting SpringBoard. This prevents a new warm-up from opening the carrier after the cleanup check. The carrier is still always released before respring.\n- Validation. 35 test files / 1,089 checks pass. The new checks cover the ready fast path, the single guarded warm helper, the cooldown, respring coordination, cache bounds and copy isolation, and same-layout bake reuse. The Simulator benchmark builds the app's recorder and vendored Lua scripts and records all 71 effects (0 failures). No phone operations were performed; device behavior is compile/static checked only.\n\nBuild: Version 3.9.9 (44), arm64e.\n\n3.9.8\n\nF0nt's font features are ported into Samae, with F0nt-Store as the built-in default store and every write going through Samae's existing Terminus grants and file writer.\n\n- F0nt-Store default. Settings → Sources gains a built-in F0nt-Store row. The new Font Store browser reads its index.json from https://raw.githubusercontent.com/YangJiiii/F0nt-Store/main/index.json by default. A custom HTTPS index, GitHub repository URL or owner/repository overrides it through the existing Add Source flow; removing the custom source restores F0nt-Store. F0nt's separate store-source alert is not carried over.\n- Store browser. Preview grid, search across name/author/description/tags, full-screen pinch zoom, author and license details, iOS range, keyboard indicator, download progress and cancellation, cache size and clear, and one-tap download/apply. The store verifies index version, HTTP status, pack byte size and SHA-256. Cached packs are hashed again before applying.\n- System font packs. A secure ZIP planner accepts F0nt's Core/SFUI.ttf / CoreUI/Keycaps.ttc layout, maps every font only to an existing system target, dedupes targets and reports unmatched entries. Path traversal, hidden metadata, encrypted entries, ZIP64, oversized entries and unsupported compression are rejected. Fonts larger than the target are encoded to WOFF2 with Apple's Brotli encoder, including TTC collections, and padded to the original size.\n- Companion fonts. Applying SFUI.ttf regenerates UIKitCore's status-bar battery font from the applied outlines, including the light/bold weight axis, and the Lock Screen clock collection from the device's original face names and axes. The pack's explicit battery or clock files win when present. Font Overwrite's Regular target and System Font Packs use the same companion path.\n- Custom font and emoji imports. System Font Packs accepts individual .ttf, .ttc, .otf and .woff2 files by system-font filename, keeps them in Samae > SystemFontImports, and applies the batch. Emoji mode imports one collection and applies it to both AppleColorEmoji copies. Files can be deleted from the list.\n- Keyboard font. Keyboard targets are written through the same page-cache backend after clearing /private/var/mobile/Library/Caches/com.apple.keyboards with Samae's existing path grant and UIKit's _UIKeyboardCache purge. Exact written bytes are remembered per iOS build; Re-apply Keyboard Font rewrites keyboard fonts and any font iOS evicted, without another import or respring.\n- Backups and restore. Per-build originals are captured before the first overwrite for every target, including battery, clock, keyboard, emoji and custom-path fonts. They live…",
+          "releaseURL": "https://github.com/Mikasa-san/Samae/releases/tag/3.9.9"
         }
       },
       "versions": [],
@@ -15302,7 +15302,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "978751057"
+        "984625543"
       ],
       "bundleIdentifier": "com.hitori.samae",
       "displayName": "Samae",
