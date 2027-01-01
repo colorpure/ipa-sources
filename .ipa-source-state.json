@@ -2099,27 +2099,27 @@
     },
     "repo:roothide/dopamine-roothide": {
       "assets": {
-        "715584008": {
+        "981840680": {
           "bundleIdentifier": "com.opa334.Dopamine-roothide",
-          "version": "3.0.13-30",
+          "version": "3.0.13-31",
           "buildVersion": "1",
           "displayName": "Dopamine",
           "minOSVersion": "15.0",
-          "size": 55348740,
-          "sha256": "98bc39c88161da1671eda56bd4139c85507b9089a8fdae80b333e975b88438f9",
-          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
+          "size": 57269007,
+          "sha256": "21bb2fecf74b445d3a4355ccbb85248339c3ac1ad2d7d8ffd044f3fbae5d05f5",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
           "entitlements": [],
           "privacy": {
             "NSPhotoLibraryUsageDescription": "Dopamine needs to access your photo library to support picking a boot logo"
           },
           "iconAsset": "AppIcon",
-          "tag": "30",
-          "assetName": "Dopamine-roothide-3.0.13-30.ipa",
-          "assetId": "715584008",
-          "updatedAt": "2026-11-06T02:13:31Z",
-          "date": "2026-11-06T02:18:04Z",
-          "notes": "bug fixes and stability enhancements",
-          "releaseURL": "https://github.com/roothide/Dopamine-roothide/releases/tag/30"
+          "tag": "31",
+          "assetName": "Dopamine-roothide-3.0.13-31.ipa",
+          "assetId": "981840680",
+          "updatedAt": "2027-01-01T04:34:36Z",
+          "date": "2027-01-01T04:28:29Z",
+          "notes": "1: add new year icons\n\n2: bug fixes and stability enhancements",
+          "releaseURL": "https://github.com/roothide/Dopamine-roothide/releases/tag/31"
         }
       },
       "versions": [],
@@ -2132,7 +2132,7 @@
         "license": "MIT"
       },
       "order": [
-        "715584008"
+        "981840680"
       ],
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "displayName": "Dopamine",
@@ -2439,15 +2439,15 @@
     },
     "repo:apollo-reborn/apollo-reborn": {
       "assets": {
-        "936578596": {
+        "982056022": {
           "bundleIdentifier": "com.christianselig.Apollo",
-          "version": "4.3.0",
-          "buildVersion": "307",
+          "version": "4.3.1",
+          "buildVersion": "308",
           "displayName": "Apollo",
           "minOSVersion": "15.0",
-          "size": 138390526,
-          "sha256": "4a4ae7283fdc4417ef20d86886f525c9678d9eba5597186a65e196ef048b729b",
-          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
+          "size": 142642683,
+          "sha256": "51f87ce6e00041780da70eb4efb17882de81a9b62f444ececf4f98a9ab41cb7f",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
           "entitlements": [],
           "privacy": {
             "NSCameraUsageDescription": "Used to take photos to upload for sharing.",
@@ -2458,13 +2458,13 @@
             "NSPhotoLibraryUsageDescription": "Used to save media or to select images to upload for sharing."
           },
           "iconAsset": "apollo",
-          "tag": "v1.15.11_4.3.0",
-          "assetName": "Apollo-Reborn-4.3.0.ipa",
-          "assetId": "936578596",
-          "updatedAt": "2026-12-24T20:21:21Z",
-          "date": "2026-12-24T20:23:04Z",
-          "notes": "Features\n\n- Put the Holiday extras on one page under Settings → Appearance → Theme Manager → Reborn Themes → Holiday, with a Holiday Theme switch for all of them and a Snowfall slider for how much snow falls (#1936: @icpryde)\n  - The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off\n  - Subreddit List Icons replaces the Holiday choice in Feed Shortcuts → Icon Style, and your holiday settings carry over\n- Add six more options to the Holiday page, all off by default: holiday art on the Post Action Buttons, a Crystal Loader snowflake for loading spinners, Candy Cane Threads, a Peppermint Jump Button, Holly Flairs, and Lights & Ornaments on the Subreddits list (#1941: @IllIIllIllIllII)\n- Show Apollo in your iPhone's language, or in another one you pick under Settings → Apollo Reborn → Language: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde)\n  - Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one\n  - Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation\n- Play YouTube videos right in the post: Settings → General → Open in App → YouTube is now a choice of Off, YouTube App, Classic Player or Play in Post, and yours stays as it was until you change it (#1965: @icpryde)\n  - The video moves to the top of the page when you open the comments, and to the Picture in Picture card when you scroll past it there with In-App PiP on\n  - Open in YouTube, on the post, the card and in the fullscreen player's menu, carries on from the same second\n- Open the Picture in Picture card from any feed video with In-App PiP on: hold the video and pick Picture in Picture, or tap the PiP button in the fullscreen player, which now also shows with autoplay on and in compact feeds (#1927: @cachrisman, @icpryde)\n  - The card keeps playing while you scroll and open other posts, and goes back into its own post when you scroll to it\n  - Settings → General → Picture-in-Picture gets Return Video to Post, When Another Video Gets Sound and Unmute When Opened\n  - With Enable PiP When Leaving App on, YouTube videos can play in the system's PiP window too\n- Add Anime Lookup under Settings → Apollo Reborn → Anime Lookup, off by default: Look Up Anime in a post's ••• menu finds the series the post is about, so you can add it to your AniList, MyAnimeList or Kitsu list or open it there (#1939: @icpryde)\n  - Links to a series on AniList, MyAnimeList, Kitsu or AniDB open the same sheet, whichever of the trackers your list is on. Looking a series up needs no account\n- Keep subreddits in Floating Tabs: pick Keep in Floating Tab in a feed's ••• menu, for Popular, All, Moderator Posts and multireddits too, and it comes back at the same spot and sort. Up to 8 tabs instead of 5 (#1959: @icpryde)\n  - Match threads in football club subreddits show both teams' crests, split on a diagonal in the clubs' colors\n  - Show Outside Apollo, off by default, lists your tabs in the Dynamic Island and on the Lock Screen while you're in another app (iOS 17 and a build with extensions)\n- Press and hold •••, Sort and the other menu buttons in the navigation bar, or the feed title, and slide to an option before letting go, the way iOS menus work, instead of the menu opening only once you lift your finger (#1921: @icpryde)\n  - Works on Liquid Glass, with both subreddit switcher styles. With Collapse Navigation Actions on, a tap on ••• still expands the buttons and a hold opens its menu\n- Add a Search Bars setting under Settings → Apollo Reborn → Interface → Display & Navigation on Liquid Glass: keep the search field under feed titles and Find in Comments in threads (On), hide them until you pull down (Hidden), or turn them Off (#1899: @IllIIllIllIllII, @Dragooon)\n  - With Off, ••• → Find in Comments still opens a search bar for that one search, and Settings' own search field hides like Hidden instead\n- Add Customize Editor Toolbar under Settings → Apollo Reborn → Interface: put the buttons above the keyboard in any order and hide the ones you never use (#1952: @icpryde)\n  - With Liquid Glass off, choose which buttons sit in the row and which go in the ••• menu\n- Translate your own comment or post title before posting, with a Translate button above the keyboard and Translate To… in the title's edit menu (iOS 16 and later); turn it off or pick the engine under Settings → General → Translation → Composer (#1949: @icpryde)\n- Cap the iPhone Duo side rail's Back button and its trophy and ••• pill with Snow on Tab Bar too; the caps follow the buttons through presses, menus and folds (#1905: @IllIIllIllIllII)\n\nFixes\n\n- Fix a crash when tapping a comment to collapse it, which could happen with the same post open twice (#1964: @icpryde)\n- Attach photos in the comment composer again, instead of \"Error Uploading Album … Reddit did not provide upload fields\", on API-key and API-Key-Free accounts (#1934: @EricKirschenmann, @icpryde)\n- Show the GIF in a comment you just posted right away, instead of only its caption until a pull to refresh (#1938: @icpryde)\n- Look up deleted comments only in the posts you ask for: the setting is now Off or On, and On adds Show Deleted Comments to a post's ••• menu. Always Show is gone, and anyone using it moves to On (#1955: @icpryde)\n  - When the archive behind it is down, Apollo says so. With Tap to Show on, one tap opens a hidden comment instead of two, and reopening a post no longer leaves blank rows\n- Keep a spoiler you've revealed showing in Share as Image, the hold preview and Select Text, instead of it coming back as a SPOILER pill there (#1890: @Thetromboneman1)\n- Stop the feed freezing for a moment each time more posts load, a freeze that grew the further you scrolled and could make a tap to stop the feed land late (#…",
-          "releaseURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.3.0"
+          "tag": "v1.15.11_4.3.1",
+          "assetName": "Apollo-Reborn-4.3.1.ipa",
+          "assetId": "982056022",
+          "updatedAt": "2027-01-01T05:38:28Z",
+          "date": "2027-01-01T05:39:28Z",
+          "notes": "Features\n\n- Give each saved category a color and a symbol under Settings → Apollo Reborn → Saved Categories, and see them on the saved triangle of posts and comments (#1978, #1982: @DeltAndy123, @icpryde)\n  - A saved item's ••• and hold menus have Categories to change where it's filed; before, you could only pick one right after saving. In the comments, hold the save button for the same list\n  - With All Items showing, the Saved page names each item's category\n- Add three app icons: Glitch.exe and Blueprint in Helios, and Duo in Concepts (#2000: @IllIIllIllIllII)\n\nFixes\n\n- Fix Pixel Pals crashing Apollo, or losing the ball, when you fed your pet or started a game while another game was still going (#2001: @icpryde)\n- Fix a crash while a picture was loading and there wasn't enough memory to draw its blurry preview (#2001: @icpryde)\n- Open links written as app:// on their web page, instead of a tap doing nothing and Open in Safari crashing Apollo (#1981: @EricKirschenmann)\n- Go straight to YouTube when it won't play a video in the post, such as an age-restricted one, with YouTube set to Play in Post, instead of stopping at an error in the classic player first (#1980: @icpryde)\n- Keep a message thread open on the same message when you fold, unfold or turn the iPhone Duo, along with what you're typing, instead of closing the phone taking you back to Boxes (#2003: @icpryde)\n  - On any iPhone with Liquid Glass off, tapping the message box no longer leaves the conversation blank until you scroll\n- Stop the picture covering a post's NSFW or Spoiler tag when its flair is longer than its title, and stop cutting those flairs short (#1986: @icpryde)\n- Keep the search bar when you come back from a subreddit's search results with Subreddit Headers on and Liquid Glass, instead of it going away while the list was still filtered, and clear the search with one tap of its ⊗ (#1988: @icpryde)\n  - On an open iPhone Duo in landscape, searching a subreddit no longer leaves a blank gap under the search bar\n- Keep the text centered while you type a subreddit's name in the feed title on Liquid Glass, instead of it jumping to the right once there's nothing left to suggest (#1987: @icpryde)",
+          "releaseURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.3.1"
         }
       },
       "versions": [],
@@ -2477,7 +2477,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "936578596"
+        "982056022"
       ],
       "bundleIdentifier": "com.christianselig.Apollo",
       "displayName": "Apollo",
@@ -3534,46 +3534,33 @@
     },
     "repo:manic-emu/manicemu": {
       "assets": {
-        "887890368": {
+        "981750850": {
           "bundleIdentifier": "com.aoshuang.manicemu",
-          "version": "2.1.0",
-          "buildVersion": "9",
+          "version": "2.1.1",
+          "buildVersion": "5",
           "displayName": "Manic EMU",
           "minOSVersion": "15.0",
-          "size": 326348407,
-          "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-          "entitlements": [
-            "aps-environment",
-            "beta-reports-active",
-            "com.apple.developer.icloud-container-development-container-identifiers",
-            "com.apple.developer.icloud-container-environment",
-            "com.apple.developer.icloud-container-identifiers",
-            "com.apple.developer.icloud-services",
-            "com.apple.developer.kernel.extended-virtual-addressing",
-            "com.apple.developer.kernel.increased-memory-limit",
-            "com.apple.developer.sustained-execution",
-            "com.apple.developer.ubiquity-container-identifiers",
-            "com.apple.developer.ubiquity-kvstore-identifier",
-            "com.apple.security.application-groups",
-            "get-task-allow"
-          ],
+          "size": 354438899,
+          "sha256": "e39a938f44f27a2e10934624ad36ad4432ec78c527bc2315046660aed29570b2",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "entitlements": [],
           "privacy": {
             "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
             "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
-            "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
             "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
             "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+            "NSMotionUsageDescription": "Manic EMU uses your steps to earn Pokéwalker Watts and 3DS Play Coins.",
+            "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
             "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
           },
           "iconAsset": "AppIcon",
-          "tag": "v2.1.0",
-          "assetName": "ManicEMU.v2.1.0.SideloadJIT.ipa",
-          "assetId": "887890368",
-          "updatedAt": "2026-12-16T00:37:52Z",
-          "date": "2026-12-16T01:25:41Z",
-          "notes": "- Added PS2 support\n  · RetroAchievements\n  · Advanced core settings\n  · Online Cheat Codes, resolution, and Save States\n- Added PSV support\n  · JIT support\n  · Advanced core settings\n  · Online Cheat Codes, patches, mods, and trophies\n- Integrated the PokeDaisy core\n  · A creative, powerful core with a built-in game companion\n  · GB, GBC, GBA, and NDS\n  · Dual-screen skins for GB, GBC, and GBA\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\n- Added watchOS support\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\n  · Game Save sync\n  · Screenshots, Fast Forward, Save States, and volume\n  · Manage watchOS games anytime from Manic EMU on iOS\n- Added tvOS support\n  · Nearly the same experience as Manic EMU on iOS\n  · Same platforms as iOS, except WebKit cores such as J2ME and Flash\n  · Two Library modes\n  · Transfer mode uses your iPhone or iPad as external storage: data is read from the device and written back to iOS in real time\n  · Local mode stores data on Apple TV\n  · Global navigation with Siri Remote and external controllers\n  · Top Shelf shortcuts for history and the Library\n  · Use the iOS Remote app trackpad as a pointer on 3DS, NDS, Wii, PokeDaisy, DOS, and Symbian\n  · Hold Select in a game to enter pointer mode and tap the screen\n  · Dual-screen layout like the 3DS/NDS, with an option to add a main/sub-screen layout, allowing flexible configuration of the position and size of the main and sub screens\n- Improved navigation with external controllers\n- More accurate, faster cover matching\n- BlastEm core for MD, 32X, MCD, MS, GG, and SG-1000\n- Bismuth core for NES\n- RomM supports hosts on Tailscale\n- RetroAchievements now includes built-in sounds, and you can upload your own\n- Delta duo skin compatible\n- Wii adds a simulated shaking feature\n- Fix the issue where Azahar save states fail\n- Fix crashes in the NGC/Wii JIT environment\n- Fix crashes caused by NGC rotation\n- Fix screen corruption in NDS (DeSmuME core) at higher resolutions\n- Fix input errors when multiple controllers are connected and used for gameplay at the same time\n- Fix LAN connection failures\n- Fix the issue where Flex skins fail to adjust the screen layout on iPhone Duo",
-          "releaseURL": "https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.0"
+          "tag": "v2.1.1",
+          "assetName": "ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "assetId": "981750850",
+          "updatedAt": "2027-01-01T04:09:56Z",
+          "date": "2027-01-01T04:44:58Z",
+          "notes": "New MeloCafe core: Wii U on iPhone, iPad, Apple TV\n- WUA, WUD, WUX, WUHB, RPX\n- Faster interpreter: instruction fusion, caching, multithreading\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\n- New Wii U skins: dual screen in portrait, single in landscape; swap screens and resize the GamePad\n- GamePad touch, motion, external controllers, local multiplayer for up to 8\n- JIT, multicore emulation, async shaders, dynamic memory\n- Community patches match each game to cut crashes, glitches, instability\n- Per-game settings: resolution, filters, language, dual-screen volume, overlay\n- Import key files and save guidance\n- Apple TV layouts; pointer control for the GamePad\n- Import folder ROMs and DLC; delete DLC or the local game separately\n\nNew Pokéwalker\nTake a Pokémon for a stroll on iPhone and Apple Watch.\n- Works with melonDS, DeSmuME, and PokeDaisyDS\n- Earn Watts from real steps, catch Pokémon, find items, bring rewards back\n- Classic LCD, buttons, and controls\n- Enhanced Mode: touch, LCD colors, daily goal, stroll history\n- Apple Watch: Digital Crown controls, syncs with iPhone games\n- Manage multiple Pokéwalkers and switch partners\n\nPokeDaisy core update\n- Version 1.7.2\n- New dedicated skins\n- Shiny helper, spoiler-free mode, Pokémon following\n- Battle undo and boss retry in some games\n- Better party, Pokédex, map, bag, and guide screens\n- Clearer layout, touch, and companion text\n- More ROM hacks; compatibility and stability fixes\n- iOS and tvOS cores, LCD filters, and overlay updated\n\nPSV core improvements\n- Fixed crashes and visual errors in some games\n- Import folder ROMs\n\nPSP core update\n- PPSSPP 2.0.1: compatibility, performance, stability\n- ARM64 JIT tuning, with JIT kept on iOS 26 and later\n- Improved Vulkan rendering\n- Font fallback fixes missing text and keeps the original style\n- iOS and tvOS cores updated\n\nPS2 core improvements\n- Fixed loading of .cue/.bin ROMs\n- Added multi-disc ROM support\n\n3DS core improvements\n- New Play Coins\n  When enabled, launching a 3DS game converts steps into Play Coins, even if the app was closed. 100 steps = 1 coin, up to 10 a day and 300 total. Shared across 3DS games; check in the game menu.\n  - Fixed missing characters in custom 3DS fonts\n  - Font order: user fonts in NAND first, then Manic custom fonts\n\nDC core improvements\n- Latest upstream compatibility and stability\n- New high-speed cached interpreter\n- Better runtime performance\n- Fixed texture glitches in some games\n\nDreamcast VMU management\n- New VMU Management: create, view, and delete memory cards\n- See save icons and free space; manage saves and mini-games\n- Import VMU mini-games\n\nApple Watch as a Dreamcast VMU\n- Standalone VMU with the classic look, LCD, and buttons\n- Switch cards and play mini-games anywhere\n- Built-in files, clock, mini-games without a BIOS; original BIOS supported\n- iPhone and Watch sync, with conflict handling\n- Raise your wrist to see live VMU info in Dreamcast games\n\nNew figure management\n- Manage amiibo, Skylanders, Disney Infinity, and LEGO Dimensions; batch import, export, delete\n- Virtual portals: Skylanders (3DS, Wii, Wii U), Disney Infinity (Wii, Wii U), LEGO Dimensions (Wii U)\n- Place figures before launch, swap in-game, use several, adjust positions; each game remembers them\n- amiibo: import once, reuse, and write back progress and character data\n- iOS and tvOS\n\nExclusive achievements for Manic team games\n- Local achievements unlock offline after first load; no RetroAchievements login\n- First game: Motto: Quest for Adventure (GBA), full set\n- Softcore and Hardcore; Hardcore adds Manic Gamerscore\n- Unlock alerts, progress, badges, and a full-set celebration\n- Dedicated achievements screen\n- On-device records, separate from RetroAchievements\n- Online updates for resources and unlock rules\n\nApple Watch complications\n- New Manic EMU complication: stroll partner, today’s steps, Watts, and goal\n- If Pokéwalker is idle: Library count, play time, and VMU info\n\nNew TV Controller\n- Added in mobile Settings\n- Use mobile skins to navigate and play on Apple TV\n- Switch to any platform skin to control the TV\n- Custom skins supported\n\nRomM auto-sync\n- Pull the latest saves at launch; upload game saves, Save States, and play time on exit\n- Incremental sync, offline retry, and conflict backups\n- Long-press a RomM service to toggle auto-sync; on by default; manual sync remains\n- Better RomM server compatibility; fixed some play-time stats\n\nFaster cores, fixes for long-standing bugs",
+          "releaseURL": "https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.1"
         }
       },
       "versions": [],
@@ -3586,15 +3573,12 @@
         "license": "AGPL-3.0"
       },
       "order": [
-        "887890368"
+        "981750850"
       ],
       "bundleIdentifier": "com.aoshuang.manicemu",
       "displayName": "Manic EMU",
       "entitlements": [
         "aps-environment",
-        "beta-reports-active",
-        "com.apple.developer.icloud-container-development-container-identifiers",
-        "com.apple.developer.icloud-container-environment",
         "com.apple.developer.icloud-container-identifiers",
         "com.apple.developer.icloud-services",
         "com.apple.developer.kernel.extended-virtual-addressing",
@@ -3602,16 +3586,16 @@
         "com.apple.developer.sustained-execution",
         "com.apple.developer.ubiquity-container-identifiers",
         "com.apple.developer.ubiquity-kvstore-identifier",
-        "com.apple.security.application-groups",
-        "get-task-allow"
+        "com.apple.security.application-groups"
       ],
-      "entitlementsSource": "ipa",
+      "entitlementsSource": "repo:ManicEmu/ManicEmu/ManicEmu.entitlements",
       "privacy": {
         "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
         "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
-        "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
         "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
         "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+        "NSMotionUsageDescription": "Manic EMU uses your steps to earn Pokéwalker Watts and 3DS Play Coins.",
+        "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
         "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
       },
       "ipaIconB64": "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",
@@ -3805,15 +3789,15 @@
     },
     "repo:coflyn/mori": {
       "assets": {
-        "931630654": {
+        "981374467": {
           "bundleIdentifier": "com.mori.downloader",
-          "version": "4.10.0",
-          "buildVersion": "29",
+          "version": "4.10.1",
+          "buildVersion": "30",
           "displayName": "Mori",
           "minOSVersion": "14.0",
-          "size": 2337623,
-          "sha256": "429df7efce541e4de1096c179a03957fad09e4baecae31d64014e0e46c079848",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
+          "size": 2342454,
+          "sha256": "b44b9a0faf85136a8c10b2c0e506a0f56253f8e3242ce6e4d8727f7a46ed7a15",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
           "entitlements": [],
           "privacy": {
             "NSFaceIDUsageDescription": "Unlock Mori to access your download history",
@@ -3821,13 +3805,13 @@
             "NSPhotoLibraryUsageDescription": "Save downloaded videos and photos to your library"
           },
           "iconAsset": "AppIcon",
-          "tag": "v4.10.0",
-          "assetName": "Mori-v4.10.0-iOS-Unsigned.ipa",
-          "assetId": "931630654",
-          "updatedAt": "2026-12-24T01:37:13Z",
-          "date": "2026-12-24T01:37:13Z",
-          "notes": "What's New in Mori 4.10.0\n\nNew Features & Enhancements\n\n* Faster Large Downloads: Files over 10 MB download over 3 connections at once on Android and iOS. After a dropped connection, only the missing bytes are requested again.\n* Pause and Resume: Pause a download, close the app, and continue later with one tap. The rest of a batch or playlist is kept too. The pause button appears when the server supports it.\n* Quick Save: The share overlay shows the title and thumbnail, lets you rename the file, and shows the progress of each download.\n* History Cleanup: \"Remove entries without files\" in edit mode clears entries that failed or whose files are gone. Favorites are kept.\n* Proxy Links: fxtwitter, vxtwitter, fixupx, fixvx, kkinstagram, uuinstagram and eeinstagram links open the media directly, with no server to choose.\n\nUI & Design\n\n* New Gallery: The All tab shows photos and videos in two columns at their own proportions. The other tabs are lists with name, date and size. Files from History show up too, including older ones, so Android may ask for media access.\n* New Download List: Each row fills as the file downloads. Failed downloads stay until you close them.\n* Page Swipes: Swiping left or right changes pages only with the Classic Navigation Bar.\n* Accessibility: Controls work with a keyboard and screen readers, main buttons are larger, and you can pinch to zoom.\n\nBug Fixes & Scraper Repairs\n\n* RedNote: Share links work again.\n* YouTube Server 2: Working again through ytmp3.click. Formats are listed right away, and only the one you pick is converted.\n* TikTok, Spotify, Douyin: Fixed TikTok Server 1, Spotify Server 1, and Douyin video links.\n* Skip Duplicate URL: No longer skips the other tracks of a playlist, album or carousel.\n* Cancel: Stops a download at once.\n* Quick Save: Follows the app's theme, and opening the app no longer breaks a download that is still running.\n* Save Folders: On Android, custom folders always end up under Download/Mori when All Files access is off.\n\nPerformance & Reliability\n\n* Gallery: No longer redraws every card while you scroll.\n* Crash Recovery: Mori reloads its page when Android stops the WebView, where the whole app used to close.\n* Force IPv4: The setting now works on Android.\n\nPrivacy\n\n* Fonts ship with the app, so opening Mori no longer contacts Google Fonts.\n\nRemoved\n\n* Bypass SSL: The setting never had any effect, and a working version would have let others on the network read your downloads.\n\nKnown Issues\n\n* TeraBox: Downloads can fail because the service Mori uses now asks for a CAPTCHA.\n\nCLI: Mori CLI 1.5.0 is on npm. See the CLI changelog.\n\nFull Changelog: https://github.com/coflyn/Mori/compare/v4.9.0...v4.10.0",
-          "releaseURL": "https://github.com/coflyn/Mori/releases/tag/v4.10.0"
+          "tag": "v4.10.1",
+          "assetName": "Mori-v4.10.1-iOS-Unsigned.ipa",
+          "assetId": "981374467",
+          "updatedAt": "2027-01-01T02:23:28Z",
+          "date": "2027-01-01T02:22:00Z",
+          "notes": "What's New in Mori 4.10.1\n\nThis update repairs YouTube, Spotify, Facebook and Instagram downloads. If one of them stopped working for you in 4.10.0, please update.\n\n* Mori is free: Modified and resold copies are going around. Never pay for Mori, and only download it from https://github.com/coflyn/Mori/releases\n\nScraper Repairs\n\n* YouTube: Both servers work again. Server 2 moved to ytmp3s.sc, and when Server 1 refuses a copyrighted video, Mori goes straight to Server 2. Music videos can take up to half a minute to convert before the download starts.\n* Spotify: When SpotiDown asks for a browser check, Mori switches to SoundLoaders, also for single tracks of an album or playlist. Track and playlist titles are correct again on Server 2.\n* Facebook: If SnapSave fails or takes longer than 15 seconds, Mori reads the video from the public Facebook page.\n* Instagram: Server 2 now uses SnapSave, and posts are no longer titled \"InDown\".\n\nImprovements\n\n* Download All: Follows your Concurrent Downloads setting up to 20. It used to stop at 5.\n* Video Compressor: Videos over 250 MB are accepted. The result can be up to about 500 MB.\n* Tools: Large results are saved in parts, so they use less memory.\n* iOS: The app uses the startup method that iOS 27 requires from apps built with its SDK.\n\nBug Fixes\n\n* Gallery: Photos saved one after another no longer go missing from the list.\n\nCommunity\n\n* Discord: Ask questions and report problems at https://discord.gg/7e4zUg7z8x\n* Play Protect: GUIDE.md in the repository explains why it may flag Mori and how to check where your APK comes from.\n\nKnown Issues\n\n* TeraBox: Downloads can fail because the service Mori uses asks for a CAPTCHA.\n\nContributors\n\nEarlier release notes never listed the people who helped, so this list covers Mori from the start. Thank you!\n\nCreator and maintainer\n\n@coflyn\n\nCode and translations\n\n| Contributor | Contribution |\n| --- | --- |\n| @BunglonMewing | Gallery (#16) |\n| @iRELDevz | Share history, concurrent downloads and Bilibili part links (#23, #24) |\n| @iosrxwy | Simplified Chinese and extraction codes in share links (#26) |\n| @PedroFlores199 | Spanish translation (#30) |\n| @GoRaN9O | Kurdish translation (#34) and the language menu report (#33) |\n| @hrshappy | Renaming titles before download (#36) |\n| @anupamme | Security updates for dependencies (#4, #6, #9, #14) |\n| anupam-orbis | Security update for dependencies (#25) |\n| @Fahmi-XD | The TikTokIO scraper proposal (#2) |\n\nIdeas and bug reports\n\n| Contributor | Report or idea |\n| --- | --- |\n| @Rippankaa | Automatic link detection (#3) |\n| @apippaizan-source | Ready-made Android builds (#7) |\n| @solarxcryptox | YouTube Shorts links and Facebook quality (#11) |\n| @GuZhi223 | Tracing the Douyin slideshow bug (#13) |\n| @ABCD2023 | Chinese for new users (#17) |\n| @daylight021 | Facebook downloads (#18) |\n| @FunkFeeder | YouTube Shorts (#20) and the Play Protect warning (#54) |\n| @angraf993 | Filename templates (#21) |\n| @nezrt | Download progress (#22) and long links pasted on Windows (#50) |\n| @1255942693-art | Saving to the iPhone photo library (#27), and the iOS zoom and Bilibili bugs (#31) |\n| @sytiiu and @qiyueliu | The black screen in LiveContainer (#48, #55) |\n| @fyv19 | Reddit downloads (#49) |\n| @super585 | File sizes and Facebook quality options (#52) |\n| @rezkianismu91-png | The crash on launch (#53) |\n\nCLI: Run /update in Mori CLI to get the same scraper repairs.\n\nFull Changelog: https://github.com/coflyn/Mori/compare/v4.10.0...v4.10.1",
+          "releaseURL": "https://github.com/coflyn/Mori/releases/tag/v4.10.1"
         }
       },
       "versions": [],
@@ -3840,7 +3824,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "931630654"
+        "981374467"
       ],
       "bundleIdentifier": "com.mori.downloader",
       "displayName": "Mori",
@@ -4004,26 +3988,26 @@
     },
     "repo:kuscholar/ideck": {
       "assets": {
-        "976284822": {
+        "981930401": {
           "bundleIdentifier": "com.kuscholar.ideck.native",
           "version": "0.2.0",
-          "buildVersion": "810",
+          "buildVersion": "811",
           "displayName": "iDeck",
           "minOSVersion": "27.0",
-          "size": 61517171,
-          "sha256": "8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
+          "size": 61517337,
+          "sha256": "f6b4dc09dce16419c53de84df1da374e3e8425e0ccd6ed0b92a4d215a92b5c9d",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "iDeck pairs with this iPhone and connects to its local developer service. Steam also uses the local network."
           },
           "iconAsset": "",
           "tag": "v0.2.0-beta.1",
-          "assetName": "iDeck-0.2.0-build810.ipa",
-          "assetId": "976284822",
-          "updatedAt": "2026-12-31T06:01:16Z",
+          "assetName": "iDeck-0.2.0-build811.ipa",
+          "assetId": "981930401",
+          "updatedAt": "2027-01-01T05:01:32Z",
           "date": "2026-12-31T06:01:52Z",
-          "notes": "Download the Build 810 IPA · Checksums · Source guide · Credits\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nKeep your Alpha 8 installation and back up your saves. Logins and saves do not transfer automatically. If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is 8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e.\n\nInstallation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled.\n\nIn Setup, choose Install Steam. Connect LocalDevVPN, tap Pair in iDeck and allow local network access. Open Settings → Privacy & Security → Developer Mode and choose Pair with DroidDeck. The name comes from the pairing helper. If it does not appear after you first allow local network access, return to iDeck and tap Pair in iDeck again. Return to iDeck to enable JIT and launch Steam Big Picture.\n\nBuild 810 received a positive hands-on report after an in-place upgrade. A clean install and five consecutive game sessions have not been verified for this build.\n\nCredits and licenses\n\nThanks to Kurt Himebauch and the DroidDeck-iOS contributors for the host, pairing, client integration, controller transport and Windows runtime. Thanks also to Madeira and the Wine, FEX, DXMT, Mesa and Proton contributors. iDeck is independently maintained. Component notices are available under Runtime diagnostics → Credits and licenses.\n\nThe included Windows runtime uses Proton’s Steam helper and compatibility bridge. The Proton notices include Valve’s BSD terms and the Steamworks SDK agreement from the lsteamclient directory. Each component retains its own terms. Steam is downloaded directly from Valve. iDeck is independent of Valve and Apple.\n\nSources and notices\n\nStart with the source guide for pinned upstream revisions and separately obtained inputs. Use the archives below alongside the tagged app source.\n\n| Attachment | Contents |\n| --- | --- |\n| iDeck-0.2.0-build810-native-sources.tar.gz | iDeck application sources, host, helper extension, upstream source, display and controller support, build, packaging and local signing instructions |\n| iDeck-0.2.0-build810-runtime-source.tar | The selected runtime source trees, patches, lock records, setup and restoration scripts |\n| iDeck-0.2.0-build810-wine-recipes.tar.gz | Build 810 Wine configuration, library modifications, re-linking, state table generation and local packaging |\n| iDeck-0.2.0-build810-components.tar.gz | Per-file source mapping, baseline target selection, Mesa patches, CA source and notices |\n| iDeck-0.2.0-build810-upstream-inputs.tsv | Revision-specific links and destinations for separately obtained build inputs |\n| iDeck-0.2.0-build810-licenses.tar.gz | Offline copy of the application notices, source record and third-party licenses |\n| iDeck-0.2.0-build810.inventory.json | IPA file inventory and hashes |\n| iDeck-0.2.0-build810.comparison.json | Executable and runtime hashes compared with the device build |\n\nThe pinned upstream source is DroidDeck-iOS 59ea9b4. The individual component terms apply. SDKs and developer credentials must be supplied separately. The Build 810 Wine recipes were prepared by static review and have not been run end to end.",
+          "notes": "Download the Build 811 IPA · Checksums · Source guide · Credits\n\nBuild 811 replaces 810 in Beta 1. New pairing requests in iOS Settings now say Pair with iDeck. The game exit alert uses Close iDeck. The Windows runtime is unchanged.\n\nUpdating from 810? Back up your saves and install over the existing Beta using the same signing account, team and final bundle ID. Keep a working pairing. There’s no need to pair again just to change the displayed name.\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nInstallation · 中文安装教程\n\nKeep LocalDevVPN installed. Check local connection requirements before installing.\n\nKeep your Alpha 8 installation and back up your saves. Logins and saves do not transfer automatically. If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is f6b4dc09dce16419c53de84df1da374e3e8425e0ccd6ed0b92a4d215a92b5c9d.\n\nInstallation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled.\n\nIn Setup, choose Install Steam. Connect LocalDevVPN, tap Pair in iDeck and allow local network access. Open Settings → Privacy & Security → Developer Mode and choose Pair with iDeck. If it does not appear after you first allow local network access, return to iDeck and tap Pair in iDeck again. Return to iDeck to enable JIT and launch Steam Big Picture.\n\nOn an iPhone 15 Pro Max running iOS 27, we used iLoader to install Build 811 in a fresh app container with a test bundle ID. We verified pairing, JIT and the Steam Big Picture home screen. We haven’t verified installation with the public bundle ID or five consecutive game sessions.\n\nCredits and licenses\n\nThanks to Kurt Himebauch and the DroidDeck-iOS contributors for the host, pairing, client integration, controller transport and Windows runtime. Thanks also to Madeira and the Wine, FEX, DXMT, Mesa and Proton contributors. iDeck is independently maintained. Component notices are available under Runtime diagnostics → Credits and licenses.\n\nThe included Windows runtime uses Proton’s Steam helper and compatibility bridge. The Proton notices include Valve’s BSD terms and the Steamworks SDK agreement from the lsteamclient directory. Each component retains its own terms. Steam is downloaded directly from Valve. iDeck is independent of Valve and Apple.\n\nSources and notices\n\nStart with the source guide for pinned upstream revisions and separately obtained inputs. Use the archives below alongside the tagged app source.\n\n| Attachment | Contents |\n| --- | --- |\n| iDeck-0.2.0-build811-native-sources.tar.gz | iDeck application sources, host, helper extension, upstream source, display and controller support, build, packaging and local signing instructions |\n| iDeck-0.2.0-build810-runtime-source.tar | The selected runtime source trees, patches, lock records, setup and restoration scripts |\n| iDeck-0.2.0-build810-wine-recipes.tar.gz | Build 810 Wine configuration, library modifications, re-linking, state table generation and local packaging |\n| iDeck-0.2.0-build810-components.tar.gz | Per-file source mapping, baseline target selection, Mesa patches, CA source and notices |\n| iDeck-0.2.0-build810-upstream-inputs.tsv | Revision-specific links and destinations for separately obtained build inputs |\n| iDeck-0.2.0-build811-licenses.tar.gz | Offline copy of the application notices, source record and third-party licenses |\n| iDeck-0.2.0-build811.inventory.json | IPA file inventory and hashes |\n| iDeck-0.2.0-build811.comparison.json | Comparison with the iLoader input used for the device test and Windows runtime hashes |\n\nThe four attachments labeled build810 contain the shared Windows runtime sources and inputs used unchanged by 811.\n\nThe pinned upstream source is DroidDeck-iOS 59ea9b4. The individual component terms apply. SDKs and developer credentials must be supplied separately. The Build 810 Wine recipes were prepared by static review and have not been run end to end.",
           "releaseURL": "https://github.com/kuscholar/iDeck/releases/tag/v0.2.0-beta.1"
         }
       },
@@ -4037,7 +4021,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "976284822"
+        "981930401"
       ],
       "bundleIdentifier": "com.kuscholar.ideck.native",
       "displayName": "iDeck",
@@ -4727,27 +4711,27 @@
     },
     "repo:34306/jinsb": {
       "assets": {
-        "980502708": {
+        "981955729": {
           "bundleIdentifier": "com.34306.jinsb",
-          "version": "2.3.2",
+          "version": "2.4.0",
           "buildVersion": "1",
           "displayName": "jinsb",
           "minOSVersion": "26.5",
-          "size": 3764999,
-          "sha256": "887cdd91d3ef29893c6eebe87f73ef3be5fbb02c36c2dafab78d6595b6159cd9",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3972490,
+          "sha256": "c850be9cc788a9c546617b4cb1cf87bcbd6570f1fc2ab3fd8288dc79fdf87d1a",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "Reads a source of tweaks from a computer on your network."
           },
           "iconAsset": "AppIcon",
-          "tag": "2.3.2",
+          "tag": "2.4.0",
           "assetName": "jinsb.ipa",
-          "assetId": "980502708",
-          "updatedAt": "2026-12-31T22:20:57Z",
-          "date": "2026-12-31T22:20:58Z",
-          "notes": "- KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n- KeyboardStyle: the picture also covers the row of suggestions.\n\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions.",
-          "releaseURL": "https://github.com/34306/jinsb/releases/tag/2.3.2"
+          "assetId": "981955729",
+          "updatedAt": "2027-01-01T05:08:16Z",
+          "date": "2027-01-01T05:08:17Z",
+          "notes": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n- LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\n\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\n\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\n\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool.",
+          "releaseURL": "https://github.com/34306/jinsb/releases/tag/2.4.0"
         }
       },
       "versions": [],
@@ -4760,7 +4744,7 @@
         "license": ""
       },
       "order": [
-        "980502708"
+        "981955729"
       ],
       "bundleIdentifier": "com.34306.jinsb",
       "displayName": "jinsb",
@@ -6340,24 +6324,24 @@
     },
     "repo:nexsideloading/iram-plus": {
       "assets": {
-        "980745075": {
+        "981074416": {
           "bundleIdentifier": "novadev.iram-plus",
-          "version": "1.3.3",
-          "buildVersion": "9",
+          "version": "1.0.0",
+          "buildVersion": "5",
           "displayName": "iRAM+",
           "minOSVersion": "16.0",
-          "size": 4691027,
-          "sha256": "e9c0cd9bc75f255e7544c0ed8990777261c59a9e88282b5754b87a97c48dccd2",
+          "size": 9114737,
+          "sha256": "dfed2713e0a01c24bc9c54530f308fcd4feb5221a75974f0d0fb1b0721d7b61f",
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "AppIcon",
           "tag": "v1.3.3",
           "assetName": "iRAM-Plus.ipa",
-          "assetId": "980745075",
-          "updatedAt": "2026-12-31T23:29:17Z",
-          "date": "2026-12-27T01:19:34Z",
-          "notes": "This is a release created automatically with GitHub Actions workflow.",
+          "assetId": "981074416",
+          "updatedAt": "2027-01-01T01:02:39Z",
+          "date": "2027-01-01T01:02:58Z",
+          "notes": "Sorry everyone for the wait, but this build fixes multiple apple auth and anisette issues.",
           "releaseURL": "https://github.com/NexSideloading/iRAM-Plus/releases/tag/v1.3.3"
         }
       },
@@ -6371,7 +6355,7 @@
         "license": "MIT"
       },
       "order": [
-        "980745075"
+        "981074416"
       ],
       "bundleIdentifier": "novadev.iram-plus",
       "displayName": "iRAM+",
@@ -6385,7 +6369,8 @@
           1024,
           1024
         ]
-      }
+      },
+      "ipaIconB64": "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"
     },
     "repo:linkpass888/carcanvas": {
       "assets": {
@@ -6710,25 +6695,25 @@
     },
     "repo:tikipro7/tikidownload": {
       "assets": {
-        "846657766": {
+        "981655558": {
           "bundleIdentifier": "com.tiki.TikiDownload",
-          "version": "2.4.1",
-          "buildVersion": "2401",
+          "version": "2.5.15",
+          "buildVersion": "2515",
           "displayName": "TikiDownload",
           "minOSVersion": "16.0",
-          "size": 12601939,
-          "sha256": "8a8f2a56f7925e08db082cd90c678fd09e7aa748d8ab420c43f1ff7f72d04570",
-          "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikirelese/TikiDownload_unsigned.ipa",
+          "size": 13637823,
+          "sha256": "4d7244327cb03650cc16f274b15c438e1e85f36716adac312db95981548dbd38",
+          "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "AppIcon",
-          "tag": "tikirelese",
+          "tag": "tikinew",
           "assetName": "TikiDownload_unsigned.ipa",
-          "assetId": "846657766",
-          "updatedAt": "2026-12-07T17:32:22Z",
-          "date": "2026-12-07T07:15:55Z",
-          "notes": "TikiDownload 2.4.0 — TikiArchive Large-Stream\n\nEspañol\n\nGran actualización de TikiDownload que introduce TikiArchive, un nuevo sistema de extracción de archivos de gran tamaño diseñado para funcionar directamente en iPhone.\n\nNuevas funciones\n\n- TikiArchive: motor de extracción integrado, inspirado en herramientas como Keka.\n- Lectura directa de archivos comprimidos sin copiar el archivo completo al almacenamiento de la aplicación.\n- Extracción progresiva mediante lectura por bloques.\n- Compatibilidad con formatos ZIP, 7Z y RAR, según las características del archivo.\n- Soporte para archivos divididos en múltiples partes.\n- Procesamiento de archivos de gran tamaño mediante contadores de 64 bits.\n- Conservación de los archivos comprimidos originales.\n- Lectura secuencial de volúmenes sin necesidad de ensamblar previamente una copia completa.\n- Protección de almacenamiento y control de espacio disponible.\n- Gestión de archivos temporales y rutas de extracción seguras.\n\nRendimiento y almacenamiento\n\n- Reducción de copias innecesarias.\n- Procesamiento progresivo para optimizar el uso de RAM.\n- Control preventivo del almacenamiento.\n- Validación de archivos durante la extracción.\n- Conservación de los originales incluso después de extraerlos.\n\nFunciones existentes\n\n- Motor HTTP con conexiones adaptativas.\n- Smart Turbo de hasta 16 conexiones.\n- Balanceo dinámico de descargas.\n- Sistema de recuperación de descargas.\n- Storage Guard.\n- Subidas directas a GoFile, Buzzheavier y DropDrive.\n- Compatibilidad con descargas Torrent.\n- Navegador integrado.\n- Live Activities y Dynamic Island.\n- Gráficas de velocidad y monitor de RAM.\n- Interfaz Liquid Glass.\n\nImportante\n\nTikiArchive está diseñado para trabajar con archivos de 50 GB, 100 GB o más, dependiendo del dispositivo, el almacenamiento disponible y el formato utilizado.\n\nEl contenido extraído requiere espacio adicional. Las pruebas con archivos de gran tamaño y todos los formatos continúan en desarrollo.\n\nTikiDownload 2.4.0 — Descarga, transfiere y extrae. Todo desde tu iPhone.\n\n---\n\nEnglish\n\nMajor TikiDownload update introducing TikiArchive, a new large-file archive extraction system designed to work directly on iPhone.\n\nNew Features\n\n- TikiArchive: integrated archive extraction engine inspired by desktop tools such as Keka.\n- Direct archive reading without copying the entire compressed file into the application.\n- Progressive extraction using block-based streaming.\n- ZIP, 7Z and RAR format support, depending on archive compatibility.\n- Multipart and split archive support.\n- 64-bit file size handling for large archives.\n- Original compressed files remain untouched.\n- Sequential volume reading without requiring a complete assembled copy.\n- Storage protection and available space monitoring.\n- Temporary file management and secure extraction paths.\n\nPerformance & Storage\n\n- Reduced unnecessary file duplication.\n- Progressive processing for more efficient RAM usage.\n- Preventive storage management.\n- Archive validation during extraction.\n- Original archive preservation after extraction.\n\nExisting Features\n\n- Adaptive HTTP download engine.\n- Smart Turbo with up to 16 connections.\n- Dynamic download balancing.\n- Download recovery system.\n- Storage Guard.\n- Direct uploads to GoFile, Buzzheavier and DropDrive.\n- Torrent download support.\n- Integrated web browser.\n- Live Activities and Dynamic Island.\n- Real-time speed graphs and RAM monitoring.\n- Liquid Glass interface.\n\nImportant\n\nTikiArchive is designed to handle archives of 50 GB, 100 GB or larger, depending on device capabilities, available storage and archive format.\n\nExtracted files require additional storage. Large-scale testing across archive formats is still in progress.\n\nTikiDownload 2.4.0 — Download, Transfer and Extract. All from your iPhone.",
-          "releaseURL": "https://github.com/tikipro7/TikiDownload/releases/tag/tikirelese"
+          "assetId": "981655558",
+          "updatedAt": "2027-01-01T03:42:16Z",
+          "date": "2027-01-01T03:42:19Z",
+          "notes": "TikiDownload 2.5.15\n\nEnglish\n- Renewed interface: floating tabs, speed hero and clear download cards.\n- Expanded extraction: ZIP, RAR, 7Z, TAR and variants, ISO, EPUB, APK, IPA and more, with extraction history and create ZIP.\n- ZIP stream-extract: extract file by file without storing the whole ZIP.\n- Free-space warning before downloading and duplicate detector.\n- SHA-256 and MD5 checksum on completed downloads.\n- Bilingual English and Spanish, with Automatic / English / Español selector.\n- Built-in cache cleaner with sizes and confirmation.\n- Never restarts at 0 mid-download and never deletes segments.\n\nInstall over the previous version without deleting the app to keep your downloads.\n\nEspañol\n- Interfaz renovada: pestañas flotantes, velocidad protagonista y tarjetas claras.\n- Extracción ampliada: ZIP, RAR, 7Z, TAR y variantes, ISO, EPUB, APK, IPA y más, con historial y crear ZIP.\n- ZIP stream-extract: extrae archivo por archivo sin guardar el ZIP completo.\n- Aviso de espacio antes de descargar y detector de duplicados.\n- Checksum SHA-256 y MD5 en descargas completadas.\n- Bilingüe inglés y español, con selector Automático / English / Español.\n- Limpiador de caché propio con tamaños y confirmación.\n- No reinicia a 0 a mitad de descarga y no borra segmentos.\n\nInstala encima de la versión anterior sin borrar la app para conservar tus descargas.\n\nCredits / Créditos: UnFox as extraction reference, libarchive and compression libraries.\nSocials / Redes: @t_i_k_i_o_k",
+          "releaseURL": "https://github.com/tikipro7/TikiDownload/releases/tag/tikinew"
         }
       },
       "versions": [],
@@ -6741,7 +6726,7 @@
         "license": ""
       },
       "order": [
-        "846657766"
+        "981655558"
       ],
       "bundleIdentifier": "com.tiki.TikiDownload",
       "displayName": "TikiDownload",
@@ -7830,15 +7815,15 @@
     },
     "repo:provenance-emu/icube": {
       "assets": {
-        "980641110": {
+        "981512831": {
           "bundleIdentifier": "com.joemattiello.iCube",
           "version": "1.0.0",
-          "buildVersion": "1923",
+          "buildVersion": "1933",
           "displayName": "iCube SL",
           "minOSVersion": "17.0",
-          "size": 146253447,
-          "sha256": "ffc883cc3982a250ca1ae331c4f01b17aa062643d1e252cb0063f46df242b01e",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
+          "size": 146255146,
+          "sha256": "80042d96a3b9fd5ff1902c9f9f066fd637d6013ee2f59a6ac795ba6b5adfc38e",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
           "entitlements": [],
           "privacy": {
             "NFCReaderUsageDescription": "iCube reads and writes NFC tags that launch a game from your library.",
@@ -7849,13 +7834,13 @@
             "NSPhotoLibraryAddUsageDescription": "Used to save gameplay clips you record with Instant Replay."
           },
           "iconAsset": "AppIconSideload",
-          "tag": "alpha-1923",
+          "tag": "alpha-1933",
           "assetName": "Non-Jailbroken.ipa",
-          "assetId": "980641110",
-          "updatedAt": "2026-12-31T23:00:16Z",
-          "date": "2026-12-31T23:00:17Z",
-          "notes": "Unsigned iOS nightly (768f8a5). Latest nightly and store sources.",
-          "releaseURL": "https://github.com/Provenance-Emu/iCube/releases/tag/alpha-1923"
+          "assetId": "981512831",
+          "updatedAt": "2027-01-01T03:01:47Z",
+          "date": "2027-01-01T03:01:47Z",
+          "notes": "Unsigned iOS nightly (604998e). Latest nightly and store sources.",
+          "releaseURL": "https://github.com/Provenance-Emu/iCube/releases/tag/alpha-1933"
         }
       },
       "versions": [],
@@ -7868,7 +7853,7 @@
         "license": "NOASSERTION"
       },
       "order": [
-        "980641110"
+        "981512831"
       ],
       "bundleIdentifier": "com.joemattiello.iCube",
       "displayName": "iCube SL",
@@ -12268,15 +12253,15 @@
     },
     "repo:joematt/ifly-releases": {
       "assets": {
-        "979570368": {
+        "980952336": {
           "bundleIdentifier": "com.joemattiello.iFly",
           "version": "1.0.0",
-          "buildVersion": "1798740819",
+          "buildVersion": "1798762387",
           "displayName": "iFly EMU",
           "minOSVersion": "17.4",
-          "size": 111831173,
-          "sha256": "78883af383bf7731652a12cc8b4e19c221c16243cc52f8445bf185c069674d96",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
+          "size": 111831068,
+          "sha256": "94207b91a0b9ecc862c5d3fecbd47bc7d58dd3df7afaa8561af932abff42528d",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798762387/iFly-1.0.0-1798762387.ipa",
           "entitlements": [
             "aps-environment",
             "com.apple.developer.associated-domains",
@@ -12307,13 +12292,13 @@
             "NSPhotoLibraryAddUsageDescription": "Save game screenshots and recordings you choose to keep in Photos."
           },
           "iconAsset": "AppIcon",
-          "tag": "v1.0.0+1798740819",
-          "assetName": "iFly-1.0.0-1798740819.ipa",
-          "assetId": "979570368",
-          "updatedAt": "2026-12-31T18:25:45Z",
-          "date": "2026-12-31T18:25:46Z",
-          "notes": "iFly EMU 1.0.0 (build 1798740819)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798740819 (3a7747184, changes since 8ff7368af)\n\n- feat: embed Finder previews, Spotlight and widgets on Catalyst (#1209)",
-          "releaseURL": "https://github.com/JoeMatt/iFly-releases/releases/tag/v1.0.0%2B1798740819"
+          "tag": "v1.0.0+1798762387",
+          "assetName": "iFly-1.0.0-1798762387.ipa",
+          "assetId": "980952336",
+          "updatedAt": "2027-01-01T00:27:11Z",
+          "date": "2027-01-01T00:27:12Z",
+          "notes": "iFly EMU 1.0.0 (build 1798762387)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798762387 (474927840, changes since 3a7747184)\n\n- Let the Apple TV remote move from bezel choices to their controls (#1211)\n- release: update altstore.json\n- release: update altstore.json",
+          "releaseURL": "https://github.com/JoeMatt/iFly-releases/releases/tag/v1.0.0%2B1798762387"
         }
       },
       "versions": [],
@@ -12326,7 +12311,7 @@
         "license": ""
       },
       "order": [
-        "979570368"
+        "980952336"
       ],
       "bundleIdentifier": "com.joemattiello.iFly",
       "displayName": "iFly EMU",
@@ -13688,8 +13673,8 @@
         }
       ],
       "current": {
-        "etag": "\"dnz8tfme3fnk-xarsg\"",
-        "lastModified": "Thu, 31 Dec 2026 21:41:08 GMT",
+        "etag": "\"dnzhfiffbaps-xarsg\"",
+        "lastModified": "Fri, 01 Jan 2027 04:26:07 GMT",
         "length": "55929904",
         "sha256": "125d04684b1e15f5a562f5a4bfa18d79451af22bec475034df2c7c8538b2283f"
       },

@@ -762,21 +762,21 @@
       "subtitle": "Open-source integration of roothide and Dopamine 3.x",
       "localizedDescription": "Open-source integration of roothide and Dopamine 3.x",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.opa334.Dopamine-roothide.png",
-      "version": "3.0.13-30",
-      "versionDate": "2026-11-06T02:18:04Z",
-      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
-      "size": 55348740,
+      "version": "3.0.13-31",
+      "versionDate": "2027-01-01T04:28:29Z",
+      "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+      "size": 57269007,
       "versions": [
         {
-          "version": "3.0.13-30",
+          "version": "3.0.13-31",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2026-11-06T02:18:04Z",
-          "size": 55348740,
-          "sha256": "98bc39c88161da1671eda56bd4139c85507b9089a8fdae80b333e975b88438f9",
+          "date": "2027-01-01T04:28:29Z",
+          "size": 57269007,
+          "sha256": "21bb2fecf74b445d3a4355ccbb85248339c3ac1ad2d7d8ffd044f3fbae5d05f5",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.ipa",
-          "localizedDescription": "bug fixes and stability enhancements"
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+          "localizedDescription": "1: add new year icons\n\n2: bug fixes and stability enhancements"
         }
       ]
     },
@@ -887,21 +887,21 @@
       "subtitle": "iOS tweak for Apollo Reddit app - use your own API keys, unlocked Ultra…",
       "localizedDescription": "iOS tweak for Apollo Reddit app - use your own API keys, unlocked Ultra features, and other enhancements",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.christianselig.Apollo.png",
-      "version": "4.3.0",
-      "versionDate": "2026-12-24T20:23:04Z",
-      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
-      "size": 138390526,
+      "version": "4.3.1",
+      "versionDate": "2027-01-01T05:39:28Z",
+      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+      "size": 142642683,
       "versions": [
         {
-          "version": "4.3.0",
-          "buildVersion": "307",
-          "buildNumber": "307",
-          "date": "2026-12-24T20:23:04Z",
-          "size": 138390526,
-          "sha256": "4a4ae7283fdc4417ef20d86886f525c9678d9eba5597186a65e196ef048b729b",
+          "version": "4.3.1",
+          "buildVersion": "308",
+          "buildNumber": "308",
+          "date": "2027-01-01T05:39:28Z",
+          "size": 142642683,
+          "sha256": "51f87ce6e00041780da70eb4efb17882de81a9b62f444ececf4f98a9ab41cb7f",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0.ipa",
-          "localizedDescription": "Features\n\n- Put the Holiday extras on one page under Settings → Appearance → Theme Manager → Reborn Themes → Holiday, with a Holiday Theme switch for all of them and a Snowfall slider for how much snow falls (#1936: @icpryde)\n  - The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off\n  - Subreddit List Icons replaces the Holiday choice in Feed Shortcuts → Icon Style, and your holiday settings carry over\n- Add six more options to the Holiday page, all off by default: holiday art on the Post Action Buttons, a Crystal Loader snowflake for loading spinners, Candy Cane Threads, a Peppermint Jump Button, Holly Flairs, and Lights & Ornaments on the Subreddits list (#1941: @IllIIllIllIllII)\n- Show Apollo in your iPhone's language, or in another one you pick under Settings → Apollo Reborn → Language: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde)\n  - Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one\n  - Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation\n- Play YouTube videos right in the post: Settings → General → Open in App → YouTube is now a choice of Off, YouTube App, Classic Player or Play in Post, and yours stays as it was until you change it (#1965: @icp…\n\n完整更新说明：https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.3.0"
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+          "localizedDescription": "Features\n\n- Give each saved category a color and a symbol under Settings → Apollo Reborn → Saved Categories, and see them on the saved triangle of posts and comments (#1978, #1982: @DeltAndy123, @icpryde)\n  - A saved item's ••• and hold menus have Categories to change where it's filed; before, you could only pick one right after saving. In the comments, hold the save button for the same list\n  - With All Items showing, the Saved page names each item's category\n- Add three app icons: Glitch.exe and Blueprint in Helios, and Duo in Concepts (#2000: @IllIIllIllIllII)\n\nFixes\n\n- Fix Pixel Pals crashing Apollo, or losing the ball, when you fed your pet or started a game while another game was still going (#2001: @icpryde)\n- Fix a crash while a picture was loading and there wasn't enough memory to draw its blurry preview (#2001: @icpryde)\n- Open links written as app:// on their web page, instead of a tap doing nothing and Open in Safari crashing Apollo (#1981: @EricKirschenmann)\n- Go straight to YouTube when it won't play a video in the post, such as an age-restricted one, with YouTube set to Play in Post, instead of stopping at an error in the classic player first (#1980: @icpryde)\n- Keep a message thread open on the same message when you fold, unfold or turn the iPhone Duo, along with what you're typing, instead of closing the phone taking you back to Boxes (#2003: @icpryde)\n  - On any iPhone with Liquid Glass off, tapping the message box no longer leaves the conversation blank unt…\n\n完整更新说明：https://github.com/Apollo-Reborn/Apollo-Reborn/releases/tag/v1.15.11_4.3.1"
         }
       ]
     },
@@ -1311,21 +1311,21 @@
       "subtitle": "Manic EMU is an all-in-one retro game emulator for iOS. It packs powerful…",
       "localizedDescription": "Manic EMU is an all-in-one retro game emulator for iOS. It packs powerful features while keeping a clean, sleek UI and delivering buttery-smooth gameplay.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.aoshuang.manicemu.png",
-      "version": "2.1.0",
-      "versionDate": "2026-12-16T01:25:41Z",
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-      "size": 326348407,
+      "version": "2.1.1",
+      "versionDate": "2027-01-01T04:44:58Z",
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+      "size": 354438899,
       "versions": [
         {
-          "version": "2.1.0",
-          "buildVersion": "9",
-          "buildNumber": "9",
-          "date": "2026-12-16T01:25:41Z",
-          "size": 326348407,
-          "sha256": "e4d0b920ed24da30315a4afa055c60d877a3bffb78aacd766fe674e5da1fa37d",
+          "version": "2.1.1",
+          "buildVersion": "5",
+          "buildNumber": "5",
+          "date": "2027-01-01T04:44:58Z",
+          "size": 354438899,
+          "sha256": "e39a938f44f27a2e10934624ad36ad4432ec78c527bc2315046660aed29570b2",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
-          "localizedDescription": "- Added PS2 support\n  · RetroAchievements\n  · Advanced core settings\n  · Online Cheat Codes, resolution, and Save States\n- Added PSV support\n  · JIT support\n  · Advanced core settings\n  · Online Cheat Codes, patches, mods, and trophies\n- Integrated the PokeDaisy core\n  · A creative, powerful core with a built-in game companion\n  · GB, GBC, GBA, and NDS\n  · Dual-screen skins for GB, GBC, and GBA\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\n- Added watchOS support\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\n  · Game Save sync\n  · Screenshots, Fast Forward, Save States, and volume\n  · Manage watchOS games anytime from Manic EMU on iOS\n- Added tvOS support\n  · Nearly the same experience as Manic EMU on iOS\n  · Same platforms as iOS, except WebKit cores such as J2ME and Flash\n  · Two Library modes\n  · Transfer mode uses your iPhone or iPad as external storage: data is read from the device and written back to iOS in real time\n  · Local mode stores data on Apple TV\n  · Global navigation with Siri Remote and external controllers\n  · Top Shelf shortcuts for history and the Library\n  · Use the iOS Remote app trackpad as a pointer on 3DS, NDS, Wii, PokeDaisy, DOS, and Symbian\n  · Hold Select in a game to enter pointer mode and tap the screen\n  · Dual-screen layout like the 3DS/NDS, with an option to add a main/sub-screen layout, allowing flexible configuration of the position and size of the main and sub screens\n-…\n\n完整更新说明：https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.0"
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "localizedDescription": "New MeloCafe core: Wii U on iPhone, iPad, Apple TV\n- WUA, WUD, WUX, WUHB, RPX\n- Faster interpreter: instruction fusion, caching, multithreading\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\n- New Wii U skins: dual screen in portrait, single in landscape; swap screens and resize the GamePad\n- GamePad touch, motion, external controllers, local multiplayer for up to 8\n- JIT, multicore emulation, async shaders, dynamic memory\n- Community patches match each game to cut crashes, glitches, instability\n- Per-game settings: resolution, filters, language, dual-screen volume, overlay\n- Import key files and save guidance\n- Apple TV layouts; pointer control for the GamePad\n- Import folder ROMs and DLC; delete DLC or the local game separately\n\nNew Pokéwalker\nTake a Pokémon for a stroll on iPhone and Apple Watch.\n- Works with melonDS, DeSmuME, and PokeDaisyDS\n- Earn Watts from real steps, catch Pokémon, find items, bring rewards back\n- Classic LCD, buttons, and controls\n- Enhanced Mode: touch, LCD colors, daily goal, stroll history\n- Apple Watch: Digital Crown controls, syncs with iPhone games\n- Manage multiple Pokéwalkers and switch partners\n\nPokeDaisy core update\n- Version 1.7.2\n- New dedicated skins\n- Shiny helper, spoiler-free mode, Pokémon following\n- Battle undo and boss retry in some games\n- Better party, Pokédex, map, bag, and guide screens\n- Clearer layout, touch, and companion text\n- More ROM hacks; compatibility and stability fixes\n- i…\n\n完整更新说明：https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.1"
         }
       ]
     },
@@ -1411,21 +1411,21 @@
       "subtitle": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
       "localizedDescription": "Client-side media downloader App and CLI built with Capacitor and Node.js.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.mori.downloader.png",
-      "version": "4.10.0",
-      "versionDate": "2026-12-24T01:37:13Z",
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-      "size": 2337623,
+      "version": "4.10.1",
+      "versionDate": "2027-01-01T02:22:00Z",
+      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+      "size": 2342454,
       "versions": [
         {
-          "version": "4.10.0",
-          "buildVersion": "29",
-          "buildNumber": "29",
-          "date": "2026-12-24T01:37:13Z",
-          "size": 2337623,
-          "sha256": "429df7efce541e4de1096c179a03957fad09e4baecae31d64014e0e46c079848",
+          "version": "4.10.1",
+          "buildVersion": "30",
+          "buildNumber": "30",
+          "date": "2027-01-01T02:22:00Z",
+          "size": 2342454,
+          "sha256": "b44b9a0faf85136a8c10b2c0e506a0f56253f8e3242ce6e4d8727f7a46ed7a15",
           "minOSVersion": "14.0",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-          "localizedDescription": "What's New in Mori 4.10.0\n\nNew Features & Enhancements\n\n* Faster Large Downloads: Files over 10 MB download over 3 connections at once on Android and iOS. After a dropped connection, only the missing bytes are requested again.\n* Pause and Resume: Pause a download, close the app, and continue later with one tap. The rest of a batch or playlist is kept too. The pause button appears when the server supports it.\n* Quick Save: The share overlay shows the title and thumbnail, lets you rename the file, and shows the progress of each download.\n* History Cleanup: \"Remove entries without files\" in edit mode clears entries that failed or whose files are gone. Favorites are kept.\n* Proxy Links: fxtwitter, vxtwitter, fixupx, fixvx, kkinstagram, uuinstagram and eeinstagram links open the media directly, with no server to choose.\n\nUI & Design\n\n* New Gallery: The All tab shows photos and videos in two columns at their own proportions. The other tabs are lists with name, date and size. Files from History show up too, including older ones, so Android may ask for media access.\n* New Download List: Each row fills as the file downloads. Failed downloads stay until you close them.\n* Page Swipes: Swiping left or right changes pages only with the Classic Navigation Bar.\n* Accessibility: Controls work with a keyboard and screen readers, main buttons are larger, and you can pinch to zoom.\n\nBug Fixes & Scraper Repairs\n\n* RedNote: Share links work again.\n* YouTube Server 2: Working again through ytmp3.c…\n\n完整更新说明：https://github.com/coflyn/Mori/releases/tag/v4.10.0"
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "localizedDescription": "What's New in Mori 4.10.1\n\nThis update repairs YouTube, Spotify, Facebook and Instagram downloads. If one of them stopped working for you in 4.10.0, please update.\n\n* Mori is free: Modified and resold copies are going around. Never pay for Mori, and only download it from https://github.com/coflyn/Mori/releases\n\nScraper Repairs\n\n* YouTube: Both servers work again. Server 2 moved to ytmp3s.sc, and when Server 1 refuses a copyrighted video, Mori goes straight to Server 2. Music videos can take up to half a minute to convert before the download starts.\n* Spotify: When SpotiDown asks for a browser check, Mori switches to SoundLoaders, also for single tracks of an album or playlist. Track and playlist titles are correct again on Server 2.\n* Facebook: If SnapSave fails or takes longer than 15 seconds, Mori reads the video from the public Facebook page.\n* Instagram: Server 2 now uses SnapSave, and posts are no longer titled \"InDown\".\n\nImprovements\n\n* Download All: Follows your Concurrent Downloads setting up to 20. It used to stop at 5.\n* Video Compressor: Videos over 250 MB are accepted. The result can be up to about 500 MB.\n* Tools: Large results are saved in parts, so they use less memory.\n* iOS: The app uses the startup method that iOS 27 requires from apps built with its SDK.\n\nBug Fixes\n\n* Gallery: Photos saved one after another no longer go missing from the list.\n\nCommunity\n\n* Discord: Ask questions and report problems at https://discord.gg/7e4zUg7z8x\n* Play Protect: GUIDE.md i…\n\n完整更新说明：https://github.com/coflyn/Mori/releases/tag/v4.10.1"
         }
       ]
     },
@@ -1488,19 +1488,19 @@
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.kuscholar.ideck.native.png",
       "version": "0.2.0",
       "versionDate": "2026-12-31T06:01:52Z",
-      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
-      "size": 61517171,
+      "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+      "size": 61517337,
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "810",
-          "buildNumber": "810",
+          "buildVersion": "811",
+          "buildNumber": "811",
           "date": "2026-12-31T06:01:52Z",
-          "size": 61517171,
-          "sha256": "8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e",
+          "size": 61517337,
+          "sha256": "f6b4dc09dce16419c53de84df1da374e3e8425e0ccd6ed0b92a4d215a92b5c9d",
           "minOSVersion": "27.0",
-          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
-          "localizedDescription": "Download the Build 810 IPA · Checksums · Source guide · Credits\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nKeep your Alpha 8 installation and back up your saves. Logins and saves do not transfer automatically. If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is 8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e.\n\nInstallation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled.\n\nIn Setup, choose Install Steam. Connect LocalDevVPN, tap Pair in iDeck and allow local network access. Open Settings → Privacy & Security → Developer Mode and choose Pair with DroidDeck. The name comes from the pairing helper. If it does not appear after you first allow local network access, return to iDeck and tap Pair in iDeck again. Return to iDeck to enable JIT and launch Steam Big Picture.\n\nBuild 810 received a positive hands-on report after an in-place upgrade. A cl…\n\n完整更新说明：https://github.com/kuscholar/iDeck/releases/tag/v0.2.0-beta.1"
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+          "localizedDescription": "Download the Build 811 IPA · Checksums · Source guide · Credits\n\nBuild 811 replaces 810 in Beta 1. New pairing requests in iOS Settings now say Pair with iDeck. The game exit alert uses Close iDeck. The Windows runtime is unchanged.\n\nUpdating from 810? Back up your saves and install over the existing Beta using the same signing account, team and final bundle ID. Keep a working pairing. There’s no need to pair again just to change the displayed name.\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\nBefore you install\n\nInstallation · 中文安装教程\n\nKeep LocalDevVPN installed. Check local connection requirements before installing.\n\nKeep your Alpha 8 installation and back up your saves. Logins and saves do not transfer automatically. If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is f6b4dc09dce16419c53de84df1da374e3e8425e0ccd6ed0b92a4d215a92b5c9d.\n\nInstallation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit e…\n\n完整更新说明：https://github.com/kuscholar/iDeck/releases/tag/v0.2.0-beta.1"
         }
       ]
     },
@@ -1783,23 +1783,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "- KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n- KeyboardStyle: the picture also covers the row of suggestions.\n\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions.",
+      "localizedDescription": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n- LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\n\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\n\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\n\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.34306.jinsb.png",
-      "version": "2.3.2",
-      "versionDate": "2026-12-31T22:20:58Z",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-      "size": 3764999,
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T05:08:17Z",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+      "size": 3972490,
       "versions": [
         {
-          "version": "2.3.2",
+          "version": "2.4.0",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2026-12-31T22:20:58Z",
-          "size": 3764999,
-          "sha256": "887cdd91d3ef29893c6eebe87f73ef3be5fbb02c36c2dafab78d6595b6159cd9",
+          "date": "2027-01-01T05:08:17Z",
+          "size": 3972490,
+          "sha256": "c850be9cc788a9c546617b4cb1cf87bcbd6570f1fc2ab3fd8288dc79fdf87d1a",
           "minOSVersion": "26.5",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-          "localizedDescription": "- KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n- KeyboardStyle: the picture also covers the row of suggestions.\n\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions."
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "localizedDescription": "- 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n- MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n- ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n- Atria: icon names are hidden with the grid's own setting.\n- Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n- LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\n\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\n\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\n\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool."
         }
       ]
     },
@@ -2431,21 +2431,21 @@
       "subtitle": "An app that allows you to enable 'Increased Memory Limit' to your sideloaded…",
       "localizedDescription": "An app that allows you to enable 'Increased Memory Limit' to your sideloaded apps directly on device",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/novadev.iram-plus.png",
-      "version": "1.3.3",
-      "versionDate": "2026-12-27T01:19:34Z",
+      "version": "1.0.0",
+      "versionDate": "2027-01-01T01:02:58Z",
       "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
-      "size": 4691027,
+      "size": 9114737,
       "versions": [
         {
-          "version": "1.3.3",
-          "buildVersion": "9",
-          "buildNumber": "9",
-          "date": "2026-12-27T01:19:34Z",
-          "size": 4691027,
-          "sha256": "e9c0cd9bc75f255e7544c0ed8990777261c59a9e88282b5754b87a97c48dccd2",
+          "version": "1.0.0",
+          "buildVersion": "5",
+          "buildNumber": "5",
+          "date": "2027-01-01T01:02:58Z",
+          "size": 9114737,
+          "sha256": "dfed2713e0a01c24bc9c54530f308fcd4feb5221a75974f0d0fb1b0721d7b61f",
           "minOSVersion": "16.0",
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
-          "localizedDescription": "This is a release created automatically with GitHub Actions workflow."
+          "localizedDescription": "Sorry everyone for the wait, but this build fixes multiple apple auth and anisette issues."
         }
       ]
     },
@@ -2602,23 +2602,23 @@
       "name": "TikiDownload",
       "bundleIdentifier": "com.tiki.TikiDownload",
       "developerName": "tikipro7",
-      "localizedDescription": "TikiDownload 2.4.0 — TikiArchive Large-Stream\n\nEspañol\n\nGran actualización de TikiDownload que introduce TikiArchive, un nuevo sistema de extracción de archivos de gran tamaño diseñado para funcionar directamente en iPhone.\n\nNuevas funciones\n\n- TikiArchive: motor de extracción integrado, inspirado en herramientas como Keka.\n- Lectura directa de archivos comprimidos sin copiar el archivo completo al almacenamiento de la aplicación.\n- Extracción progresiva mediante lectura por bloques.\n- Compatibilidad con formatos ZIP, 7Z y RAR, según las características del archivo.\n- Soporte para archivos divididos en múltiples partes.\n- Procesamiento de archivos de gran tamaño mediante contadores de 64 bits.\n- Conservación de los archivos comprimidos originales.\n- Lectura secuencial de volúmenes sin necesidad de ensamblar previamente una copia completa.\n- Protección de almacenamiento y control de espacio disponible.\n- Gestión de archivos temporales y rutas de extracción seguras.\n\nRendimiento y almacenamiento\n\n- Reducción de copias innecesarias.\n- Procesamiento progresivo para optimizar el uso de RAM.\n- Control preventivo del almacenamiento.\n- Validación de archivos durante la extracción.\n- Conservación de los originales incluso después de extraerlos.\n\nFunciones existentes\n\n- Motor HTTP con conexiones adaptativas.\n- Smart Turbo de hasta 16 conexiones.\n- Balanceo dinámico de descargas.\n- Sistema de recuperación de descargas.\n- Storage Guard.\n- Subidas directas a GoFile, Buzzheavier y DropDrive.\n- Compatibilidad con descargas Torrent.\n- Navegador integrado.\n- Live Activities y Dynamic Island.\n- Gráficas de velocidad y monitor de RAM.\n- Interfaz Liquid Glass.\n\nImportante\n\nTikiArchive está diseñado para trabajar con archivos de 50 GB, 100 GB o más, dependiendo del dispositivo, el almacenamiento disponible y el formato utilizado.\n\nEl contenido extraído requiere espacio adicional. Las pruebas con archivos de gran tamaño y todos los formatos continúan en desarrollo.\n\nTikiDownload 2.4.0 — Descarga, transfiere y extrae. Todo desde tu iPhone.\n\n---\n\nEnglish\n\nMajor TikiDownload update introducing TikiArchive, a new large-file archive extraction system designed to work directly on iPhone.\n\nNew Features\n\n- TikiArchive: integrated archive extraction engine inspired by desktop tools such as Keka.\n- Direct archive reading without copying the entire compressed file into the application.\n- Progressive extraction using block-based streaming.\n- ZIP, 7Z and RAR format support, depending on archive compatibility.\n- Multipart and split archive support.\n- 64-bit file size handling for large archives.\n- Original compressed files remain untouched.\n- Sequential volume reading without requiring a complete assembled copy.\n- Storage protection and available space monitoring.\n- Temporary file management and secure extraction paths.\n\nPerformance & Storage\n\n- Reduced unnecessary file duplication.\n- Progressive processing for more efficient RAM usage.\n- Preventive storage management.\n- Archive validation during extraction.\n- Original archive preservation after extraction.\n\nExisting Features\n\n- Adaptive HTTP download engine.\n- Smart Turbo with up to 16 connections.\n- Dynamic download balancing.\n- Download recovery system.\n- Storage Guard.\n- Direct uploads to GoFile, Buzzheavier and DropDrive.\n- Torrent download support.\n- Integrated web browser.\n- Live Activities and Dynamic Island.\n- Real-time speed graphs and RAM monitoring.\n- Liquid Glass interface.\n\nImportant\n\nTikiArchive is designed to handle archives of 50 GB, 100 GB or larger, depending on device capabilities, available storage and archive format.\n\nExtracted files require additional storage. Large-scale testing across archive formats is still in progress.\n\nTikiDownload 2.4.0 — Download, Transfer and Extract. All from your iPhone.",
+      "localizedDescription": "TikiDownload 2.5.15\n\nEnglish\n- Renewed interface: floating tabs, speed hero and clear download cards.\n- Expanded extraction: ZIP, RAR, 7Z, TAR and variants, ISO, EPUB, APK, IPA and more, with extraction history and create ZIP.\n- ZIP stream-extract: extract file by file without storing the whole ZIP.\n- Free-space warning before downloading and duplicate detector.\n- SHA-256 and MD5 checksum on completed downloads.\n- Bilingual English and Spanish, with Automatic / English / Español selector.\n- Built-in cache cleaner with sizes and confirmation.\n- Never restarts at 0 mid-download and never deletes segments.\n\nInstall over the previous version without deleting the app to keep your downloads.\n\nEspañol\n- Interfaz renovada: pestañas flotantes, velocidad protagonista y tarjetas claras.\n- Extracción ampliada: ZIP, RAR, 7Z, TAR y variantes, ISO, EPUB, APK, IPA y más, con historial y crear ZIP.\n- ZIP stream-extract: extrae archivo por archivo sin guardar el ZIP completo.\n- Aviso de espacio antes de descargar y detector de duplicados.\n- Checksum SHA-256 y MD5 en descargas completadas.\n- Bilingüe inglés y español, con selector Automático / English / Español.\n- Limpiador de caché propio con tamaños y confirmación.\n- No reinicia a 0 a mitad de descarga y no borra segmentos.\n\nInstala encima de la versión anterior sin borrar la app para conservar tus descargas.\n\nCredits / Créditos: UnFox as extraction reference, libarchive and compression libraries.\nSocials / Redes: @t_i_k_i_o_k",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.tiki.TikiDownload.png",
-      "version": "2.4.1",
-      "versionDate": "2026-12-07T07:15:55Z",
-      "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikirelese/TikiDownload_unsigned.ipa",
-      "size": 12601939,
+      "version": "2.5.15",
+      "versionDate": "2027-01-01T03:42:19Z",
+      "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
+      "size": 13637823,
       "versions": [
         {
-          "version": "2.4.1",
-          "buildVersion": "2401",
-          "buildNumber": "2401",
-          "date": "2026-12-07T07:15:55Z",
-          "size": 12601939,
-          "sha256": "8a8f2a56f7925e08db082cd90c678fd09e7aa748d8ab420c43f1ff7f72d04570",
+          "version": "2.5.15",
+          "buildVersion": "2515",
+          "buildNumber": "2515",
+          "date": "2027-01-01T03:42:19Z",
+          "size": 13637823,
+          "sha256": "4d7244327cb03650cc16f274b15c438e1e85f36716adac312db95981548dbd38",
           "minOSVersion": "16.0",
-          "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikirelese/TikiDownload_unsigned.ipa",
-          "localizedDescription": "TikiDownload 2.4.0 — TikiArchive Large-Stream\n\nEspañol\n\nGran actualización de TikiDownload que introduce TikiArchive, un nuevo sistema de extracción de archivos de gran tamaño diseñado para funcionar directamente en iPhone.\n\nNuevas funciones\n\n- TikiArchive: motor de extracción integrado, inspirado en herramientas como Keka.\n- Lectura directa de archivos comprimidos sin copiar el archivo completo al almacenamiento de la aplicación.\n- Extracción progresiva mediante lectura por bloques.\n- Compatibilidad con formatos ZIP, 7Z y RAR, según las características del archivo.\n- Soporte para archivos divididos en múltiples partes.\n- Procesamiento de archivos de gran tamaño mediante contadores de 64 bits.\n- Conservación de los archivos comprimidos originales.\n- Lectura secuencial de volúmenes sin necesidad de ensamblar previamente una copia completa.\n- Protección de almacenamiento y control de espacio disponible.\n- Gestión de archivos temporales y rutas de extracción seguras.\n\nRendimiento y almacenamiento\n\n- Reducción de copias innecesarias.\n- Procesamiento progresivo para optimizar el uso de RAM.\n- Control preventivo del almacenamiento.\n- Validación de archivos durante la extracción.\n- Conservación de los originales incluso después de extraerlos.\n\nFunciones existentes\n\n- Motor HTTP con conexiones adaptativas.\n- Smart Turbo de hasta 16 conexiones.\n- Balanceo dinámico de descargas.\n- Sistema de recuperación de descargas.\n- Storage Guard.\n- Subidas directas a GoFile, Buzzheavier y DropDriv…\n\n完整更新说明：https://github.com/tikipro7/TikiDownload/releases/tag/tikirelese"
+          "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
+          "localizedDescription": "TikiDownload 2.5.15\n\nEnglish\n- Renewed interface: floating tabs, speed hero and clear download cards.\n- Expanded extraction: ZIP, RAR, 7Z, TAR and variants, ISO, EPUB, APK, IPA and more, with extraction history and create ZIP.\n- ZIP stream-extract: extract file by file without storing the whole ZIP.\n- Free-space warning before downloading and duplicate detector.\n- SHA-256 and MD5 checksum on completed downloads.\n- Bilingual English and Spanish, with Automatic / English / Español selector.\n- Built-in cache cleaner with sizes and confirmation.\n- Never restarts at 0 mid-download and never deletes segments.\n\nInstall over the previous version without deleting the app to keep your downloads.\n\nEspañol\n- Interfaz renovada: pestañas flotantes, velocidad protagonista y tarjetas claras.\n- Extracción ampliada: ZIP, RAR, 7Z, TAR y variantes, ISO, EPUB, APK, IPA y más, con historial y crear ZIP.\n- ZIP stream-extract: extrae archivo por archivo sin guardar el ZIP completo.\n- Aviso de espacio antes de descargar y detector de duplicados.\n- Checksum SHA-256 y MD5 en descargas completadas.\n- Bilingüe inglés y español, con selector Automático / English / Español.\n- Limpiador de caché propio con tamaños y confirmación.\n- No reinicia a 0 a mitad de descarga y no borra segmentos.\n\nInstala encima de la versión anterior sin borrar la app para conservar tus descargas.\n\nCredits / Créditos: UnFox as extraction reference, libarchive and compression libraries.\nSocials / Redes: @t_i_k_i_o_k"
         }
       ]
     },
@@ -3054,20 +3054,20 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.joemattiello.iCube.png",
       "version": "1.0.0",
-      "versionDate": "2026-12-31T23:00:17Z",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
-      "size": 146253447,
+      "versionDate": "2027-01-01T03:01:47Z",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
+      "size": 146255146,
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1923",
-          "buildNumber": "1923",
-          "date": "2026-12-31T23:00:17Z",
-          "size": 146253447,
-          "sha256": "ffc883cc3982a250ca1ae331c4f01b17aa062643d1e252cb0063f46df242b01e",
+          "buildVersion": "1933",
+          "buildNumber": "1933",
+          "date": "2027-01-01T03:01:47Z",
+          "size": 146255146,
+          "sha256": "80042d96a3b9fd5ff1902c9f9f066fd637d6013ee2f59a6ac795ba6b5adfc38e",
           "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
-          "localizedDescription": "Unsigned iOS nightly (768f8a5). Latest nightly and store sources."
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
+          "localizedDescription": "Unsigned iOS nightly (604998e). Latest nightly and store sources."
         }
       ]
     },
@@ -4964,20 +4964,20 @@
       "localizedDescription": "iFly EMU releases",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.joemattiello.iFly.png",
       "version": "1.0.0",
-      "versionDate": "2026-12-31T18:25:46Z",
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
-      "size": 111831173,
+      "versionDate": "2027-01-01T00:27:12Z",
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798762387/iFly-1.0.0-1798762387.ipa",
+      "size": 111831068,
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1798740819",
-          "buildNumber": "1798740819",
-          "date": "2026-12-31T18:25:46Z",
-          "size": 111831173,
-          "sha256": "78883af383bf7731652a12cc8b4e19c221c16243cc52f8445bf185c069674d96",
+          "buildVersion": "1798762387",
+          "buildNumber": "1798762387",
+          "date": "2027-01-01T00:27:12Z",
+          "size": 111831068,
+          "sha256": "94207b91a0b9ecc862c5d3fecbd47bc7d58dd3df7afaa8561af932abff42528d",
           "minOSVersion": "17.4",
-          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
-          "localizedDescription": "iFly EMU 1.0.0 (build 1798740819)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798740819 (3a7747184, changes since 8ff7368af)\n\n- feat: embed Finder previews, Spotlight and widgets on Catalyst (#1209)"
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798762387/iFly-1.0.0-1798762387.ipa",
+          "localizedDescription": "iFly EMU 1.0.0 (build 1798762387)\n\nPre-release beta. Dreamcast, Naomi, and Atomiswave emulator for iOS/tvOS.\n\nInstall\n| Method | Instructions |\n|--------|-------------|\n| SideStore | Add source: https://provenance-emu.com/apps.json |\n| AltStore | Add source: https://provenance-emu.com/apps.json |\n| Sideloadly | Download IPA below and use Sideloadly |\n| TrollStore | Download IPA below |\n\nChanges\niFly 1.0.0 build 1798762387 (474927840, changes since 3a7747184)\n\n- Let the Apple TV remote move from bezel choices to their controls (#1211)\n- release: update altstore.json\n- release: update altstore.json"
         }
       ]
     },
