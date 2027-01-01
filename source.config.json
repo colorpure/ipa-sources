@@ -827,6 +827,9 @@
       "repo": "Sami-Wali/ryP0-repository",
       "assetPattern": "^mond\\-development\\-.*\\.ipa$",
       "tagPattern": "nightly"
+    },
+    {
+      "repo": "Mikasa-san/Samae"
     }
   ]
 }
