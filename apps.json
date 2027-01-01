@@ -6202,6 +6202,31 @@
           "localizedDescription": "Staged migration of the existing public IPA assets. Source code and automation are intentionally kept in private repositories."
         }
       ]
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon…",
+      "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
+      "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.hitori.samae.png",
+      "version": "3.9.3",
+      "versionDate": "2026-12-31T15:19:43Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+      "size": 21661201,
+      "versions": [
+        {
+          "version": "3.9.3",
+          "buildVersion": "38",
+          "buildNumber": "38",
+          "date": "2026-12-31T15:19:43Z",
+          "size": 21661201,
+          "sha256": "c3a85b1f6e0c9d0d9b2480b4b2181b148a2b309d428dc0e15263613e4a108660",
+          "minOSVersion": "26.0",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.3/Samae_3.9.3.ipa",
+          "localizedDescription": "Samae 3.9.3\n\nThis release collects the changelogs from 3.9.2 through 3.9.3; the previous published release was 3.9.1.\n\n3.9.3\n\nPort JinSB 2.0.1 through 2.1.2 onto Samae Native Runtime; keep 3.9.2's Icon Themes fixes.\n\n- New compiled tweaks. Add RealActionButton (one and two Action-button presses, with separate app/shortcut targets), ClipLog (copied-text/image history opened from the keyboard or the Action button) and Themes (SnowBoard/Anemone icon themes from Documents/Themes). Add their schemas to the Tweaks tab and regenerate the app engines. ClipLog reads the pasteboard off SpringBoard's main thread, preserves picked images without a file address, and the new tweaks use the shared timer and preference runtime.\n- Atria, 2nd and NetHUD. Atria gets Home Screen/folder/App Library label switches plus welcome-text and weather-icon switches. Its App Library falls back to the stock layout provider when the tweak arrives late. 2nd leaves two-line clock text alone; NetHUD applies the last colour of a quick burst instead of the first.\n- Injection on a different shared-cache address. App targets that map the system libraries elsewhere (WeChat on A15 and later) now get relocated shared-cache pointers in both directions, and app injection finds their system libraries. The 27.0.1 lock swap checks the known stack depth first, cutting the time the task lock is held. Early 27.0 beta ANE errors reported as Program load failure (0x10004) are accepted as the pinned post-store reject.\n- Lower ba…\n\n完整更新说明：https://github.com/Mikasa-san/Samae/releases/tag/3.9.3"
+        }
+      ]
     }
   ]
 }
