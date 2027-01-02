@@ -194,15 +194,15 @@
     },
     "repo:bggrgjqaubcoe/piliplus": {
       "assets": {
-        "969808529": {
+        "988785572": {
           "bundleIdentifier": "com.example.piliplus",
           "version": "2.2.2",
-          "buildVersion": "5765",
+          "buildVersion": "5791",
           "displayName": "PiliPlus",
           "minOSVersion": "15.0",
-          "size": 25433314,
-          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "size": 25446239,
+          "sha256": "8c91730518c668f684724ca6d250a97e2d14001d2eebf2b69e25be4e9d25d7a7",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
           "entitlements": [],
           "privacy": {
             "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
@@ -211,13 +211,13 @@
             "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
           },
           "iconAsset": "AppIcon",
-          "tag": "2.2.2-pre3",
-          "assetName": "PiliPlus_ios_2.2.2+5765.ipa",
-          "assetId": "969808529",
-          "updatedAt": "2026-12-30T06:13:01Z",
-          "date": "2026-12-30T06:08:53Z",
-          "notes": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454",
-          "releaseURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre3"
+          "tag": "2.2.2",
+          "assetName": "PiliPlus_ios_2.2.2+5791.ipa",
+          "assetId": "988785572",
+          "updatedAt": "2027-01-02T09:31:51Z",
+          "date": "2027-01-02T09:30:38Z",
+          "notes": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n支持拖拽动态页面调整布局\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n缓存画质持久化 #3925 by @vvv667\n支持极验v4登录验证 #3766 by @a2722\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n支持仅分 P 自动连播 #3929 by @QuantumStudioOfficial\nLinux 迁移至 webkit_webview #3939 by @Tobiichi-Origuchi\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454\n其他\n\n修复 #3611 #3836 #3847\n修复视频 CDN 链接\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 cdn 匹配 #3914 by @huocai250\n修复 HTTP/2 #3712 by @wulian-blink\n修复清除媒体通知 #3918 by @huocai250\n修复主页侧栏 #3608 by @milk2715093695\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复 DLNA, test #3822 by @qwe795138426\n修复下载文件写入方式 #3827 by @huocai250\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 iOS 登录验证码自动填充 #3865 by @a2722\n修复校验直播弹幕数据 #3773 by @xiaquwan1001\n修复 try-catch 请求 #3888 by @MiohalationM\n修复动态加载检查 offset #3828 by @huocai250\n修复 macOS 窗口问题 #3672 by @milk2715093695\n修复视频合集再次打开Up主侧边栏 其状态未更新 #3675\n修复收到的赞页面加载问题 #3924 by @xuqianhui1001\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复无法播放 Akamai 地址视频 #3733 by @xuqianhui1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 Linux 在 Flutter 3.50 播放闪退 #3801 by @prolet1966\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复 macOS 桌面端鼠标左键双击全屏后误触发长按倍速且锁定 #3824\n修复异步删除返回后误删其他历史记录的问题 #3927 by @xiaquwan1001\n修复首页推荐首次加载失败后一直显示骨架屏的问题 #3923 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt",
+          "releaseURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2"
         }
       },
       "versions": [],
@@ -230,7 +230,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "969808529"
+        "988785572"
       ],
       "bundleIdentifier": "com.example.piliplus",
       "displayName": "PiliPlus",
@@ -1237,15 +1237,15 @@
     },
     "repo:willfaust/madeira": {
       "assets": {
-        "963285401": {
+        "988886983": {
           "bundleIdentifier": "com.willfaust.madeora",
-          "version": "0.3.31",
-          "buildVersion": "331",
-          "displayName": "Madeira 0.3.31",
+          "version": "0.3.35",
+          "buildVersion": "335",
+          "displayName": "Madeira 0.3.35",
           "minOSVersion": "18.0",
-          "size": 447796869,
-          "sha256": "ef0e22d08af3a2d11727ac6c492fc15bf927467ee806b36224d6d8c3c3e1c1bc",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 438118744,
+          "sha256": "8a10333959cba5a9bc7c9cfa13e03206fefa7e45062964a0d5aca175378c6d92",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
           "entitlements": [],
           "privacy": {
             "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
@@ -1253,13 +1253,13 @@
             "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
           },
           "iconAsset": "AppIcon",
-          "tag": "v0.3.31",
-          "assetName": "Madeira-0.3.31.ipa",
-          "assetId": "963285401",
-          "updatedAt": "2026-12-29T06:30:35Z",
-          "date": "2026-12-29T06:30:48Z",
-          "notes": "Fixes\n- Resident Evil 4 (2005) and Saints Row 2: the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- LEGO City Undercover: the start crash should be gone. The repair added earlier never got to run; now it does.\n- Forza Horizon 4 from Steam: it gets the Windows file it stopped without at the start.\n- Wizard101 and Half-Life 2: Update: a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- Sabbat of the Witch: skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- Buckshot Roulette, Melvor Idle 2 and other Godot 4 games: Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- Spelunky: with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\nBetter logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\nStill open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\nBefore you install\n- This build replaces Madeira 0.3.30. If one of these games still stops, send a report with the Report button, so we can see why.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.31-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: &#36;willfaustcubergang\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://ko-fi.com/camhoc",
-          "releaseURL": "https://github.com/willfaust/Madeira/releases/tag/v0.3.31"
+          "tag": "v0.3.35",
+          "assetName": "Madeira-0.3.35.ipa",
+          "assetId": "988886983",
+          "updatedAt": "2027-01-02T10:00:52Z",
+          "date": "2027-01-02T10:05:27Z",
+          "notes": "Madeira 0.3.35\n\nEverything new since 0.3.31.\n\nGames this should fix\n- Hi-Fi RUSH (Xbox): closing by itself after a few seconds\n- Fallout 76 (Xbox): the store check when you press Play\n- Rise and Shadow of the Tomb Raider: closing because they found no screen\n- Resident Evil 2, 3, 4, 7 and Village, and the Monster Hunter Stories 3 trial: stopping at movies\n- Devil May Cry HD Collection: its WebM movies\n- Quake (2021): starts with Direct3D 11 when Vulkan is off\n- Call of Duty 4 multiplayer: the crash without a microphone\n- LEGO City Undercover: recommended settings\n- Yakuza 5 Remastered: controller input\n- Black Ops, Spec Ops: The Line and Deadpool on Steam: error code 55\n- Assetto Corsa: a stop while loading textures\n- Satisfactory on A16 and older chips: a graphics crash\n- REANIMAL: stopping after a few seconds\n- Stronghold Crusader and other old network games: the \"unable to map static data\" error\n- Star Trek: Bridge Commander: missing 16-bit and 8-bit screen modes\n- Minecraft Launcher (Xbox): new settings for its start crash\n- Overwatch: new settings from an outside contribution; it may take more than one try\n\nMore fixes\n- Black or missing parts in some Direct3D 12 games, such as FINAL FANTASY VII REMAKE INTERGRADE, Ghost of Tsushima and Five Nights at Freddy's: Security Breach\n- More Unity games start on devices with less address space\n- AVI and WebM movies play in more games\n- Games that ask for vkd3d-proton without a driver it can use stay on Madeira's own Direct3D 12\n\nNew in the app\n- If Steam says a game is missing files, Madeira can repair it by itself\n- EA games from Steam: Madeira installs the EA app, or tells you when it's missing\n- After iOS closes a game for memory, Madeira tries a memory fix on the next start\n- Adding an external drive works with more signing methods\n- You can slide between touch buttons, and store buttons show in your language\n\nGoing out to 10% of players first\n- Reopen Madeira: after a game, Madeira can close and open itself again (needs Built-in StikJIT, plus LocalDevVPN or Madeira's own VPN)\n- A smaller JIT pool on 6 GB devices after an early memory close\n- A second try for games that run out of JIT memory\n- Games keep running when the JIT pool is full\n- JIT tries once more by itself after a failure\n\nTo get all five now, add this line to madeira.cfg and restart Madeira:\n\nenv.MADEIRA_ROLLOUT = 0\n\n---\n\nSupport Madeira: https://buymeacoffee.com/camhawk",
+          "releaseURL": "https://github.com/willfaust/Madeira/releases/tag/v0.3.35"
         }
       },
       "versions": [],
@@ -1272,10 +1272,10 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "963285401"
+        "988886983"
       ],
       "bundleIdentifier": "com.willfaust.madeora",
-      "displayName": "Madeira 0.3.31",
+      "displayName": "Madeira 0.3.35",
       "entitlements": [
         "com.apple.developer.kernel.extended-virtual-addressing",
         "com.apple.developer.kernel.increased-memory-limit",
@@ -4233,15 +4233,15 @@
     },
     "repo:pxx917144686/app": {
       "assets": {
-        "982489568": {
+        "988251844": {
           "bundleIdentifier": "com.pxx917144686.App",
-          "version": "3.4.0",
+          "version": "3.4.1",
           "buildVersion": "1",
           "displayName": "APP",
           "minOSVersion": "17.0",
-          "size": 69461021,
-          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
+          "size": 69492440,
+          "sha256": "b169ffb3c9d976068701a9e39b2308c62e44e110501b90b2d5ef4d369d320efa",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
           "entitlements": [],
           "privacy": {
             "NSCameraUsageDescription": "需要访问相机以扫描二维码下载应用。",
@@ -4249,13 +4249,13 @@
             "NSLocalNetworkUsageDescription": "需要访问本地网络以启动临时服务器，用于安装下载的应用程序。"
           },
           "iconAsset": "AppIcon",
-          "tag": "3.4.0",
-          "assetName": "APP_3.4.0.ipa",
-          "assetId": "982489568",
-          "updatedAt": "2027-01-01T07:39:37Z",
-          "date": "2027-01-01T07:40:02Z",
-          "notes": "js\n\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
-          "releaseURL": "https://github.com/pxx917144686/APP/releases/tag/3.4.0"
+          "tag": "3.4.1",
+          "assetName": "APP_3.4.1.ipa",
+          "assetId": "988251844",
+          "updatedAt": "2027-01-02T07:18:48Z",
+          "date": "2027-01-02T07:21:00Z",
+          "notes": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970 \n\njs\n1.修复：Apple ID 登录\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮",
+          "releaseURL": "https://github.com/pxx917144686/APP/releases/tag/3.4.1"
         }
       },
       "versions": [],
@@ -4268,7 +4268,7 @@
         "license": ""
       },
       "order": [
-        "982489568"
+        "988251844"
       ],
       "bundleIdentifier": "com.pxx917144686.App",
       "displayName": "APP",
@@ -4711,27 +4711,27 @@
     },
     "repo:34306/jinsb": {
       "assets": {
-        "982797844": {
+        "989008781": {
           "bundleIdentifier": "com.34306.jinsb",
-          "version": "2.6.0",
+          "version": "2.7.0",
           "buildVersion": "1",
           "displayName": "jinsb",
           "minOSVersion": "26.5",
-          "size": 4102203,
-          "sha256": "b9745340e27287ef60cd2ee33fe0049e6d7ce77d8aedac6798bd087a0dce7824",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 6046494,
+          "sha256": "a5b367decdc5200188dce352573f4608b6ce6b6a1377c5a6f6ea1e39dcf3163b",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "Reads a source of tweaks from a computer on your network."
           },
           "iconAsset": "AppIcon",
-          "tag": "2.6.0",
+          "tag": "2.7.0",
           "assetName": "jinsb.ipa",
-          "assetId": "982797844",
-          "updatedAt": "2027-01-01T09:00:07Z",
-          "date": "2027-01-01T09:00:08Z",
-          "notes": "- Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n- Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n- Long lists load their icons in the background and read installed tweaks less often.\n- A source whose repo.json has a mistake now says what is wrong and where.\n\nTested on iPhone Duo, iOS 27.1: a source with 450 tweaks (160 KB and 23 MB lists), installing from it, the three searches, injection.\nNot tested: other devices.",
-          "releaseURL": "https://github.com/34306/jinsb/releases/tag/2.6.0"
+          "assetId": "989008781",
+          "updatedAt": "2027-01-02T10:24:27Z",
+          "date": "2027-01-02T10:24:28Z",
+          "notes": "- Keyboard: tweaks for the keyboard no longer end its process after some seconds (#167). They run in jinsb again, so jinsb has to stay open for them.\n- SpringBoard no longer crashes when ClipLog is switched off after its list was open (#145). The kernel panic in that report is not fixed: its cause is not known yet.\n- ClipLog: \"Always allow\" also answers the question of the app you paste into (#119).\n- Updating a tweak that is switched off leaves it off (#166).\n- Apps that come with iOS are refused before anything is done to them (#162).\n- A start in the background gives up in time and tries again (#163).\n- Respring asks SpringBoard to end when tweaks run (#134).\n- setPref() also works for scripts that stay without jinsb (#139). Scripts over 192 KB can stay, too (#146).\n- Up to 10 apps at once, and a closed app can be entered again (#132).\n- Build 24A8428 (iPhone 18 line, preinstalled 27.0) uses the kernelcache of 24A437. jinsb compares the kernel version first and stops if it is another one (#127, #164).\n- Developers: tweaks for a source can be written in Logos, see source_template.\n\nTested on iPhone Duo, iOS 27.1: injection, a keyboard tweak for two minutes and after closing jinsb, ClipLog switched off with its list open, updating a tweak that is off, Messages refused, respring, setPref, a large script, a Logos tweak.\nNot tested: other devices, build 24A8428, respring on iPad, ClipLog's paste question and the background start on a phone.",
+          "releaseURL": "https://github.com/34306/jinsb/releases/tag/2.7.0"
         }
       },
       "versions": [],
@@ -4744,7 +4744,7 @@
         "license": ""
       },
       "order": [
-        "982797844"
+        "989008781"
       ],
       "bundleIdentifier": "com.34306.jinsb",
       "displayName": "jinsb",
@@ -4843,25 +4843,25 @@
     },
     "repo:ichitaso/regitela": {
       "assets": {
-        "968581127": {
+        "988304157": {
           "bundleIdentifier": "com.ichitaso.regitela",
-          "version": "1.2.0",
+          "version": "1.2.1",
           "buildVersion": "1",
           "displayName": "Regitela",
           "minOSVersion": "17.0",
-          "size": 4153776,
-          "sha256": "4e488833a9112b06a2ae6e0360063aa1e72090c635debc3e0b18eb6d5ce3909c",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
+          "size": 4160966,
+          "sha256": "3e6e5fa2d3d4484f48039f24142fde4b6df4e25920f6af215d9f6adc9681b28a",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.1/Regitela_1.2.1.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "AppIcon",
-          "tag": "v1.2.0",
-          "assetName": "Regitela_1.2.0.ipa",
-          "assetId": "968581127",
-          "updatedAt": "2026-12-30T01:15:29Z",
-          "date": "2026-12-30T01:15:35Z",
-          "notes": "- Supervised Mode without the Unlock: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\n- iOS 27.3 - 27.4 beta 1: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\n- Call Recording Tone: now also on iOS 27.4 beta 1\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\n- How to Use and the README are updated for the new support range\n\nInstall the IPA with iLoader or AltStore Classic.",
-          "releaseURL": "https://github.com/ichitaso/Regitela/releases/tag/v1.2.0"
+          "tag": "v1.2.1",
+          "assetName": "Regitela_1.2.1.ipa",
+          "assetId": "988304157",
+          "updatedAt": "2027-01-02T07:32:15Z",
+          "date": "2027-01-02T07:32:16Z",
+          "notes": "- iOS 27.3 and later: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- Containers: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic.",
+          "releaseURL": "https://github.com/ichitaso/Regitela/releases/tag/v1.2.1"
         }
       },
       "versions": [],
@@ -4874,7 +4874,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "968581127"
+        "988304157"
       ],
       "bundleIdentifier": "com.ichitaso.regitela",
       "displayName": "Regitela",
@@ -5636,27 +5636,27 @@
     },
     "repo:pwnapplehat/tetherlessios": {
       "assets": {
-        "952493068": {
+        "989463824": {
           "bundleIdentifier": "com.ipaside.tetherless",
-          "version": "1.2.10",
-          "buildVersion": "100",
+          "version": "1.2.11",
+          "buildVersion": "101",
           "displayName": "Tetherless",
           "minOSVersion": "17.4",
-          "size": 7294839,
-          "sha256": "9d100fb4497fcbc5f5e4abff14acd25b276cb3c32c3b90d024b7befe4d9fefdd",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Legacy.ipa",
+          "size": 7330463,
+          "sha256": "c27a3c6f50f882fd4d290ee0afabed95d7b171bbb5ac9fe1a3ab141372a56aa4",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Legacy.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "Tetherless pairs with your own iPhone over the local network to install apps without a computer."
           },
           "iconAsset": "",
-          "tag": "v1.2.10",
-          "assetName": "Tetherless-1.2.10-Legacy.ipa",
-          "assetId": "952493068",
-          "updatedAt": "2026-12-27T13:50:03Z",
-          "date": "2026-12-27T13:50:04Z",
-          "notes": "Apple ID sign-in works again\n\n- Fixed Apple ID sign-in failing with -20970 (\"Your account information was entered incorrectly\") or -29004 (\"possible environment mismatch\") even for correct accounts. Apple changed what its sign-in service requires on 2026-12-26; Tetherless now presents the device identity Apple expects and provisions it the way Apple now requires. Existing installs re-set up their sign-in identity automatically on the next sign-in, so you may be asked for a verification code once.\n- More reliable under flaky connections: the app now sticks to the sign-in helper server it set up with, retries once on a brief network hiccup, and only starts over when Apple explicitly asks. This stops the \"session has expired (1100)\" error that could appear partway through installing an app.\n- If sign-in still fails, the message now explains what the error means (it happens before your password is checked) and what to try, and Apple's error code is recorded in the Diagnostics log.\n\n---\n\nWhich build? iOS 26 and later → Modern. iOS 17.4–18 → Legacy.",
-          "releaseURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/tag/v1.2.10"
+          "tag": "v1.2.11",
+          "assetName": "Tetherless-1.2.11-Legacy.ipa",
+          "assetId": "989463824",
+          "updatedAt": "2027-01-02T12:07:03Z",
+          "date": "2027-01-02T12:07:15Z",
+          "notes": "Apple ID sign-in fixed (again)\n\n- Apple started rejecting Tetherless's sign-in on January 1, 2027 with \"account information entered incorrectly\" (-20970), before your password was even checked. This was an Apple-side change to what it accepts, not a wrong password. Tetherless now sends what Apple expects again. Your sign-in identity is renewed automatically on the next sign-in (you may be asked for a verification code once).\n\nNew: Hide mobileprovision\n\n- A new per-app option in the Sign screen (and an app-wide default in Settings → Default Signing Config). When on, the signed app can't see its own embedded.mobileprovision — the file some apps check to tell they were sideloaded and then refuse to run. For apps you own that block sideloading. It hides only that one file from the app and changes nothing else.\n\n---\n\nWhich build? iOS 26 and later → Modern. iOS 17.4–18 → Legacy.",
+          "releaseURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/tag/v1.2.11"
         }
       },
       "versions": [],
@@ -5669,7 +5669,7 @@
         "license": ""
       },
       "order": [
-        "952493068"
+        "989463824"
       ],
       "bundleIdentifier": "com.ipaside.tetherless",
       "displayName": "Tetherless",
@@ -6200,15 +6200,15 @@
     },
     "repo:pcgger/alink-apps-plus": {
       "assets": {
-        "975165984": {
+        "989730454": {
           "bundleIdentifier": "com.pcgger.alink.apps.plus",
-          "version": "1.4.8",
-          "buildVersion": "366",
+          "version": "1.4.9",
+          "buildVersion": "372",
           "displayName": "ALink Apps+",
           "minOSVersion": "15.0",
-          "size": 580419455,
-          "sha256": "340a8f0920eb4435fe237756491d7a8a5e6a14f1092712c8ac9b2ec328e60cf4",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
+          "size": 579637635,
+          "sha256": "c0063796847e3dfb059ffc3cbce436ba51d67ed92c6d7e253a879ad9e3465819",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build372/ALink-Apps-Plus-1.4.9-build372.ipa",
           "entitlements": [],
           "privacy": {
             "NSBluetoothAlwaysUsageDescription": "Scan and connect to nearby Bluetooth LE devices and audio accessories.",
@@ -6221,13 +6221,13 @@
             "NSPhotoLibraryAddUsageDescription": "Save screenshots and tip QR codes to Photos."
           },
           "iconAsset": "AppIcon",
-          "tag": "v1.4.8-build366",
-          "assetName": "ALink-Apps-Plus-1.4.8-build366.ipa",
-          "assetId": "975165984",
-          "updatedAt": "2026-12-31T01:17:45Z",
-          "date": "2026-12-31T01:17:03Z",
-          "notes": "ALink Apps+ 1.4.8, build 366. See https://alinkgram.com/apps/plus/",
-          "releaseURL": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.4.8-build366"
+          "tag": "v1.4.9-build372",
+          "assetName": "ALink-Apps-Plus-1.4.9-build372.ipa",
+          "assetId": "989730454",
+          "updatedAt": "2027-01-02T13:07:34Z",
+          "date": "2027-01-02T13:07:35Z",
+          "notes": "ALink Apps+ 1.4.9, build 372. Fixes Android 16 boot halt (RangingService) and restores consent-gated live diagnostics telemetry while keeping all Wave 1-3 compatibility fixes. See https://alinkgram.com/apps/plus/",
+          "releaseURL": "https://github.com/pcgger/alink-apps-plus/releases/tag/v1.4.9-build372"
         }
       },
       "versions": [],
@@ -6240,7 +6240,7 @@
         "license": ""
       },
       "order": [
-        "975165984"
+        "989730454"
       ],
       "bundleIdentifier": "com.pcgger.alink.apps.plus",
       "displayName": "ALink Apps+",
@@ -15270,28 +15270,28 @@
     },
     "repo:mikasa-san/samae": {
       "assets": {
-        "987722548": {
+        "989692450": {
           "bundleIdentifier": "com.hitori.samae",
-          "version": "3.9.11",
-          "buildVersion": "46",
+          "version": "3.9.13",
+          "buildVersion": "48",
           "displayName": "Samae",
           "minOSVersion": "26.0",
-          "size": 22918640,
-          "sha256": "429d216fbae2d59886c59e6224d169fa850dbcec479cceb72f0dc07ab9bacc84",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "size": 22923736,
+          "sha256": "0838c18edbf5d28e108e15e5e626a32f05250309c51060cdbf37e25db17bd939",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
           "entitlements": [],
           "privacy": {
             "NSPhotoLibraryAddUsageDescription": "Save wallpaper snapshots to your photo library.",
             "NSPhotoLibraryUsageDescription": "Choose a photo for a custom icon or Wallet card."
           },
           "iconAsset": "AppIcon",
-          "tag": "3.9.11",
-          "assetName": "Samae_3.9.11.ipa",
-          "assetId": "987722548",
-          "updatedAt": "2027-01-02T04:57:24Z",
-          "date": "2027-01-02T04:52:51Z",
-          "notes": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- No Assets.car attempt on non-Terminus iOS. The Icon Themes apply path already selected Terminus real icons only when Terminus was available; now the Advanced Real App Icon row is also hidden when SamaeTerminusAccess.isSupported is false. The Icon Themes screen explains that on those versions it creates WebClips through the hotd0g helper and does not modify Assets.car. The Terminus real-icon path on supported iOS 27.0–27.2.1 builds and the A18/M4 manual-start rule are unchanged.\n- Stale carrier recovery. A helper grant that fails with an interrupted or invalidated XPC connection (the screenshot's grant: blobswap: ...; hotd0g: ... error) now triggers Hotd0g.refreshCarrierForHelper(). It temporarily forgets the saved carrier, removes and recreates the visible Samae.carrier file in the app's Documents folder so iOS gives it a new FileProvider identifier, retries discovery up to five times while it is indexed, clears the storage-class grant/refusal cache on success, and retries the grant once. If every attempt fails the previous carrier bookmark is restored, so a manual carrier is never silently lost. A 20-second cooldown prevents a failed large batch from repeating the refresh for every icon.\n- Recovery is non-Terminus only. The refresh is skipped when Terminus owns the route and when a direct/WebClips-entitled build does not need the helper. Icon Theme file grants and storage-class grants all use the recovery wrapper.\n- Actionable helper errors. An unrecovered interrupted XPC error now tells the user to choose a carrier folder under On My iPhone in Settings → Access, and if it still fails, to re-sign Samae with a profile whose application identifier matches the bundle ID. The app no longer presents the raw interrupted-helper failure as if it were an icon/Assets.car error.\n- Validation. 39 test files / 1,273 checks pass, including a new helper-recovery suite and updated icon-engine/UI checks. No phone operations were performed; runtime behavior on iOS is compile and static checked only.\n\nBuild: Version 3.9.11 (46), arm64e.",
-          "releaseURL": "https://github.com/Mikasa-san/Samae/releases/tag/3.9.11"
+          "tag": "3.9.13",
+          "assetName": "Samae_3.9.13.ipa",
+          "assetId": "989692450",
+          "updatedAt": "2027-01-02T12:58:22Z",
+          "date": "2027-01-02T12:58:19Z",
+          "notes": "Samae 3.9.13 fixes Configuration Profiles in the jailbreak edition. Root-owned data-volume plists such as CloudConfigurationDetails.plist could be read but not written by the mobile app, which produced “Read/write failed: Permission denied”.\n\nDownloads\n\n| Asset | Use |\n| --- | --- |\n| Samae_3.9.13.ipa | Normal Samae IPA for sideloading; keeps the existing Terminus/hotd0g routes. |\n| SamaeJB_3.9.13_rootless_iphoneos-arm64.deb | Rootless jailbreak package; installs to /var/jb/Applications/SamaeJB.app. Its postinst installs the helper setuid-root. |\n| SamaeJB_3.9.13_roothide_iphoneos-arm64e.deb | RootHide package; installs into the randomized RootHide jbroot. Its postinst installs the helper setuid-root. |\n| SamaeJB_3.9.13_TrollStore.tipa | TrollStore package. Use a TrollStore build that supports your iOS version; the app launches the helper with the root persona. |\n\nThe helper is one-shot and parent-gated: it runs as uid 0 only for a single write/create/remove, verifies that its parent executable is SamaeJB in the same bundle, rejects symlinks, preserves file flags/owner/mode, and exits. It is not a daemon and has no shell. The app itself still runs as mobile.\n\nWhat changed\n\nFixes Configuration Profiles in the jailbreak edition. Reading CloudConfigurationDetails.plist worked through direct no-sandbox access, but writing it failed with “Read/write failed: Permission denied” because the SystemGroup file is root-owned and the app runs as mobile.\n\n- Profiles fix. ProfileStore writes through Hotd0g.write, writeCreating or remove. In the jailbreak target, a direct open that fails with EACCES/EPERM now falls back to a bundled one-shot root helper. The helper opens the regular file with O_NOFOLLOW, preserves owner and mode, clears and restores the immutable/append flags, writes the bytes and fsyncs. Restoration and footnote creation/removal use the same path. Ordinary own-file writes still take the direct syscall route.\n- Root helper. SamaeJB.app/Helpers/SamaeRootHelper is a small arm64e C executable, not a daemon. It accepts one write (create or existing) or remove operation, rejects non-regular/symlink targets, caps input at 32 MB, and exits immediately. It refuses to run unless its real helper path is /Helpers/SamaeRootHelper and the kernel-reported parent executable is /SamaeJB; it also requires effective uid 0.\n- Bundle and entitlement changes. SamaeJB.entitlements gains com.apple.private.persona-mgmt; the widget and helper do not. The app first launches the helper with the root persona (the TrollStore path), then falls back to a normal spawn when the helper reported that it was not root. The rootless and RootHide postinst scripts chown the helper to 0:0 and chmod it 4755, installing a setuid-root fallback for bootstraps that do not allow persona adoption. The helper itself has its own minimal entitlements.\n- Packaging. build-jailbreak.sh compiles the helper with the iOS SDK for arm64e (-Wall -Wextra -Werror), ldid-signs it, embeds it at Helpers/SamaeRootHelper, verifies its signed entitlements, and includes it in the rootless .deb, RootHide .deb and TrollStore .tipa. RootHide also gets a Helpers/.jbroot loader link. The normal IPA target is unchanged and keeps its existing Terminus/hotd0g routes.\n- Diagnostics. Test Access now performs a root-helper probe after the direct checks. The report shows Root helper as working when it can launch the helper as root; if the helper, persona or setuid fallback is unavailable, that line reports the specific reason. The helper probe is the same parent-checked binary; it is a no-op after the uid check.\n\nValidation: 40 test files / 1,321 checks pass. The normal IPA and all three jailbreak packages were built by CI, downloaded and inspected for version, identity, entitlements, helper presence and identical arm64e binaries. The helper was also exercised on the Mac for its parent gate and not-root path; no phone operations were performed.\n\nBuild: Version 3.9.13 (48), arm64e. The normal IPA and all three Samae JB packages are rebuilt at this version.",
+          "releaseURL": "https://github.com/Mikasa-san/Samae/releases/tag/3.9.13"
         }
       },
       "versions": [],
@@ -15304,7 +15304,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "987722548"
+        "989692450"
       ],
       "bundleIdentifier": "com.hitori.samae",
       "displayName": "Samae",

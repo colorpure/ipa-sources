@@ -88,20 +88,20 @@
       "localizedDescription": "PiliPlus",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.example.piliplus.png",
       "version": "2.2.2",
-      "versionDate": "2026-12-30T06:08:53Z",
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
-      "size": 25433314,
+      "versionDate": "2027-01-02T09:30:38Z",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
+      "size": 25446239,
       "versions": [
         {
           "version": "2.2.2",
-          "buildVersion": "5765",
-          "buildNumber": "5765",
-          "date": "2026-12-30T06:08:53Z",
-          "size": 25433314,
-          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443",
+          "buildVersion": "5791",
+          "buildNumber": "5791",
+          "date": "2027-01-02T09:30:38Z",
+          "size": 25446239,
+          "sha256": "8c91730518c668f684724ca6d250a97e2d14001d2eebf2b69e25be4e9d25d7a7",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
-          "localizedDescription": "修复直播间点赞 #3857\n修复 #3831 #3842 #3847\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 DLNA, test #3822 by @qwe795138426\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复下载文件写入方式 #3827 by @huocai250\n修复动态加载检查 offset #3828 by @huocai250\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 #3830 by @ShionjiArt\n\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454"
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2/PiliPlus_ios_2.2.2%2B5791.ipa",
+          "localizedDescription": "支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n支持拖拽动态页面调整布局\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n缓存画质持久化 #3925 by @vvv667\n支持极验v4登录验证 #3766 by @a2722\n桌面端隐藏标题栏时支持拖拽窗口 #3367\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\n增加 AppStream metainfo 文件 #3834 by @guoyunhe\n番剧复制链接时可选是否带播放进度 #3862 by @mmy-001\n支持仅分 P 自动连播 #3929 by @QuantumStudioOfficial\nLinux 迁移至 webkit_webview #3939 by @Tobiichi-Origuchi\n本地黑名单UID框支持换行符分隔导入多条UID #3839 by @AoiAihana\n搜索放开结束时间可选范围，自动重置未改动起始时间 #3860 by @Alann454\n其他\n\n修复 #3611 #3836 #3847\n修复视频 CDN 链接\n修复重载评论时回顶 #3867\n修复 bug #3879 by @qianyouwu\n修复粗体跟随自定义字体粗细 #3805\n修复 cdn 匹配 #3914 by @huocai250\n修复 HTTP/2 #3712 by @wulian-blink\n修复清除媒体通知 #3918 by @huocai250\n修复主页侧栏 #3608 by @milk2715093695\n修复 iOS 27 滑动卡顿 #3886 by @yddxyi\n修复 DLNA, test #3822 by @qwe795138426\n修复下载文件写入方式 #3827 by @huocai250\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\n修复 iOS 登录验证码自动填充 #3865 by @a2722\n修复校验直播弹幕数据 #3773 by @xiaquwan1001\n修复 try-catch 请求 #3888 by @MiohalationM\n修复动态加载检查 offset #3828 by @huocai250\n修复 macOS 窗口问题 #3672 by @milk2715093695\n修复视频合集再次打开Up主侧边栏 其状态未更新 #3675\n修复收到的赞页面加载问题 #3924 by @xuqianhui1001\n修复登录输入时错误隐藏输入法 #3869 by @xiaquwan1001\n修复无法播放 Akamai 地址视频 #3733 by @xuqianhui1001\n修复图片大图链接，支持关闭查看大图时显示加载进度条 #3868\n修复 Linux 在 Flutter 3.50 播放闪退 #3801 by @prolet1966\n修复 WBI key #3826 by @huocai250 #3889 by @MiohalationM\n修复空检查 #3875 by @MiohalationM #3891 by @xiaquwan1001\n修复 macOS 桌面端鼠标左键双击全屏后误触发长按倍速且锁定 #3824\n修复异步删除返回后误删其他历史记录的问题 #3927 by @xiaquwan1001\n修复首页推荐首次加载失败后一直显示骨架屏的问题 #3923 by @xiaquwan1001\n修复返回上一个…\n\n完整更新说明：https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2"
         }
       ]
     },
@@ -431,27 +431,27 @@
       ]
     },
     {
-      "name": "Madeira 0.3.31",
+      "name": "Madeira 0.3.35",
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "willfaust",
       "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
       "localizedDescription": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.willfaust.madeora.png",
-      "version": "0.3.31",
-      "versionDate": "2026-12-29T06:30:48Z",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
-      "size": 447796869,
+      "version": "0.3.35",
+      "versionDate": "2027-01-02T10:05:27Z",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+      "size": 438118744,
       "versions": [
         {
-          "version": "0.3.31",
-          "buildVersion": "331",
-          "buildNumber": "331",
-          "date": "2026-12-29T06:30:48Z",
-          "size": 447796869,
-          "sha256": "ef0e22d08af3a2d11727ac6c492fc15bf927467ee806b36224d6d8c3c3e1c1bc",
+          "version": "0.3.35",
+          "buildVersion": "335",
+          "buildNumber": "335",
+          "date": "2027-01-02T10:05:27Z",
+          "size": 438118744,
+          "sha256": "8a10333959cba5a9bc7c9cfa13e03206fefa7e45062964a0d5aca175378c6d92",
           "minOSVersion": "18.0",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
-          "localizedDescription": "Fixes\n- Resident Evil 4 (2005) and Saints Row 2: the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- LEGO City Undercover: the start crash should be gone. The repair added earlier never got to run; now it does.\n- Forza Horizon 4 from Steam: it gets the Windows file it stopped without at the start.\n- Wizard101 and Half-Life 2: Update: a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- Sabbat of the Witch: skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- Buckshot Roulette, Melvor Idle 2 and other Godot 4 games: Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- Spelunky: with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\nBetter logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\nStill open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\nBefore you install\n- This build replaces Madeira 0.3.30. If one of these games still stops, send a report with the Report button, so we can see why.\n- Madeira's own VPN for JIT needs a paid certificate and…\n\n完整更新说明：https://github.com/willfaust/Madeira/releases/tag/v0.3.31"
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+          "localizedDescription": "Madeira 0.3.35\n\nEverything new since 0.3.31.\n\nGames this should fix\n- Hi-Fi RUSH (Xbox): closing by itself after a few seconds\n- Fallout 76 (Xbox): the store check when you press Play\n- Rise and Shadow of the Tomb Raider: closing because they found no screen\n- Resident Evil 2, 3, 4, 7 and Village, and the Monster Hunter Stories 3 trial: stopping at movies\n- Devil May Cry HD Collection: its WebM movies\n- Quake (2021): starts with Direct3D 11 when Vulkan is off\n- Call of Duty 4 multiplayer: the crash without a microphone\n- LEGO City Undercover: recommended settings\n- Yakuza 5 Remastered: controller input\n- Black Ops, Spec Ops: The Line and Deadpool on Steam: error code 55\n- Assetto Corsa: a stop while loading textures\n- Satisfactory on A16 and older chips: a graphics crash\n- REANIMAL: stopping after a few seconds\n- Stronghold Crusader and other old network games: the \"unable to map static data\" error\n- Star Trek: Bridge Commander: missing 16-bit and 8-bit screen modes\n- Minecraft Launcher (Xbox): new settings for its start crash\n- Overwatch: new settings from an outside contribution; it may take more than one try\n\nMore fixes\n- Black or missing parts in some Direct3D 12 games, such as FINAL FANTASY VII REMAKE INTERGRADE, Ghost of Tsushima and Five Nights at Freddy's: Security Breach\n- More Unity games start on devices with less address space\n- AVI and WebM movies play in more games\n- Games that ask for vkd3d-proton without a driver it can use stay on Madeira's own Direct3D 12\n\nN…\n\n完整更新说明：https://github.com/willfaust/Madeira/releases/tag/v0.3.35"
         }
       ]
     },
@@ -1586,21 +1586,21 @@
       "subtitle": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "localizedDescription": "未完待续~ 不是最终版本~ & \"To be continued ~ Not the final version ~\"",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.pxx917144686.App.png",
-      "version": "3.4.0",
-      "versionDate": "2027-01-01T07:40:02Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-      "size": 69461021,
+      "version": "3.4.1",
+      "versionDate": "2027-01-02T07:21:00Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+      "size": 69492440,
       "versions": [
         {
-          "version": "3.4.0",
+          "version": "3.4.1",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2027-01-01T07:40:02Z",
-          "size": 69461021,
-          "sha256": "194ff54be75fd7e7b6a12f0671aa6851d6754c900aa26090136ee2eb6ccfb25b",
+          "date": "2027-01-02T07:21:00Z",
+          "size": 69492440,
+          "sha256": "b169ffb3c9d976068701a9e39b2308c62e44e110501b90b2d5ef4d369d320efa",
           "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-          "localizedDescription": "js\n\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小"
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+          "localizedDescription": "Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970 \n\njs\n1.修复：Apple ID 登录\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮"
         }
       ]
     },
@@ -1783,23 +1783,23 @@
       "name": "jinsb",
       "bundleIdentifier": "com.34306.jinsb",
       "developerName": "34306",
-      "localizedDescription": "- Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n- Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n- Long lists load their icons in the background and read installed tweaks less often.\n- A source whose repo.json has a mistake now says what is wrong and where.\n\nTested on iPhone Duo, iOS 27.1: a source with 450 tweaks (160 KB and 23 MB lists), installing from it, the three searches, injection.\nNot tested: other devices.",
+      "localizedDescription": "- Keyboard: tweaks for the keyboard no longer end its process after some seconds (#167). They run in jinsb again, so jinsb has to stay open for them.\n- SpringBoard no longer crashes when ClipLog is switched off after its list was open (#145). The kernel panic in that report is not fixed: its cause is not known yet.\n- ClipLog: \"Always allow\" also answers the question of the app you paste into (#119).\n- Updating a tweak that is switched off leaves it off (#166).\n- Apps that come with iOS are refused before anything is done to them (#162).\n- A start in the background gives up in time and tries again (#163).\n- Respring asks SpringBoard to end when tweaks run (#134).\n- setPref() also works for scripts that stay without jinsb (#139). Scripts over 192 KB can stay, too (#146).\n- Up to 10 apps at once, and a closed app can be entered again (#132).\n- Build 24A8428 (iPhone 18 line, preinstalled 27.0) uses the kernelcache of 24A437. jinsb compares the kernel version first and stops if it is another one (#127, #164).\n- Developers: tweaks for a source can be written in Logos, see source_template.\n\nTested on iPhone Duo, iOS 27.1: injection, a keyboard tweak for two minutes and after closing jinsb, ClipLog switched off with its list open, updating a tweak that is off, Messages refused, respring, setPref, a large script, a Logos tweak.\nNot tested: other devices, build 24A8428, respring on iPad, ClipLog's paste question and the background start on a phone.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.34306.jinsb.png",
-      "version": "2.6.0",
-      "versionDate": "2027-01-01T09:00:08Z",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-      "size": 4102203,
+      "version": "2.7.0",
+      "versionDate": "2027-01-02T10:24:28Z",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+      "size": 6046494,
       "versions": [
         {
-          "version": "2.6.0",
+          "version": "2.7.0",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2027-01-01T09:00:08Z",
-          "size": 4102203,
-          "sha256": "b9745340e27287ef60cd2ee33fe0049e6d7ce77d8aedac6798bd087a0dce7824",
+          "date": "2027-01-02T10:24:28Z",
+          "size": 6046494,
+          "sha256": "a5b367decdc5200188dce352573f4608b6ce6b6a1377c5a6f6ea1e39dcf3163b",
           "minOSVersion": "26.5",
-          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
-          "localizedDescription": "- Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n- Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n- Long lists load their icons in the background and read installed tweaks less often.\n- A source whose repo.json has a mistake now says what is wrong and where.\n\nTested on iPhone Duo, iOS 27.1: a source with 450 tweaks (160 KB and 23 MB lists), installing from it, the three searches, injection.\nNot tested: other devices."
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.7.0/jinsb.ipa",
+          "localizedDescription": "- Keyboard: tweaks for the keyboard no longer end its process after some seconds (#167). They run in jinsb again, so jinsb has to stay open for them.\n- SpringBoard no longer crashes when ClipLog is switched off after its list was open (#145). The kernel panic in that report is not fixed: its cause is not known yet.\n- ClipLog: \"Always allow\" also answers the question of the app you paste into (#119).\n- Updating a tweak that is switched off leaves it off (#166).\n- Apps that come with iOS are refused before anything is done to them (#162).\n- A start in the background gives up in time and tries again (#163).\n- Respring asks SpringBoard to end when tweaks run (#134).\n- setPref() also works for scripts that stay without jinsb (#139). Scripts over 192 KB can stay, too (#146).\n- Up to 10 apps at once, and a closed app can be entered again (#132).\n- Build 24A8428 (iPhone 18 line, preinstalled 27.0) uses the kernelcache of 24A437. jinsb compares the kernel version first and stops if it is another one (#127, #164).\n- Developers: tweaks for a source can be written in Logos, see source_template.\n\nTested on iPhone Duo, iOS 27.1: injection, a keyboard tweak for two minutes and after closing jinsb, ClipLog switched off with its list open, updating a tweak that is off, Messages refused, respring, setPref, a large script, a Logos tweak.\nNot tested: other devices, build 24A8428, respring on iPad, ClipLog's paste question and the background start on a phone."
         }
       ]
     },
@@ -1835,21 +1835,21 @@
       "subtitle": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox…",
       "localizedDescription": "A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.ichitaso.regitela.png",
-      "version": "1.2.0",
-      "versionDate": "2026-12-30T01:15:35Z",
-      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
-      "size": 4153776,
+      "version": "1.2.1",
+      "versionDate": "2027-01-02T07:32:16Z",
+      "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.1/Regitela_1.2.1.ipa",
+      "size": 4160966,
       "versions": [
         {
-          "version": "1.2.0",
+          "version": "1.2.1",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2026-12-30T01:15:35Z",
-          "size": 4153776,
-          "sha256": "4e488833a9112b06a2ae6e0360063aa1e72090c635debc3e0b18eb6d5ce3909c",
+          "date": "2027-01-02T07:32:16Z",
+          "size": 4160966,
+          "sha256": "3e6e5fa2d3d4484f48039f24142fde4b6df4e25920f6af215d9f6adc9681b28a",
           "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.0/Regitela_1.2.0.ipa",
-          "localizedDescription": "- Supervised Mode without the Unlock: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\n- iOS 27.3 - 27.4 beta 1: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\n- Call Recording Tone: now also on iOS 27.4 beta 1\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\n- How to Use and the README are updated for the new support range\n\nInstall the IPA with iLoader or AltStore Classic."
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.2.1/Regitela_1.2.1.ipa",
+          "localizedDescription": "- iOS 27.3 and later: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- Containers: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic."
         }
       ]
     },
@@ -2156,21 +2156,21 @@
       "subtitle": "Tetherless — a fully on-device iOS sideloader. No Mac, no PC, no cable, no…",
       "localizedDescription": "Tetherless — a fully on-device iOS sideloader. No Mac, no PC, no cable, no jailbreak.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.ipaside.tetherless.png",
-      "version": "1.2.10",
-      "versionDate": "2026-12-27T13:50:04Z",
-      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Legacy.ipa",
-      "size": 7294839,
+      "version": "1.2.11",
+      "versionDate": "2027-01-02T12:07:15Z",
+      "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Legacy.ipa",
+      "size": 7330463,
       "versions": [
         {
-          "version": "1.2.10",
-          "buildVersion": "100",
-          "buildNumber": "100",
-          "date": "2026-12-27T13:50:04Z",
-          "size": 7294839,
-          "sha256": "9d100fb4497fcbc5f5e4abff14acd25b276cb3c32c3b90d024b7befe4d9fefdd",
+          "version": "1.2.11",
+          "buildVersion": "101",
+          "buildNumber": "101",
+          "date": "2027-01-02T12:07:15Z",
+          "size": 7330463,
+          "sha256": "c27a3c6f50f882fd4d290ee0afabed95d7b171bbb5ac9fe1a3ab141372a56aa4",
           "minOSVersion": "17.4",
-          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Legacy.ipa",
-          "localizedDescription": "Apple ID sign-in works again\n\n- Fixed Apple ID sign-in failing with -20970 (\"Your account information was entered incorrectly\") or -29004 (\"possible environment mismatch\") even for correct accounts. Apple changed what its sign-in service requires on 2026-12-26; Tetherless now presents the device identity Apple expects and provisions it the way Apple now requires. Existing installs re-set up their sign-in identity automatically on the next sign-in, so you may be asked for a verification code once.\n- More reliable under flaky connections: the app now sticks to the sign-in helper server it set up with, retries once on a brief network hiccup, and only starts over when Apple explicitly asks. This stops the \"session has expired (1100)\" error that could appear partway through installing an app.\n- If sign-in still fails, the message now explains what the error means (it happens before your password is checked) and what to try, and Apple's error code is recorded in the Diagnostics log.\n\n---\n\nWhich build? iOS 26 and later → Modern. iOS 17.4–18 → Legacy."
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Legacy.ipa",
+          "localizedDescription": "Apple ID sign-in fixed (again)\n\n- Apple started rejecting Tetherless's sign-in on January 1, 2027 with \"account information entered incorrectly\" (-20970), before your password was even checked. This was an Apple-side change to what it accepts, not a wrong password. Tetherless now sends what Apple expects again. Your sign-in identity is renewed automatically on the next sign-in (you may be asked for a verification code once).\n\nNew: Hide mobileprovision\n\n- A new per-app option in the Sign screen (and an app-wide default in Settings → Default Signing Config). When on, the signed app can't see its own embedded.mobileprovision — the file some apps check to tell they were sideloaded and then refuse to run. For apps you own that block sideloading. It hides only that one file from the app and changes nothing else.\n\n---\n\nWhich build? iOS 26 and later → Modern. iOS 17.4–18 → Legacy."
         }
       ]
     },
@@ -2381,21 +2381,21 @@
       "subtitle": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/",
       "localizedDescription": "ALink Apps+ install packages (iOS). https://alinkgram.com/apps/plus/",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.pcgger.alink.apps.plus.png",
-      "version": "1.4.8",
-      "versionDate": "2026-12-31T01:17:03Z",
-      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
-      "size": 580419455,
+      "version": "1.4.9",
+      "versionDate": "2027-01-02T13:07:35Z",
+      "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build372/ALink-Apps-Plus-1.4.9-build372.ipa",
+      "size": 579637635,
       "versions": [
         {
-          "version": "1.4.8",
-          "buildVersion": "366",
-          "buildNumber": "366",
-          "date": "2026-12-31T01:17:03Z",
-          "size": 580419455,
-          "sha256": "340a8f0920eb4435fe237756491d7a8a5e6a14f1092712c8ac9b2ec328e60cf4",
+          "version": "1.4.9",
+          "buildVersion": "372",
+          "buildNumber": "372",
+          "date": "2027-01-02T13:07:35Z",
+          "size": 579637635,
+          "sha256": "c0063796847e3dfb059ffc3cbce436ba51d67ed92c6d7e253a879ad9e3465819",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.8-build366/ALink-Apps-Plus-1.4.8-build366.ipa",
-          "localizedDescription": "ALink Apps+ 1.4.8, build 366. See https://alinkgram.com/apps/plus/"
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build372/ALink-Apps-Plus-1.4.9-build372.ipa",
+          "localizedDescription": "ALink Apps+ 1.4.9, build 372. Fixes Android 16 boot halt (RangingService) and restores consent-gated live diagnostics telemetry while keeping all Wave 1-3 compatibility fixes. See https://alinkgram.com/apps/plus/"
         }
       ]
     },
@@ -6210,21 +6210,21 @@
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon…",
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.hitori.samae.png",
-      "version": "3.9.11",
-      "versionDate": "2027-01-02T04:52:51Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
-      "size": 22918640,
+      "version": "3.9.13",
+      "versionDate": "2027-01-02T12:58:19Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+      "size": 22923736,
       "versions": [
         {
-          "version": "3.9.11",
-          "buildVersion": "46",
-          "buildNumber": "46",
-          "date": "2027-01-02T04:52:51Z",
-          "size": 22918640,
-          "sha256": "429d216fbae2d59886c59e6224d169fa850dbcec479cceb72f0dc07ab9bacc84",
+          "version": "3.9.13",
+          "buildVersion": "48",
+          "buildNumber": "48",
+          "date": "2027-01-02T12:58:19Z",
+          "size": 22923736,
+          "sha256": "0838c18edbf5d28e108e15e5e626a32f05250309c51060cdbf37e25db17bd939",
           "minOSVersion": "26.0",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
-          "localizedDescription": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- No Assets.car attempt on non-Terminus iOS. The Icon Themes apply path already selected Terminus real icons only when Terminus was available; now the Advanced Real App Icon row is also hidden when SamaeTerminusAccess.isSupported is false. The Icon Themes screen explains that on those versions it creates WebClips through the hotd0g helper and does not modify Assets.car. The Terminus real-icon path on supported iOS 27.0–27.2.1 builds and the A18/M4 manual-start rule are unchanged.\n- Stale carrier recovery. A helper grant that fails with an interrupted or invalidated XPC connection (the screenshot's grant: blobswap: ...; hotd0g: ... error) now triggers Hotd0g.refreshCarrierForHelper(). It temporarily forgets the saved carrier, removes and recreates the visible Samae.carrier file in the app's Documents folder so iOS gives it a new FileProvider identifier, retries discovery up to five times while it is indexed, clears the storage-class grant/refusal cache on success, and retries the grant once. If every attempt fails the previous ca…\n\n完整更新说明：https://github.com/Mikasa-san/Samae/releases/tag/3.9.11"
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+          "localizedDescription": "Samae 3.9.13 fixes Configuration Profiles in the jailbreak edition. Root-owned data-volume plists such as CloudConfigurationDetails.plist could be read but not written by the mobile app, which produced “Read/write failed: Permission denied”.\n\nDownloads\n\n| Asset | Use |\n| --- | --- |\n| Samae_3.9.13.ipa | Normal Samae IPA for sideloading; keeps the existing Terminus/hotd0g routes. |\n| SamaeJB_3.9.13_rootless_iphoneos-arm64.deb | Rootless jailbreak package; installs to /var/jb/Applications/SamaeJB.app. Its postinst installs the helper setuid-root. |\n| SamaeJB_3.9.13_roothide_iphoneos-arm64e.deb | RootHide package; installs into the randomized RootHide jbroot. Its postinst installs the helper setuid-root. |\n| SamaeJB_3.9.13_TrollStore.tipa | TrollStore package. Use a TrollStore build that supports your iOS version; the app launches the helper with the root persona. |\n\nThe helper is one-shot and parent-gated: it runs as uid 0 only for a single write/create/remove, verifies that its parent executable is SamaeJB in the same bundle, rejects symlinks, preserves file flags/owner/mode, and exits. It is not a daemon and has no shell. The app itself still runs as mobile.\n\nWhat changed\n\nFixes Configuration Profiles in the jailbreak edition. Reading CloudConfigurationDetails.plist worked through direct no-sandbox access, but writing it failed with “Read/write failed: Permission denied” because the SystemGroup file is root-owned and the app runs as mobile.\n\n- Profiles fix. ProfileStore write…\n\n完整更新说明：https://github.com/Mikasa-san/Samae/releases/tag/3.9.13"
         }
       ]
     }
