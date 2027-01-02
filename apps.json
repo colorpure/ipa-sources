@@ -1111,21 +1111,21 @@
       "subtitle": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS…",
       "localizedDescription": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.jbdotparty.Erosion.png",
-      "version": "1.0",
-      "versionDate": "2026-12-08T06:45:34Z",
-      "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-      "size": 2464766,
+      "version": "1.1",
+      "versionDate": "2027-01-02T00:56:45Z",
+      "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+      "size": 5789400,
       "versions": [
         {
-          "version": "1.0",
+          "version": "1.1",
           "buildVersion": "1",
           "buildNumber": "1",
-          "date": "2026-12-08T06:45:34Z",
-          "size": 2464766,
-          "sha256": "4120b2b4de178996dfadfe3220c6613dd5704c2c5fe88f0d10fa35695fe8e160",
-          "minOSVersion": "26.0",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-          "localizedDescription": "File Browser\n- Improved stability! The file browser has been partially rewritten, so that many bugs (such as with search, loading files, sorting, navigation, etc) have been resolved.\n- Container Caching: Loaded containers will now be saved and loaded back in even when you restart the app, so that you won't have to constantly wait for files to refresh. \n- Improved Navigation: Not only has the navigation system been improved, but you can now favorite files and folders, and jump to a specific directory.\n- New actions & control: You can now rename folders, and controlling inode values are a bit more obvious.\n\nUser Interface\n- Proper iPadOS support! A new UI for iPadOS has been implemented, which should be much better than what was there beforehand.\n\nStability/QoL\n- Improved container fetching: A new ramp-up strategy will try higher inodes with pathleak until it gets both the PosterBoard and Phone container hashes so that the tweaks actually work properly (does quit after 4 attempts, however).\n- Improved consistency: Some prompts and navigation choices were a bit confusing, so that's been cleared up. \n\n*Note: You may face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\n\nIf this is your first time using this project, please look at the README before complaining or asking for support."
+          "date": "2027-01-02T00:56:45Z",
+          "size": 5789400,
+          "sha256": "0bcfcc9d08fc416bbab4e18cfd305e2bff0743310aa16750270a83ba4ec8523e",
+          "minOSVersion": "18.0",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+          "localizedDescription": "Erosion now supports iOS 18.0 - 27.3.1 via the blobswap sandbox escape (thanks @lostfnm and @rooootdev). Not only does this exploit extend version support, but it allows for a bunch of new tweaks!\n\n>[!IMPORTANT]\n>blobswap has quite a few limitations, so none of the tweaks listed here work on any version of iOS 18. Check the README support table for more info.\n\nNew Tweaks\n- Lockscreen Keypads: You can now theme the lockscreen keypad alongside the phone one.\n- Resolution Setter: Comes with presets so that you don't damage your device; Air is recommended if you'd like to move the island down on a notched device.\n- Liquid Glass: Adds a bunch of new toggles to customize the look of liquid glass (and on iOS 26.x, you can disable it).\n- Preferences: A ton of new preference tweaks have been added, many of which are similar to SpringBoard or Internal tweaks from tools such as Nugget. \n- OTA Disabler: This blocker does the same thing that the tvOS OTA blocking profile does, without the need for a profile.\n\nFile Browser\n- Less worse_query weirdness! Thanks to blobswap, you can now explore most core directories seamlessly (including app containers and app groups). \n- More paths included: For all supported versions, you can now browse /var/mobile/Containers and /var/mobile/Media. For iOS 26 and 27, you can also explore /var/mobile/Library.\n\nQoL improvements\n- Added an update checker (disabled by default, thanks @skadz108).\n- Fixed a bug where system data containers would sometimes not gra…\n\n完整更新说明：https://github.com/jailbreakdotparty/Erosion/releases/tag/1.1"
         }
       ]
     },
@@ -2181,21 +2181,21 @@
       "subtitle": "Run the original Windows releases of visual novels on Mac, iPhone, iPad and…",
       "localizedDescription": "Run the original Windows releases of visual novels on Mac, iPhone, iPad and Android.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.hitode.launcher.png",
-      "version": "0.3.6",
-      "versionDate": "2026-12-26T21:01:13Z",
-      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
-      "size": 73711107,
+      "version": "0.3.7",
+      "versionDate": "2027-01-02T01:00:46Z",
+      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios-trollstore.ipa",
+      "size": 67159075,
       "versions": [
         {
-          "version": "0.3.6",
-          "buildVersion": "0.3.6",
-          "buildNumber": "0.3.6",
-          "date": "2026-12-26T21:01:13Z",
-          "size": 73711107,
-          "sha256": "7075691abee049a7dd49d7df20803855fd066e0270b7c99db8c7da4423073175",
+          "version": "0.3.7",
+          "buildVersion": "0.3.7",
+          "buildNumber": "0.3.7",
+          "date": "2027-01-02T01:00:46Z",
+          "size": 67159075,
+          "sha256": "54724f41a829e001b844bc8618f68846c3f74da7e8f06c838848fd43506a3573",
           "minOSVersion": "16.2",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
-          "localizedDescription": "Changes since 0.3.4 / 相比 0.3.4 正式版\n\n- Subtitles and translation — Read and translate Japanese dialogue in a movable subtitle bar.\n- Library and sync — Connect NextMoe, Bangumi and VNDB accounts to sync play status, ratings and reviews. Playtime sync is on by default. You can also upscale covers and submit anonymous problem reports.\n- Per-game settings — Choose the region, time zone, Windows version and MIDI SoundFont for each game.\n- iOS and Android — Play directly from SMB and WebDAV shares. You can now use a physical keyboard and mouse in games on both iOS and Android. On iOS, you can copy a game folder during import if it cannot be read in place.\n- Graphics and performance — Faster Direct3D 9 rendering and lower CPU use while idle. Fixed fullscreen input issues and partial screen updates on Mali GPUs. On macOS, the title and menu bars hide in full screen.\n- Compatibility — Fixed a launch crash on macOS 13 and improved font loading, video playback and audio playback in several games.\n\n- 字幕与翻译 — 在可移动的字幕栏中查看日文对白和实时译文。\n- 游戏库与同步 — 可连接 NextMoe、Bangumi 和 VNDB 账号，同步游玩状态、评分和短评。默认开启跨设备游玩时长同步，支持封面超分和匿名问题反馈。\n- 单游戏设置 — 可为每款游戏单独设置区域、时区、Windows 版本和 MIDI 音色库。\n- iOS 与 Android — 移动端现已支持在游戏中使用实体键盘和鼠标，也可直接游玩存放在 SMB 和 WebDAV 共享目录中的游戏。iOS 无法原地读取游戏文件夹时，可在导入时复制。\n- 画面与性能 — 加快 Direct3D 9 渲染，降低游戏空闲时的 CPU 占用，修复全屏输入和 Mali GPU 上的画面局部刷新问题。macOS 全屏时自动隐藏标题栏和菜单栏。\n- 兼容性 — 修复 macOS 13 上的启动崩溃，改善多款游戏的字体加载与音视频播放。\n\nFixes since the 0.3.5 pre-release / 相比 0.3.5 预发布版\n\nFixed crashes in some games built with Siglus o…\n\n完整更新说明：https://github.com/hitode-project/hitode/releases/tag/v0.3.6"
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios-trollstore.ipa",
+          "localizedDescription": "> [!IMPORTANT]\n> Support for 64-bit games is experimental. Compatibility and performance vary by game, and some titles may fail to start or run correctly. Additional components must be downloaded before first use.\n>\n> 64 位游戏支持目前处于实验性阶段，兼容性与运行性能因游戏而异，部分游戏可能无法启动或正常运行。首次使用前需下载额外组件。\n\nChanges since 0.3.6 / 相比 0.3.6\n\n- 64-bit games (experimental) — Added support for 64-bit games and .NET programs, including cross-bitness process launching between 32-bit and 64-bit programs. Required components can be downloaded within Hitode.\n- Windows launcher — Introduced a front-end launcher that runs games natively. It finds and backs up game saves, and syncs them with your other devices.\n- Launcher — Improved save sync and library management, with the library, covers and preferences now syncing across devices.\n- Subtitles and translation — Added offline lookup with Yomitan dictionaries and saving words to Anki.\n- Graphics and performance — Added de-dithering and CRT, LCD and paper display styles. Improved Direct3D 9 rendering and video decoding performance, and reduced stutter on some devices.\n- Mobile — Fixed anonymous reports failing to send on Android. iOS now supports enabling JIT with WireGuard.\n- Compatibility — Improved support for in-game video, music and sound effects. Fixed crashes in some games, and white screens during video playback in others.\n\n- 64 位游戏（实验性） — 新增对 64 位游戏与 .NET 程序的支持，并支持 32 位与 64 位程序跨位宽互启动。所需组件可在启动器内下载。\n- Windows 启动器 — 新增前端启动器，游戏由系统原生运行。可识别并备份游戏存档，与其他设备双向同步。\n- 启动器…\n\n完整更新说明：https://github.com/hitode-project/hitode/releases/tag/v0.3.7"
         }
       ]
     },
@@ -3054,20 +3054,20 @@
       "localizedDescription": "iCube • Dolphin for iOS, iPadOS and tvOS. Nightly builds, previous IPAs and AltStore / SideStore sources ↓",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.joemattiello.iCube.png",
       "version": "1.0.0",
-      "versionDate": "2027-01-01T03:01:47Z",
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
-      "size": 146255146,
+      "versionDate": "2027-01-02T01:46:55Z",
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
+      "size": 146254551,
       "versions": [
         {
           "version": "1.0.0",
-          "buildVersion": "1933",
-          "buildNumber": "1933",
-          "date": "2027-01-01T03:01:47Z",
-          "size": 146255146,
-          "sha256": "80042d96a3b9fd5ff1902c9f9f066fd637d6013ee2f59a6ac795ba6b5adfc38e",
+          "buildVersion": "1939",
+          "buildNumber": "1939",
+          "date": "2027-01-02T01:46:55Z",
+          "size": 146254551,
+          "sha256": "1cc81a0a6788f18872a9b8e0d030716b151497845027e8fef92865a4ee1989d6",
           "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
-          "localizedDescription": "Unsigned iOS nightly (604998e). Latest nightly and store sources."
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
+          "localizedDescription": "Unsigned iOS nightly (32cbd83). Latest nightly and store sources."
         }
       ]
     },
@@ -3203,21 +3203,21 @@
       "subtitle": "Emulate smartphones and mobile operating system in iOS.",
       "localizedDescription": "Emulate smartphones and mobile operating system in iOS.",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.ephone.app.png",
-      "version": "2.2.15",
-      "versionDate": "2027-01-01T19:16:46Z",
-      "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
-      "size": 89284335,
+      "version": "2.2.18",
+      "versionDate": "2027-01-02T01:01:26Z",
+      "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
+      "size": 92584632,
       "versions": [
         {
-          "version": "2.2.15",
-          "buildVersion": "82",
-          "buildNumber": "82",
-          "date": "2027-01-01T19:16:46Z",
-          "size": 89284335,
-          "sha256": "cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb",
+          "version": "2.2.18",
+          "buildVersion": "85",
+          "buildNumber": "85",
+          "date": "2027-01-02T01:01:26Z",
+          "size": 92584632,
+          "sha256": "591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e",
           "minOSVersion": "15.0",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.15, build 82.\n\n- File: ePhone-2.2.15-adhoc.ipa (89,284,335 bytes)\n- SHA-256: cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb\n- Needs: iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\nWhat is new in 2.2.15\n\nVersion 2.2.15 makes downloads continue through short network drops and busy server moments, and retries a failed download by itself.\n\n- Automatic download retry. A long download from a public mirror can stop with a lost connection or a temporary HTTP 500 error from the server. Before, ePhone stopped and started again from zero on the next try. Now ePhone retries the same download up to four times, after 2, 4, 6 and 8 seconds. When the server supports it, the download continues from the bytes already saved instead of starting over.\n- Clear result when a retry cannot help. When a link is wrong, a web page is returned, or the file is empty, setup still stops with the same clear message. Only temporary network and server errors are retried.\n- What to do. Install 2.2.15. Your installed phones stay as they are. Tap Download on any tile and keep ePhone open while setup runs.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/relea…\n\n完整更新说明：https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.15-build.82"
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.18, build 85.\n\n- File: ePhone-2.2.18-adhoc.ipa (92,584,632 bytes)\n- SHA-256: 591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e\n- Needs: iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\nWhat is new in 2.2.18\n\nePhone 2.2.18 brings Discord Rich Presence. You can show your virtual phone on your Discord profile, with the system you are running and how long it has been on.\n\n- Show your phone on Discord. Go to Settings → Discord Rich Presence and turn on Share on Discord. Confirm that you are 13 or older, then link your Discord account. Your profile will say “Playing ePhone”, show the system you are running, and keep a timer from when the phone started.\n- Hide it any time. Your Discord status clears when you stop the phone or send ePhone to the background. When you come back, it returns with the same start time. Turn the switch off or unlink your account to clear it.\n- Link your account. Linking opens the Discord app when you have it, or Discord in a web page when you do not. Your sign-in stays on this iPhone until you unlink it.\n- Needs iOS 15.1 or later. Discord Rich Presence is not available before iOS 15.1. The rest of ePhone still works on older iOS versions. Install 2.2.18 as usual and your phones stay as t…\n\n完整更新说明：https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.18-build.85"
         }
       ]
     },
@@ -5480,21 +5480,21 @@
       "subtitle": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose…",
       "localizedDescription": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/org.animeko.animeko.png",
-      "version": "6.6.0",
-      "versionDate": "2026-12-30T23:24:33Z",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
-      "size": 50146247,
+      "version": "6.5.2",
+      "versionDate": "2027-01-02T01:19:24Z",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+      "size": 49912613,
       "versions": [
         {
-          "version": "6.6.0",
-          "buildVersion": "6.6.31",
-          "buildNumber": "6.6.31",
-          "date": "2026-12-30T23:24:33Z",
-          "size": 50146247,
-          "sha256": "3deff7085e676ac2b6417683ec1386f4afd666bb668954420e9e80307e699163",
-          "minOSVersion": "15.1",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
-          "localizedDescription": "- 新增从哔哩哔哩导入追番和观看进度，扫码登录后自动对应 Bangumi 条目，预览修改并确认后写入收藏 (#3824, #3825 by @leng-yue)\n- 桌面端画质增强新增「均衡」档，效果和性能开销介于「性能优先」与「最高质量」之间\n- 播放器的图标按钮在鼠标悬停或长按时显示功能提示\n- macOS 支持选择和播放带内封字幕的资源，不再将其标记为不支持播放\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n- 画质增强和画面比例菜单的标题与选项更易区分，当前选中项以主题色和对勾标出\n- 降低资源标题匹配时的内存开销 (#3787 by @zolicat)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复宽屏下点击海报样式的搜索结果可能闪退的问题 (#3792 by @Claniel)\n- 修复宽屏搜索页已是列表布局时，选择被截断的搜索结果可能闪退的问题\n- 修复条目首次加载被中断后缺少剧集、无法选集播放的问题 (#3807 by @vaz1306011)\n- 修复收藏页和「继续观看」刷新中途被打断后，条目缺少剧集、无法选集播放的问题\n- 修复数据源订阅更新失败后要等一小时才重试的问题，新安装时网络尚未就绪也能很快获取在线数据源 (#3344 by @GrahamZen)\n- 修复 Windows 上缓存目录设在网络映射盘时，启动后被改回 C 盘的问题\n- 修复部分数据源中 sp02 等特殊剧集编号丢失的问题，并改进特殊剧集的排序 (#3833 by @ShiroKSH)\n- 修复缓存下载的播放链接过期后任务长时间停在 0 速度的问题，现在会直接显示下载失败 (#3828 by @huocai250)\n- 修复重新开始失败的下载任务后仍显示上次错误信息的问题 (#3790 by @zolicat)\n- 修复调整弹幕字号等设置或跳转进度后，本应显示的顶部和底部弹幕消失的问题 (#3789 by @zolicat)\n- 修复部分 Linux 系统无法打开默认浏览器，Bangumi 登录等授权页面只能手动复制链接的问题 (#3798 by @Mystery406)\n- 修复部分 Linux 桌面环境下 Dock 和应用切换器中缺少应用图标、名称显示异常的问题 (#3776 by @JingYu520626)\n- 桌面端打包时校验全部类的字节码，避免发布版打开部分界面时闪退 (#3826 by @leng-yue)\n- iOS 最低支持版本降至 15.1，不支持画质增强的旧设备自动使用原生播放\n- macOS 最低支持版本调整为 13.3\n\nFull Changelog: https://github.com/open-ani/animeko/compare/v6.5.0...v6.6.0-beta01\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases…\n\n完整更新说明：https://github.com/open-ani/animeko/releases/tag/v6.6.0-beta01"
+          "version": "6.5.2",
+          "buildVersion": "6.5.299",
+          "buildNumber": "6.5.299",
+          "date": "2027-01-02T01:19:24Z",
+          "size": 49912613,
+          "sha256": "31a73204e3bacd0cda490cac9a7e14d8c8d0dcf9e1bddfa910fde1a940d3f6f3",
+          "minOSVersion": "16.0",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "localizedDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\nFull Changelog: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[cf-ios]: https://…\n\n完整更新说明：https://github.com/open-ani/animeko/releases/tag/v6.5.2"
         }
       ]
     },
@@ -6210,21 +6210,21 @@
       "subtitle": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon…",
       "localizedDescription": "a no‑jailbreak customization toolbox for iPhone/iPad on iOS 26–27.3. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, cleaner, Wallet card art, and Liquid Glass",
       "iconURL": "https://raw.githubusercontent.com/colorpure/ipa-sources/main/icons/com.hitori.samae.png",
-      "version": "3.9.9",
-      "versionDate": "2027-01-01T16:08:35Z",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-      "size": 22845097,
+      "version": "3.9.11",
+      "versionDate": "2027-01-02T04:52:51Z",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+      "size": 22918640,
       "versions": [
         {
-          "version": "3.9.9",
-          "buildVersion": "44",
-          "buildNumber": "44",
-          "date": "2027-01-01T16:08:35Z",
-          "size": 22845097,
-          "sha256": "5d126db552dffd20205147643e65db067cbe5b98ee1ed5dcf86b538aeca3c420",
+          "version": "3.9.11",
+          "buildVersion": "46",
+          "buildNumber": "46",
+          "date": "2027-01-02T04:52:51Z",
+          "size": 22918640,
+          "sha256": "429d216fbae2d59886c59e6224d169fa850dbcec479cceb72f0dc07ab9bacc84",
           "minOSVersion": "26.0",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-          "localizedDescription": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.\n\n- Cylinder records a page faster. The recorder now uses 512 sampling steps and a 0.5-point fit tolerance (previously 1024 steps and 0.3 points). In the Simulator benchmark of all 71 effects on a 393×760 page with 24 icons, recording all effects took 1.296 s instead of 0.666 s and averaged 617.3 keyframes instead of 720.5. Only recording was timed; SpringBoard installation was not.\n- Cylinder does not re-record identical pages. A page whose icons already fill the full layout reuses that recording, so a full grid no longer runs every script a second time for the page. Identical page layouts still share one recording as before.\n- Cylinder caching. A per-process cache holds up to 32 recordings or 24,000 keyframes, keyed by effects, geometry (including looseness), icon frames, onIcons, and the sampling constants. It covers both Home Screens, repeated Apply after Remove, and pages with different icon sets. The cache keeps a private copy and returns fresh keyframe animation objects; page-crossing mutations by one caller cannot affect another. Only successful recordings are stored.\n- Cylinder retry preserved. The existing looseness retry still re-records with four times the tolerance when a Home Screen would exceed the keyframe budget.\n- Terminus warm-up…\n\n完整更新说明：https://github.com/Mikasa-san/Samae/releases/tag/3.9.9"
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "localizedDescription": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- No Assets.car attempt on non-Terminus iOS. The Icon Themes apply path already selected Terminus real icons only when Terminus was available; now the Advanced Real App Icon row is also hidden when SamaeTerminusAccess.isSupported is false. The Icon Themes screen explains that on those versions it creates WebClips through the hotd0g helper and does not modify Assets.car. The Terminus real-icon path on supported iOS 27.0–27.2.1 builds and the A18/M4 manual-start rule are unchanged.\n- Stale carrier recovery. A helper grant that fails with an interrupted or invalidated XPC connection (the screenshot's grant: blobswap: ...; hotd0g: ... error) now triggers Hotd0g.refreshCarrierForHelper(). It temporarily forgets the saved carrier, removes and recreates the visible Samae.carrier file in the app's Documents folder so iOS gives it a new FileProvider identifier, retries discovery up to five times while it is indexed, clears the storage-class grant/refusal cache on success, and retries the grant once. If every attempt fails the previous ca…\n\n完整更新说明：https://github.com/Mikasa-san/Samae/releases/tag/3.9.11"
         }
       ]
     }

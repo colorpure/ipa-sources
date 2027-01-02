@@ -3062,25 +3062,25 @@
     },
     "repo:jailbreakdotparty/erosion": {
       "assets": {
-        "849152137": {
+        "986811870": {
           "bundleIdentifier": "com.jbdotparty.Erosion",
-          "version": "1.0",
+          "version": "1.1",
           "buildVersion": "1",
           "displayName": "Erosion",
-          "minOSVersion": "26.0",
-          "size": 2464766,
-          "sha256": "4120b2b4de178996dfadfe3220c6613dd5704c2c5fe88f0d10fa35695fe8e160",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+          "minOSVersion": "18.0",
+          "size": 5789400,
+          "sha256": "0bcfcc9d08fc416bbab4e18cfd305e2bff0743310aa16750270a83ba4ec8523e",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
           "entitlements": [],
           "privacy": {},
           "iconAsset": "AppIcon",
-          "tag": "1.0",
-          "assetName": "Erosion_v1.0.ipa",
-          "assetId": "849152137",
-          "updatedAt": "2026-12-08T06:45:16Z",
-          "date": "2026-12-08T06:45:34Z",
-          "notes": "File Browser\n- Improved stability! The file browser has been partially rewritten, so that many bugs (such as with search, loading files, sorting, navigation, etc) have been resolved.\n- Container Caching: Loaded containers will now be saved and loaded back in even when you restart the app, so that you won't have to constantly wait for files to refresh. \n- Improved Navigation: Not only has the navigation system been improved, but you can now favorite files and folders, and jump to a specific directory.\n- New actions & control: You can now rename folders, and controlling inode values are a bit more obvious.\n\nUser Interface\n- Proper iPadOS support! A new UI for iPadOS has been implemented, which should be much better than what was there beforehand.\n\nStability/QoL\n- Improved container fetching: A new ramp-up strategy will try higher inodes with pathleak until it gets both the PosterBoard and Phone container hashes so that the tweaks actually work properly (does quit after 4 attempts, however).\n- Improved consistency: Some prompts and navigation choices were a bit confusing, so that's been cleared up. \n\n*Note: You may face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\n\nIf this is your first time using this project, please look at the README before complaining or asking for support.",
-          "releaseURL": "https://github.com/jailbreakdotparty/Erosion/releases/tag/1.0"
+          "tag": "1.1",
+          "assetName": "Erosion_v1.1.ipa",
+          "assetId": "986811870",
+          "updatedAt": "2027-01-02T00:55:12Z",
+          "date": "2027-01-02T00:56:45Z",
+          "notes": "Erosion now supports iOS 18.0 - 27.3.1 via the blobswap sandbox escape (thanks @lostfnm and @rooootdev). Not only does this exploit extend version support, but it allows for a bunch of new tweaks!\n\n>[!IMPORTANT]\n>blobswap has quite a few limitations, so none of the tweaks listed here work on any version of iOS 18. Check the README support table for more info.\n\nNew Tweaks\n- Lockscreen Keypads: You can now theme the lockscreen keypad alongside the phone one.\n- Resolution Setter: Comes with presets so that you don't damage your device; Air is recommended if you'd like to move the island down on a notched device.\n- Liquid Glass: Adds a bunch of new toggles to customize the look of liquid glass (and on iOS 26.x, you can disable it).\n- Preferences: A ton of new preference tweaks have been added, many of which are similar to SpringBoard or Internal tweaks from tools such as Nugget. \n- OTA Disabler: This blocker does the same thing that the tvOS OTA blocking profile does, without the need for a profile.\n\nFile Browser\n- Less worse_query weirdness! Thanks to blobswap, you can now explore most core directories seamlessly (including app containers and app groups). \n- More paths included: For all supported versions, you can now browse /var/mobile/Containers and /var/mobile/Media. For iOS 26 and 27, you can also explore /var/mobile/Library.\n\nQoL improvements\n- Added an update checker (disabled by default, thanks @skadz108).\n- Fixed a bug where system data containers would sometimes not grant access properly.\n\n*Note: You will likely face issues using the app with an enterprise/paid certificate, due to how App Groups are signed. It is recommended to use SideStore, Impactor, or any other sideloading method using your own Apple ID.*\n\nIf this is your first time using this tool, please look at the README before asking for support.",
+          "releaseURL": "https://github.com/jailbreakdotparty/Erosion/releases/tag/1.1"
         }
       },
       "versions": [],
@@ -3093,7 +3093,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "849152137"
+        "986811870"
       ],
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "displayName": "Erosion",
@@ -5690,28 +5690,29 @@
     },
     "repo:hitode-project/hitode": {
       "assets": {
-        "948592273": {
+        "986827387": {
           "bundleIdentifier": "org.hitode.launcher",
-          "version": "0.3.6",
-          "buildVersion": "0.3.6",
+          "version": "0.3.7",
+          "buildVersion": "0.3.7",
           "displayName": "Hitode",
           "minOSVersion": "16.2",
-          "size": 73711107,
-          "sha256": "7075691abee049a7dd49d7df20803855fd066e0270b7c99db8c7da4423073175",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
+          "size": 67159075,
+          "sha256": "54724f41a829e001b844bc8618f68846c3f74da7e8f06c838848fd43506a3573",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios-trollstore.ipa",
           "entitlements": [],
           "privacy": {
+            "NSCameraUsageDescription": "Scan a pairing QR code on another Hitode device to sync saves over your local network.",
             "NSFaceIDUsageDescription": "Verify your identity before revealing, copying or exporting saved API keys.",
-            "NSLocalNetworkUsageDescription": "Use the local network for LocalDevVPN JIT, game save sync, games on your own server and translation services you configure."
+            "NSLocalNetworkUsageDescription": "Use the local network for JIT through a local loopback VPN, game save sync, games on your own server and translation services you configure."
           },
           "iconAsset": "AppIcon",
-          "tag": "v0.3.6",
-          "assetName": "Hitode-0.3.6-ios-trollstore.ipa",
-          "assetId": "948592273",
-          "updatedAt": "2026-12-26T20:58:41Z",
-          "date": "2026-12-26T21:01:13Z",
-          "notes": "Changes since 0.3.4 / 相比 0.3.4 正式版\n\n- Subtitles and translation — Read and translate Japanese dialogue in a movable subtitle bar.\n- Library and sync — Connect NextMoe, Bangumi and VNDB accounts to sync play status, ratings and reviews. Playtime sync is on by default. You can also upscale covers and submit anonymous problem reports.\n- Per-game settings — Choose the region, time zone, Windows version and MIDI SoundFont for each game.\n- iOS and Android — Play directly from SMB and WebDAV shares. You can now use a physical keyboard and mouse in games on both iOS and Android. On iOS, you can copy a game folder during import if it cannot be read in place.\n- Graphics and performance — Faster Direct3D 9 rendering and lower CPU use while idle. Fixed fullscreen input issues and partial screen updates on Mali GPUs. On macOS, the title and menu bars hide in full screen.\n- Compatibility — Fixed a launch crash on macOS 13 and improved font loading, video playback and audio playback in several games.\n\n- 字幕与翻译 — 在可移动的字幕栏中查看日文对白和实时译文。\n- 游戏库与同步 — 可连接 NextMoe、Bangumi 和 VNDB 账号，同步游玩状态、评分和短评。默认开启跨设备游玩时长同步，支持封面超分和匿名问题反馈。\n- 单游戏设置 — 可为每款游戏单独设置区域、时区、Windows 版本和 MIDI 音色库。\n- iOS 与 Android — 移动端现已支持在游戏中使用实体键盘和鼠标，也可直接游玩存放在 SMB 和 WebDAV 共享目录中的游戏。iOS 无法原地读取游戏文件夹时，可在导入时复制。\n- 画面与性能 — 加快 Direct3D 9 渲染，降低游戏空闲时的 CPU 占用，修复全屏输入和 Mali GPU 上的画面局部刷新问题。macOS 全屏时自动隐藏标题栏和菜单栏。\n- 兼容性 — 修复 macOS 13 上的启动崩溃，改善多款游戏的字体加载与音视频播放。\n\nFixes since the 0.3.5 pre-release / 相比 0.3.5 预发布版\n\nFixed crashes in some games built with Siglus or SoftPal.\n\n修复了部分使用 Siglus 或 SoftPal 引擎的游戏在运行时崩溃的问题。\n\nThanks / 致谢\n\n- @daydalek: Direct3D 9 multiple render targets, DirectShow video output and looping audio fixes (#528, #529, #530). / 支持 Direct3D 9 多渲染目标，修复 DirectShow 视频输出与循环音频。\n- @mycroftlee2005: Windows Media playback, text metrics, import loading and DirectDraw startup fixes (#542, #551, #554, #573). / 修复 Windows Media 播放、文本度量、导入加载与 DirectDraw 启动问题。\n\nDownloads / 下载\n\n| Platform / 平台 | File / 文件 |\n|---|---|\n| macOS (Apple silicon, macOS 11+) | Hitode-0.3.6-macos-arm64.dmg |\n| Android (ARMv8-A 64-bit) | Hitode-0.3.6-android-arm64.apk |\n| iOS / iPadOS (development signing / 开发签名) | Hitode-0.3.6-ios.ipa |\n| iOS / iPadOS (TrollStore) | Hitode-0.3.6-ios-trollstore.ipa |\n\nChecksums / 校验值 SHA256SUMS.txt · Licenses / 许可证 Hitode-0.3.6-licenses.zip · Wine source / Wine 源码 wine-11.0.tar.xz\n\nmacOS\n\nHitode is not notarized. After the first warning, go to System Settings → Privacy & Security and click Open Anyway.\n\nHitode 未经公证。首次打开被拦截后，请前往「系统设置 → 隐私与安全性」，点击「仍要打开」。\n\niOS / iPadOS\n\n- TrollStore IPA — With TrollStore 2.0.12 or later, import the IPA, tap Hitode in the app list and select Open with JIT.\n- Standard IPA — Sideload with a development signature and enable JIT before starting a game.\n\niOS / iPadOS 安装说明\n\n- TrollStore 包 — 已安装 TrollStore 2.0.12 或更新版本的用户，导入 IPA 后，在应用列表中点按 Hitode，选择 Open with JIT。\n- 普通 IPA — 使用开发签名侧载，进入游戏前先启用 JIT。\n\niOS installation guide / iOS 安装与 JIT 指南\n\nReport a game issue / 提交游戏问题\n\n— @ttyymm233",
-          "releaseURL": "https://github.com/hitode-project/hitode/releases/tag/v0.3.6"
+          "tag": "v0.3.7",
+          "assetName": "Hitode-0.3.7-ios-trollstore.ipa",
+          "assetId": "986827387",
+          "updatedAt": "2027-01-02T00:59:26Z",
+          "date": "2027-01-02T01:00:46Z",
+          "notes": "> [!IMPORTANT]\n> Support for 64-bit games is experimental. Compatibility and performance vary by game, and some titles may fail to start or run correctly. Additional components must be downloaded before first use.\n>\n> 64 位游戏支持目前处于实验性阶段，兼容性与运行性能因游戏而异，部分游戏可能无法启动或正常运行。首次使用前需下载额外组件。\n\nChanges since 0.3.6 / 相比 0.3.6\n\n- 64-bit games (experimental) — Added support for 64-bit games and .NET programs, including cross-bitness process launching between 32-bit and 64-bit programs. Required components can be downloaded within Hitode.\n- Windows launcher — Introduced a front-end launcher that runs games natively. It finds and backs up game saves, and syncs them with your other devices.\n- Launcher — Improved save sync and library management, with the library, covers and preferences now syncing across devices.\n- Subtitles and translation — Added offline lookup with Yomitan dictionaries and saving words to Anki.\n- Graphics and performance — Added de-dithering and CRT, LCD and paper display styles. Improved Direct3D 9 rendering and video decoding performance, and reduced stutter on some devices.\n- Mobile — Fixed anonymous reports failing to send on Android. iOS now supports enabling JIT with WireGuard.\n- Compatibility — Improved support for in-game video, music and sound effects. Fixed crashes in some games, and white screens during video playback in others.\n\n- 64 位游戏（实验性） — 新增对 64 位游戏与 .NET 程序的支持，并支持 32 位与 64 位程序跨位宽互启动。所需组件可在启动器内下载。\n- Windows 启动器 — 新增前端启动器，游戏由系统原生运行。可识别并备份游戏存档，与其他设备双向同步。\n- 启动器 — 改进存档同步与游戏库管理，游戏库、封面与偏好设置现可跨设备同步。\n- 字幕与翻译 — 新增 Yomitan 词典离线查词，并可将生词添加至 Anki。\n- 画面与性能 — 新增去抖动，以及 CRT、LCD 与纸张显示风格。提升 Direct3D 9 渲染与视频解码性能，改善部分设备的卡顿。\n- 移动端 — 修复 Android 无法上传匿名报告的问题。iOS 支持使用 WireGuard 开启 JIT。\n- 兼容性 — 改进游戏内视频、音乐和音效的支持。修复部分游戏闪退，以及部分游戏播放视频时白屏的问题。\n\nThanks / 致谢\n\n- @daydalek: Foundational work on 64-bit support and a font enumeration fix (#616, #622). / 为 64 位支持奠定基础，并修复字体枚举问题。\n- @DenvoZonis: Incremental playtime saving, EVR video output, additional Direct3D 9 swap chains and frame pacing improvements (#602, #604, #625). / 实现游玩时长增量保存、EVR 视频输出与 Direct3D 9 附加交换链，并改进帧调度。\n- @767939287: EVR startup fix (#620). / 修复 EVR 启动问题。\n\nDownloads / 下载\n\n| Platform / 平台 | File / 文件 |\n|---|---|\n| macOS (Apple silicon, macOS 11+) | Hitode-0.3.7-macos-arm64.dmg |\n| Windows (x64, installer / 安装包) | Hitode-0.3.7-windows-x64-setup.exe |\n| Windows (x64, portable / 便携版) | Hitode-0.3.7-windows-x64-portable.zip |\n| Android (ARMv8-A 64-bit) | Hitode-0.3.7-android-arm64.apk |\n| iOS / iPadOS (development signing / 开发签名) | Hitode-0.3.7-ios.ipa |\n| iOS / iPadOS (TrollStore) | Hitode-0.3.7-ios-trollstore.ipa |\n\nChecksums / 校验值 SHA256SUMS.txt · Licenses / 许可证 Hitode-0.3.7-licenses.zip · Wine source / Wine 源码 wine-11.0.tar.xz\n\nmacOS\n\nHitode is not notarized. After the first warning, go to System Settings → Privacy & Security and click Open Anyway.\n\nHitode 未经公证。首次打开被拦截后，请前往「系统设置 → 隐私与安全性」，点击「仍要打开」。\n\niOS / iPadOS\n\n- TrollStore IPA — With TrollStore 2.0.12 or later, import the IPA, tap Hitode in the app list and select Open with JIT.\n- Standard IPA — Sideload with a development signature and enable JIT before starting a game.\n\niOS / iPadOS 安装说明\n\n- TrollStore 包 — 已安装 TrollStore 2.0.12 或更新版本的用户，导入 IPA 后，在应用列表中点按 Hitode，选择 Open with JIT。\n- 普通 IPA — 使用开发签名侧载，进入游戏前先启用 JIT。\n\niOS installation guide / iOS 安装与 JIT 指南\n\nReport a game issue / 提交游戏问题\n\n— @ttyymm233",
+          "releaseURL": "https://github.com/hitode-project/hitode/releases/tag/v0.3.7"
         }
       },
       "versions": [],
@@ -5724,7 +5725,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "948592273"
+        "986827387"
       ],
       "bundleIdentifier": "org.hitode.launcher",
       "displayName": "Hitode",
@@ -5733,8 +5734,9 @@
       ],
       "entitlementsSource": "repo:apps/adv-launcher/src-tauri/macos.entitlements",
       "privacy": {
+        "NSCameraUsageDescription": "Scan a pairing QR code on another Hitode device to sync saves over your local network.",
         "NSFaceIDUsageDescription": "Verify your identity before revealing, copying or exporting saved API keys.",
-        "NSLocalNetworkUsageDescription": "Use the local network for LocalDevVPN JIT, game save sync, games on your own server and translation services you configure."
+        "NSLocalNetworkUsageDescription": "Use the local network for JIT through a local loopback VPN, game save sync, games on your own server and translation services you configure."
       },
       "repoEntitlements": [
         "com.apple.security.cs.allow-jit"
@@ -7815,15 +7817,15 @@
     },
     "repo:provenance-emu/icube": {
       "assets": {
-        "981512831": {
+        "987010195": {
           "bundleIdentifier": "com.joemattiello.iCube",
           "version": "1.0.0",
-          "buildVersion": "1933",
+          "buildVersion": "1939",
           "displayName": "iCube SL",
           "minOSVersion": "17.0",
-          "size": 146255146,
-          "sha256": "80042d96a3b9fd5ff1902c9f9f066fd637d6013ee2f59a6ac795ba6b5adfc38e",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
+          "size": 146254551,
+          "sha256": "1cc81a0a6788f18872a9b8e0d030716b151497845027e8fef92865a4ee1989d6",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
           "entitlements": [],
           "privacy": {
             "NFCReaderUsageDescription": "iCube reads and writes NFC tags that launch a game from your library.",
@@ -7834,13 +7836,13 @@
             "NSPhotoLibraryAddUsageDescription": "Used to save gameplay clips you record with Instant Replay."
           },
           "iconAsset": "AppIconSideload",
-          "tag": "alpha-1933",
+          "tag": "alpha-1939",
           "assetName": "Non-Jailbroken.ipa",
-          "assetId": "981512831",
-          "updatedAt": "2027-01-01T03:01:47Z",
-          "date": "2027-01-01T03:01:47Z",
-          "notes": "Unsigned iOS nightly (604998e). Latest nightly and store sources.",
-          "releaseURL": "https://github.com/Provenance-Emu/iCube/releases/tag/alpha-1933"
+          "assetId": "987010195",
+          "updatedAt": "2027-01-02T01:46:54Z",
+          "date": "2027-01-02T01:46:55Z",
+          "notes": "Unsigned iOS nightly (32cbd83). Latest nightly and store sources.",
+          "releaseURL": "https://github.com/Provenance-Emu/iCube/releases/tag/alpha-1939"
         }
       },
       "versions": [],
@@ -7853,7 +7855,7 @@
         "license": "NOASSERTION"
       },
       "order": [
-        "981512831"
+        "987010195"
       ],
       "bundleIdentifier": "com.joemattiello.iCube",
       "displayName": "iCube SL",
@@ -8227,28 +8229,28 @@
     },
     "repo:ephone-ios/ephone": {
       "assets": {
-        "985458201": {
+        "986835793": {
           "bundleIdentifier": "com.ephone.app",
-          "version": "2.2.15",
-          "buildVersion": "82",
+          "version": "2.2.18",
+          "buildVersion": "85",
           "displayName": "ePhone",
           "minOSVersion": "15.0",
-          "size": 89284335,
-          "sha256": "cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.15-build.82/ePhone-2.2.15-adhoc.ipa",
+          "size": 92584632,
+          "sha256": "591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
           "entitlements": [],
           "privacy": {
             "NSLocalNetworkUsageDescription": "ePhone uses the local network for its guest downloads and device tools.",
             "NSMicrophoneUsageDescription": "ePhone uses the microphone for apps running inside its emulated phone screen."
           },
           "iconAsset": "AppIcon",
-          "tag": "v2.2.15-build.82",
-          "assetName": "ePhone-2.2.15-adhoc.ipa",
-          "assetId": "985458201",
-          "updatedAt": "2027-01-01T19:23:17Z",
-          "date": "2027-01-01T19:16:46Z",
-          "notes": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.15, build 82.\n\n- File: ePhone-2.2.15-adhoc.ipa (89,284,335 bytes)\n- SHA-256: cafc55bd0e38ace50e398b505e69ed13ae4b63a46886d820ca6961d4542220bb\n- Needs: iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\nWhat is new in 2.2.15\n\nVersion 2.2.15 makes downloads continue through short network drops and busy server moments, and retries a failed download by itself.\n\n- Automatic download retry. A long download from a public mirror can stop with a lost connection or a temporary HTTP 500 error from the server. Before, ePhone stopped and started again from zero on the next try. Now ePhone retries the same download up to four times, after 2, 4, 6 and 8 seconds. When the server supports it, the download continues from the bytes already saved instead of starting over.\n- Clear result when a retry cannot help. When a link is wrong, a web page is returned, or the file is empty, setup still stops with the same clear message. Only temporary network and server errors are retried.\n- What to do. Install 2.2.15. Your installed phones stay as they are. Tap Download on any tile and keep ePhone open while setup runs.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit 5cabdfb (run).",
-          "releaseURL": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.15-build.82"
+          "tag": "v2.2.18-build.85",
+          "assetName": "ePhone-2.2.18-adhoc.ipa",
+          "assetId": "986835793",
+          "updatedAt": "2027-01-02T01:01:25Z",
+          "date": "2027-01-02T01:01:26Z",
+          "notes": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.18, build 85.\n\n- File: ePhone-2.2.18-adhoc.ipa (92,584,632 bytes)\n- SHA-256: 591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e\n- Needs: iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\nWhat is new in 2.2.18\n\nePhone 2.2.18 brings Discord Rich Presence. You can show your virtual phone on your Discord profile, with the system you are running and how long it has been on.\n\n- Show your phone on Discord. Go to Settings → Discord Rich Presence and turn on Share on Discord. Confirm that you are 13 or older, then link your Discord account. Your profile will say “Playing ePhone”, show the system you are running, and keep a timer from when the phone started.\n- Hide it any time. Your Discord status clears when you stop the phone or send ePhone to the background. When you come back, it returns with the same start time. Turn the switch off or unlink your account to clear it.\n- Link your account. Linking opens the Discord app when you have it, or Discord in a web page when you do not. Your sign-in stays on this iPhone until you unlink it.\n- Needs iOS 15.1 or later. Discord Rich Presence is not available before iOS 15.1. The rest of ePhone still works on older iOS versions. Install 2.2.18 as usual and your phones stay as they are.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit 31e85e0 (run).",
+          "releaseURL": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.18-build.85"
         }
       },
       "versions": [],
@@ -8261,7 +8263,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "985458201"
+        "986835793"
       ],
       "bundleIdentifier": "com.ephone.app",
       "displayName": "ePhone",
@@ -13471,28 +13473,28 @@
     },
     "repo:open-ani/animeko": {
       "assets": {
-        "974527567": {
+        "985857297": {
           "bundleIdentifier": "org.animeko.animeko",
-          "version": "6.6.0",
-          "buildVersion": "6.6.31",
+          "version": "6.5.2",
+          "buildVersion": "6.5.299",
           "displayName": "Animeko",
-          "minOSVersion": "15.1",
-          "size": 50146247,
-          "sha256": "3deff7085e676ac2b6417683ec1386f4afd666bb668954420e9e80307e699163",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
+          "minOSVersion": "16.0",
+          "size": 49912613,
+          "sha256": "31a73204e3bacd0cda490cac9a7e14d8c8d0dcf9e1bddfa910fde1a940d3f6f3",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
           "entitlements": [],
           "privacy": {
             "NSCameraUsageDescription": "Animeko uses the camera to scan the sign-in QR code shown on your TV.",
             "NSLocalNetworkUsageDescription": "Animeko uses the local network to find TVs and cast videos to them."
           },
           "iconAsset": "AppIcon",
-          "tag": "v6.6.0-beta01",
-          "assetName": "ani-6.6.0-beta01.ipa",
-          "assetId": "974527567",
-          "updatedAt": "2026-12-30T22:51:14Z",
-          "date": "2026-12-30T23:24:33Z",
-          "notes": "- 新增从哔哩哔哩导入追番和观看进度，扫码登录后自动对应 Bangumi 条目，预览修改并确认后写入收藏 (#3824, #3825 by @leng-yue)\n- 桌面端画质增强新增「均衡」档，效果和性能开销介于「性能优先」与「最高质量」之间\n- 播放器的图标按钮在鼠标悬停或长按时显示功能提示\n- macOS 支持选择和播放带内封字幕的资源，不再将其标记为不支持播放\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n- 画质增强和画面比例菜单的标题与选项更易区分，当前选中项以主题色和对勾标出\n- 降低资源标题匹配时的内存开销 (#3787 by @zolicat)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复宽屏下点击海报样式的搜索结果可能闪退的问题 (#3792 by @Claniel)\n- 修复宽屏搜索页已是列表布局时，选择被截断的搜索结果可能闪退的问题\n- 修复条目首次加载被中断后缺少剧集、无法选集播放的问题 (#3807 by @vaz1306011)\n- 修复收藏页和「继续观看」刷新中途被打断后，条目缺少剧集、无法选集播放的问题\n- 修复数据源订阅更新失败后要等一小时才重试的问题，新安装时网络尚未就绪也能很快获取在线数据源 (#3344 by @GrahamZen)\n- 修复 Windows 上缓存目录设在网络映射盘时，启动后被改回 C 盘的问题\n- 修复部分数据源中 sp02 等特殊剧集编号丢失的问题，并改进特殊剧集的排序 (#3833 by @ShiroKSH)\n- 修复缓存下载的播放链接过期后任务长时间停在 0 速度的问题，现在会直接显示下载失败 (#3828 by @huocai250)\n- 修复重新开始失败的下载任务后仍显示上次错误信息的问题 (#3790 by @zolicat)\n- 修复调整弹幕字号等设置或跳转进度后，本应显示的顶部和底部弹幕消失的问题 (#3789 by @zolicat)\n- 修复部分 Linux 系统无法打开默认浏览器，Bangumi 登录等授权页面只能手动复制链接的问题 (#3798 by @Mystery406)\n- 修复部分 Linux 桌面环境下 Dock 和应用切换器中缺少应用图标、名称显示异常的问题 (#3776 by @JingYu520626)\n- 桌面端打包时校验全部类的字节码，避免发布版打开部分界面时闪退 (#3826 by @leng-yue)\n- iOS 最低支持版本降至 15.1，不支持画质增强的旧设备自动使用原生播放\n- macOS 最低支持版本调整为 13.3\n\nFull Changelog: https://github.com/open-ani/animeko/compare/v6.5.0...v6.6.0-beta01\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01.ipa\n\n[cf-android]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.6.0-beta01/ani-6.6.0-beta01-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-macos-aarch64.dmg\n\n[ghproxy-ios]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01.ios\n\n[ghproxy-android]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-universal.apk\n\n[ghproxy-android-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-arm64-v8a.apk\n\n[ghproxy-android-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-armeabi-v7a.apk\n\n[ghproxy-android-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-6.6.0-beta01-x86_64.apk\n\n[github-android-tv]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-universal.apk\n\n[github-android-tv-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-arm64-v8a.apk\n\n[github-android-tv-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-armeabi-v7a.apk\n\n[github-android-tv-x86_64]: https://github.com/open-ani/ani/releases/download/v6.6.0-beta01/ani-tv-6.6.0-beta01-x86_64.apk\n\n[cf-android-tv]: https://d.myani.org/v6.6.0-beta01/ani-tv-6.6.0-beta01-universal.apk\n\n[cf-android-tv-arm64-v8a]: https://d.myani.org/v6.6.0-beta01/ani-tv-6.6.0-beta01-arm64-v8a.apk\n\n[cf-android-tv-armeabi-v7a]: https://d.myani.org/v6.6.0-beta01/ani-tv-6.6.0-beta01-armeabi-v7a.apk\n\n[cf-android-tv-x86_64]: https://d.myani.org/v6.6.0-beta01/ani-tv-6.6.0-beta01-x86_64.apk\n\n[ghproxy-android-tv]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-tv-6.6.0-beta01-universal.apk\n\n[ghproxy-android-tv-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-tv-6.6.0-beta01-arm64-v8a.apk\n\n[ghproxy-android-tv-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.6.0-beta01%2Fani-tv-6.6.0-beta01-armeabi-v7a.apk\n\n[ghproxy-android-tv-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownloa…",
-          "releaseURL": "https://github.com/open-ani/animeko/releases/tag/v6.6.0-beta01"
+          "tag": "v6.5.2",
+          "assetName": "ani-6.5.2.ipa",
+          "assetId": "985857297",
+          "updatedAt": "2027-01-01T20:57:10Z",
+          "date": "2027-01-02T01:19:24Z",
+          "notes": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\nFull Changelog: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.5.2/ani-6.5.2.ipa\n\n[cf-android]: https://d.myani.org/v6.5.2/ani-6.5.2-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.5.2/ani-6.5.2-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.5.2/ani-6.5.2-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.5.2/ani-6.5.2-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-macos-aarch64.dmg\n\n[ghproxy-ios]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2.ios\n\n[ghproxy-android]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-universal.apk\n\n[ghproxy-android-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-arm64-v8a.apk\n\n[ghproxy-android-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-armeabi-v7a.apk\n\n[ghproxy-android-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-x86_64.apk\n\n[github-android-tv]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-universal.apk\n\n[github-android-tv-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-arm64-v8a.apk\n\n[github-android-tv-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-armeabi-v7a.apk\n\n[github-android-tv-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-x86_64.apk\n\n[cf-android-tv]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-universal.apk\n\n[cf-android-tv-arm64-v8a]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-arm64-v8a.apk\n\n[cf-android-tv-armeabi-v7a]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-armeabi-v7a.apk\n\n[cf-android-tv-x86_64]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-x86_64.apk\n\n[ghproxy-android-tv]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-tv-6.5.2-universal.apk\n\n[ghproxy-android-tv-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-tv-6.5.2-arm64-v8a.apk\n\n[ghproxy-android-tv-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-tv-6.5.2-armeabi-v7a.apk\n\n[ghproxy-android-tv-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-tv-6.5.2-x86_64.apk\n\n[macOS 无法打开解决方案]: https://myani.org/wiki/macos-unable-to-open\n\n[Windows下字体与背景颜色异常解决方案]: https://myani.org/wiki/windows-font-bg-color-issue\n\n[Linux 安装说明]: https://myani.org/wiki/linux-install\n\n[linux-issue]: https://github.com/open-ani/animeko/issues/944\n\n[iOS 自签]: https://myani.org/wiki/ios-install\n\n|                  | 下载                                               | 常见问题                                        |\n|------------------|--------------------------------------------------|---------------------------------------------|\n| 安卓 手机/平板         | [主线][cf-android] / [备线][ghproxy-android]         |                                             |\n| 安卓 电视            | [主线][cf-android-tv] / [备线][ghproxy-android-tv]   |                                             |\n| iOS              | [主线][cf-ios] / [备线][ghproxy-ios]                 | 需要[自签][iOS 自签]                                  |\n| Windows          | [主线][cf-win-x64] / [备线][ghproxy-win-x64]         | 1. 目录不要有中文或者空格 \n 2. [显示异常][Windows下字体与背景颜色异常解决方案] |\n| Windows (ARM64)  | [主线][cf-win-aarch64] / [备线][ghproxy-win-aarch64] | 同 Windows                                                             |\n| macOS (M 系列芯片)   | [主线][cf-mac-aarch64] / [备线][ghproxy-mac-aarch64] | ⚠️ [安装后打不开][macOS 无法打开解决方案]                      |\n| Linux AppImage   | [主线][cf-linux-x64] / [备线][ghproxy-linux-x64]     | ⚠️ [安装教程][Linux 安装说明]                        |\n\n[github-android-qr]: https://github.com/open-ani/ani/releases/downlo…",
+          "releaseURL": "https://github.com/open-ani/animeko/releases/tag/v6.5.2"
         }
       },
       "versions": [],
@@ -13505,7 +13507,7 @@
         "license": "AGPL-3.0"
       },
       "order": [
-        "974527567"
+        "985857297"
       ],
       "bundleIdentifier": "org.animeko.animeko",
       "displayName": "Animeko",
@@ -15268,28 +15270,28 @@
     },
     "repo:mikasa-san/samae": {
       "assets": {
-        "984625543": {
+        "987722548": {
           "bundleIdentifier": "com.hitori.samae",
-          "version": "3.9.9",
-          "buildVersion": "44",
+          "version": "3.9.11",
+          "buildVersion": "46",
           "displayName": "Samae",
           "minOSVersion": "26.0",
-          "size": 22845097,
-          "sha256": "5d126db552dffd20205147643e65db067cbe5b98ee1ed5dcf86b538aeca3c420",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
+          "size": 22918640,
+          "sha256": "429d216fbae2d59886c59e6224d169fa850dbcec479cceb72f0dc07ab9bacc84",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
           "entitlements": [],
           "privacy": {
             "NSPhotoLibraryAddUsageDescription": "Save wallpaper snapshots to your photo library.",
             "NSPhotoLibraryUsageDescription": "Choose a photo for a custom icon or Wallet card."
           },
           "iconAsset": "AppIcon",
-          "tag": "3.9.9",
-          "assetName": "Samae_3.9.9.ipa",
-          "assetId": "984625543",
-          "updatedAt": "2027-01-01T16:12:15Z",
-          "date": "2027-01-01T16:08:35Z",
-          "notes": "Samae 3.9.9\n\nThis release collects the changelogs from 3.9.4 through 3.9.9; the previous published release was 3.9.3.\n\n3.9.9\n\nA speed release for Cylinder and Terminus. The effect picker, Tools layout and safety rules are unchanged.\n\n- Cylinder records a page faster. The recorder now uses 512 sampling steps and a 0.5-point fit tolerance (previously 1024 steps and 0.3 points). In the Simulator benchmark of all 71 effects on a 393×760 page with 24 icons, recording all effects took 1.296 s instead of 0.666 s and averaged 617.3 keyframes instead of 720.5. Only recording was timed; SpringBoard installation was not.\n- Cylinder does not re-record identical pages. A page whose icons already fill the full layout reuses that recording, so a full grid no longer runs every script a second time for the page. Identical page layouts still share one recording as before.\n- Cylinder caching. A per-process cache holds up to 32 recordings or 24,000 keyframes, keyed by effects, geometry (including looseness), icon frames, onIcons, and the sampling constants. It covers both Home Screens, repeated Apply after Remove, and pages with different icon sets. The cache keeps a private copy and returns fresh keyframe animation objects; page-crossing mutations by one caller cannot affect another. Only successful recordings are stored.\n- Cylinder retry preserved. The existing looseness retry still re-records with four times the tolerance when a Home Screen would exceed the keyframe budget.\n- Terminus warm-up is idempotent. terminus_warm_kernel_backend() checks whether the backend is ready before and after taking its lock and returns immediately when it is. It no longer calls offsets_init() itself; every iOS 27 acquisition path still calls it. The full kexploit_opa334() path still handles a backend that is not ready.\n- Terminus warms from cached access. Starting Terminus while boot tokens are already active now warms the kernel backend immediately. ensureAccessReady() also warms through the shared helper after new access and on its ready fast path, which covers foreground recovery after the background lifecycle released the carrier. Only one warm-up runs at a time.\n- Guarded background warm-up. A failed automatic warm has a 30-second cooldown so tool navigation cannot retry the ANE chain on every tap. Test Access, Run Terminus and return from Samae's respring clear the cooldown. A18, A18 Pro and M4 still require a manual start, Samae Native mode never auto-warms, and an active kernel/live session is skipped.\n- Respring waits for a running warm-up. If a background warm is in flight when respring is requested, Samae waits for it to finish and then runs the normal kernel/socket-carrier release before restarting SpringBoard. This prevents a new warm-up from opening the carrier after the cleanup check. The carrier is still always released before respring.\n- Validation. 35 test files / 1,089 checks pass. The new checks cover the ready fast path, the single guarded warm helper, the cooldown, respring coordination, cache bounds and copy isolation, and same-layout bake reuse. The Simulator benchmark builds the app's recorder and vendored Lua scripts and records all 71 effects (0 failures). No phone operations were performed; device behavior is compile/static checked only.\n\nBuild: Version 3.9.9 (44), arm64e.\n\n3.9.8\n\nF0nt's font features are ported into Samae, with F0nt-Store as the built-in default store and every write going through Samae's existing Terminus grants and file writer.\n\n- F0nt-Store default. Settings → Sources gains a built-in F0nt-Store row. The new Font Store browser reads its index.json from https://raw.githubusercontent.com/YangJiiii/F0nt-Store/main/index.json by default. A custom HTTPS index, GitHub repository URL or owner/repository overrides it through the existing Add Source flow; removing the custom source restores F0nt-Store. F0nt's separate store-source alert is not carried over.\n- Store browser. Preview grid, search across name/author/description/tags, full-screen pinch zoom, author and license details, iOS range, keyboard indicator, download progress and cancellation, cache size and clear, and one-tap download/apply. The store verifies index version, HTTP status, pack byte size and SHA-256. Cached packs are hashed again before applying.\n- System font packs. A secure ZIP planner accepts F0nt's Core/SFUI.ttf / CoreUI/Keycaps.ttc layout, maps every font only to an existing system target, dedupes targets and reports unmatched entries. Path traversal, hidden metadata, encrypted entries, ZIP64, oversized entries and unsupported compression are rejected. Fonts larger than the target are encoded to WOFF2 with Apple's Brotli encoder, including TTC collections, and padded to the original size.\n- Companion fonts. Applying SFUI.ttf regenerates UIKitCore's status-bar battery font from the applied outlines, including the light/bold weight axis, and the Lock Screen clock collection from the device's original face names and axes. The pack's explicit battery or clock files win when present. Font Overwrite's Regular target and System Font Packs use the same companion path.\n- Custom font and emoji imports. System Font Packs accepts individual .ttf, .ttc, .otf and .woff2 files by system-font filename, keeps them in Samae > SystemFontImports, and applies the batch. Emoji mode imports one collection and applies it to both AppleColorEmoji copies. Files can be deleted from the list.\n- Keyboard font. Keyboard targets are written through the same page-cache backend after clearing /private/var/mobile/Library/Caches/com.apple.keyboards with Samae's existing path grant and UIKit's _UIKeyboardCache purge. Exact written bytes are remembered per iOS build; Re-apply Keyboard Font rewrites keyboard fonts and any font iOS evicted, without another import or respring.\n- Backups and restore. Per-build originals are captured before the first overwrite for every target, including battery, clock, keyboard, emoji and custom-path fonts. They live…",
-          "releaseURL": "https://github.com/Mikasa-san/Samae/releases/tag/3.9.9"
+          "tag": "3.9.11",
+          "assetName": "Samae_3.9.11.ipa",
+          "assetId": "987722548",
+          "updatedAt": "2027-01-02T04:57:24Z",
+          "date": "2027-01-02T04:52:51Z",
+          "notes": "Samae 3.9.11\n\nFixes Icon Themes on iOS versions without Terminus (iOS 26 and 27.3–27.4 beta 1), with automatic carrier recovery and clearer helper errors. The previous published release was 3.9.10.\n\n3.9.11\n\nIcon Themes on iOS versions without Terminus (iOS 26 and iOS 27.3–27.4 beta 1) no longer tries the Terminus-only Assets.car engine. It now stays on the WebClips route and recovers from a stale carrier that leaves the hotd0g helper XPC interrupted.\n\n- No Assets.car attempt on non-Terminus iOS. The Icon Themes apply path already selected Terminus real icons only when Terminus was available; now the Advanced Real App Icon row is also hidden when SamaeTerminusAccess.isSupported is false. The Icon Themes screen explains that on those versions it creates WebClips through the hotd0g helper and does not modify Assets.car. The Terminus real-icon path on supported iOS 27.0–27.2.1 builds and the A18/M4 manual-start rule are unchanged.\n- Stale carrier recovery. A helper grant that fails with an interrupted or invalidated XPC connection (the screenshot's grant: blobswap: ...; hotd0g: ... error) now triggers Hotd0g.refreshCarrierForHelper(). It temporarily forgets the saved carrier, removes and recreates the visible Samae.carrier file in the app's Documents folder so iOS gives it a new FileProvider identifier, retries discovery up to five times while it is indexed, clears the storage-class grant/refusal cache on success, and retries the grant once. If every attempt fails the previous carrier bookmark is restored, so a manual carrier is never silently lost. A 20-second cooldown prevents a failed large batch from repeating the refresh for every icon.\n- Recovery is non-Terminus only. The refresh is skipped when Terminus owns the route and when a direct/WebClips-entitled build does not need the helper. Icon Theme file grants and storage-class grants all use the recovery wrapper.\n- Actionable helper errors. An unrecovered interrupted XPC error now tells the user to choose a carrier folder under On My iPhone in Settings → Access, and if it still fails, to re-sign Samae with a profile whose application identifier matches the bundle ID. The app no longer presents the raw interrupted-helper failure as if it were an icon/Assets.car error.\n- Validation. 39 test files / 1,273 checks pass, including a new helper-recovery suite and updated icon-engine/UI checks. No phone operations were performed; runtime behavior on iOS is compile and static checked only.\n\nBuild: Version 3.9.11 (46), arm64e.",
+          "releaseURL": "https://github.com/Mikasa-san/Samae/releases/tag/3.9.11"
         }
       },
       "versions": [],
@@ -15302,7 +15304,7 @@
         "license": "GPL-3.0"
       },
       "order": [
-        "984625543"
+        "987722548"
       ],
       "bundleIdentifier": "com.hitori.samae",
       "displayName": "Samae",
